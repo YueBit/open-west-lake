@@ -19,6 +19,7 @@ export interface UiStrings {
   heroDesc: (spots: number, routes: number) => string;
   themeRoutes: string;
   endRoute: string;
+  routeDisclaimer: string;
   spotsAndStories: (n: number) => string;
   searchResults: (n: number) => string;
   noResults: (query: string) => string;
@@ -76,6 +77,7 @@ const zh: UiStrings = {
   heroDesc: (spots, routes) => `${spots} 处景点　/　${routes} 条主题路线`,
   themeRoutes: "主题路线",
   endRoute: "结束路线",
+  routeDisclaimer: "地图直线仅示意景点顺序，不是实际道路；请以现场路况、船班和开放情况为准。",
   spotsAndStories: (n) => `景点与故事（${n}）`,
   searchResults: (n) => `搜索结果（${n}）`,
   noResults: (q) => `没有找到「${q}」相关内容，换个关键词试试。`,
@@ -136,6 +138,7 @@ const en: UiStrings = {
   heroDesc: (spots, routes) => `${spots} places · ${routes} themed routes`,
   themeRoutes: "Themed Routes",
   endRoute: "End route",
+  routeDisclaimer: "Lines show stop order, not actual paths. Check local conditions, boat services and opening times.",
   spotsAndStories: (n) => `Places & Stories (${n})`,
   searchResults: (n) => `Search Results (${n})`,
   noResults: (q) => `Nothing found for “${q}”. Try another keyword.`,

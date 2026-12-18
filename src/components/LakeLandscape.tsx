@@ -17,22 +17,56 @@ function Grove({ x, y, count, scale = 1, blossom = false }: {
   );
 }
 
-function Tower({ x, y, slender = false }: { x: number; y: number; slender?: boolean }) {
+function BaochuPagoda({ x, y }: { x: number; y: number }) {
   return (
-    <g transform={`translate(${x} ${y}) scale(${slender ? "0.45 0.91" : "1 1"})`}>
-      <path d="M-27 1h54l-5-8h-44Z" fill="#e4cd9c" />
-      {Array.from({ length: slender ? 7 : 5 }, (_, i) => (
-        <g key={i} transform={`translate(0 ${-i * 17 - 6}) scale(${1 - i * 0.075} 1)`}>
-          <path d="M-20 0v-19h40V0Z" fill="#b35033" />
-          <path d="M-17 -2v-11m8 11v-11m9 11v-11m9 11v-11m8 11v-11" stroke="#ffd38a" strokeWidth="4" />
-          <path d="M-32 -19Q-23 -14 -11 -24H11Q23 -14 32 -19L25 -13H-25Z" fill="#224d4b" />
-          <path d="M-24 0H24M-31 -19Q-23 -14 -11 -24H11Q23 -14 31 -19" fill="none" stroke="#f4bc64" strokeWidth="2" />
-        </g>
-      ))}
-      <g transform={`translate(0 ${slender ? -128 : -94})`}>
-        <path d="M-20 4 0 -12 20 4Z" fill="#234e4b" />
-        <path d="M0 -8v-20" stroke="#9c5936" strokeWidth="3" />
-        <circle cy="-23" r="3.5" fill="#e1a04c" />
+    <g transform={`translate(${x} ${y})`}>
+      <path d="M-20 2h40l-3-6h-34Z" fill="#a99b80" stroke="#6d6857" strokeWidth="1" />
+      {Array.from({ length: 7 }, (_, i) => {
+        const bottom = 15 - i * 1.25;
+        const top = bottom - 1.25;
+        const yBottom = -4 - i * 16;
+        const yTop = yBottom - 16;
+        return (
+          <g key={i}>
+            <path d={`M${-bottom} ${yBottom}L${-top} ${yTop}H${top}L${bottom} ${yBottom}Z`} fill="#b9a991" stroke="#746b5c" strokeWidth="1" />
+            <path d={`M${top * 0.4} ${yTop}H${top}L${bottom} ${yBottom}H${bottom * 0.4}Z`} fill="#8d8271" opacity=".65" />
+            {i < 6 && (
+              <g fill="#615b50">
+                <path d={`M-5 ${yTop + 5}h3v6h-3zM2 ${yTop + 5}h3v6H2z`} />
+              </g>
+            )}
+            <path d={`M${-bottom} ${yBottom}H${bottom}`} stroke="#6e6557" strokeWidth="1.5" />
+          </g>
+        );
+      })}
+      <path d="M-7 -116Q-7 -121 0 -123Q7 -121 7 -116Z" fill="#857969" stroke="#615b50" strokeWidth="1" />
+      <path d="M0 -123v-21M-4 -126H4M-5 -130H5M-4 -134H4M-3 -138H3" fill="none" stroke="#5d584d" strokeWidth="2" />
+      <circle cy="-144" r="2" fill="#5d584d" />
+    </g>
+  );
+}
+
+function LeifengPagoda({ x, y }: { x: number; y: number }) {
+  return (
+    <g transform={`translate(${x} ${y})`}>
+      <path d="M-43 2h86l-4-7h-78Z" fill="#d5c6a5" stroke="#85755c" strokeWidth="1.5" />
+      <path d="M-35 -5v-10h70v10Z" fill="#b9aa89" stroke="#786f5c" strokeWidth="1" />
+      <path d="M-43 -15Q-34 -14 -28 -22H28Q34 -14 43 -15L36 -11H-36Z" fill="#394f49" stroke="#c3a36a" strokeWidth="1.5" />
+      {Array.from({ length: 5 }, (_, i) => {
+        const width = 29 - i * 3.2;
+        return (
+          <g key={i} transform={`translate(0 ${-20 - i * 17})`}>
+            <path d={`M${-width} 0v-13h${width * 2}V0Z`} fill="#b98051" stroke="#6d5943" strokeWidth="1" />
+            <path d={`M${-width * 0.45} 0v-13M${width * 0.45} 0v-13`} stroke="#e0b775" strokeWidth="2" />
+            <path d={`M${-width + 3} -3h${width * 2 - 6}M${-width + 4} -7h${width * 2 - 8}`} stroke="#574e40" strokeWidth="1.5" />
+            <path d={`M${-width - 7} -13Q${-width} -12 ${-width + 6} -19H${width - 6}Q${width} -12 ${width + 7} -13L${width + 3} -9H${-width - 3}Z`} fill="#384e47" stroke="#c6a467" strokeWidth="1.3" />
+            <path d={`M${-width + 1} -10H${width - 1}`} stroke="#d7b878" strokeWidth="1" />
+          </g>
+        );
+      })}
+      <g transform="translate(0 -107)" fill="none" stroke="#b48b45" strokeWidth="2">
+        <path d="M0 0v-23M-7 -2H7M-6 -6H6M-5 -10H5M-4 -14H4M-3 -18H3" />
+        <circle cy="-24" r="2" fill="#d2ad60" stroke="none" />
       </g>
     </g>
   );
@@ -146,11 +180,20 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
 
       <rect x="-1200" y="-900" width="3600" height="1800" fill="#c6e3da" />
       <rect x="-1200" width="3600" height="224" fill="url(#sky)" />
-      <circle cx="697" cy="97" r="62" fill="#ffda96" opacity=".55" />
-      <circle cx="697" cy="97" r="48" fill="#fa9865" />
       <use href="#mist" x="529" y="105" opacity=".8" />
       <use href="#mist" x="941" y="81" opacity=".64" />
-      <path d="M-1200 187H-40Q133 65 216 124Q302 33 400 108L447 88Q491 63 550 116Q590 97 645 132Q773 75 855 133Q940 50 1010 117Q1108 65 1240 140H2400V272H-1200Z" fill="#9fc6b5" />
+      <text
+        x="54"
+        y={locale === "zh" ? 78 : 79}
+        fontFamily="var(--display)"
+        fontWeight="700"
+        fontSize={locale === "zh" ? 55 : 42}
+        letterSpacing={locale === "zh" ? 9 : 3}
+        fill="#204f47"
+      >
+        {locale === "zh" ? "西湖" : "WEST LAKE"}
+      </text>
+      <path d="M-1200 187H-40Q4 127 48 93Q70 74 100 78Q125 63 156 78Q185 70 216 90Q250 72 278 82Q302 65 329 86Q365 78 400 108L447 88Q491 63 550 116Q590 97 645 132Q773 75 855 133Q940 50 1010 117Q1108 65 1240 140H2400V272H-1200Z" fill="#9fc6b5" />
       <path d="M-1200 216H-50Q90 112 140 144L214 79Q240 46 287 111L348 160Q421 103 476 131L560 178Q634 120 692 145L770 172Q865 95 921 132Q994 85 1077 172Q1166 108 1290 171H2400V289H-1200Z" fill="url(#jade)" />
       <use href="#mist" x="283" y="151" opacity=".65" />
       <use href="#mist" x="682" y="169" opacity=".56" />
@@ -239,8 +282,8 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
       <use href="#hall" x="1040" y="662" />
       <use href="#hall" transform="translate(1040 635) scale(.77)" />
       <use href="#hall" transform="translate(1040 615) scale(.54)" />
-      <Tower x={849} y={185} slender />
-      <Tower x={764} y={710} />
+      <BaochuPagoda x={849} y={185} />
+      <LeifengPagoda x={764} y={710} />
       {[592, 635, 675].map((x, i) => (
         <g key={x} transform={`translate(${x} ${i === 1 ? 636 : 617})`}>
           <ellipse rx="17" ry="4" fill="none" stroke="#fffbe2" strokeWidth="2" />
@@ -270,7 +313,6 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
       <g fill="#204f47" fontFamily="var(--display)" fontWeight="700">
         {locale === "zh" ? (
           <>
-            <text x="54" y="85" fontSize="55" letterSpacing="9">西湖</text>
             <rect x="186" y="40" width="28" height="51" rx="4" fill="#bc4933" />
             <text x="192" y="60" fontSize="16" fill="#fff8df">杭<tspan x="192" dy="21">州</tspan></text>
             <text x="57" y="113" fontSize="14" letterSpacing="4">WEST LAKE</text>
@@ -281,7 +323,6 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
           </>
         ) : (
           <>
-            <text x="54" y="80" fontSize="42" letterSpacing="3" fontFamily="var(--display)">WEST LAKE</text>
             <rect x="342" y="40" width="28" height="51" rx="4" fill="#bc4933" />
             <text x="348" y="60" fontSize="16" fill="#fff8df" fontFamily="var(--display)">杭<tspan x="348" dy="21">州</tspan></text>
             <text x="57" y="108" fontSize="12" letterSpacing="4" fontFamily="var(--display)">HANGZHOU · ZHEJIANG</text>

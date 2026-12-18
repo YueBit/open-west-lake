@@ -263,6 +263,7 @@ export default function App() {
                           </button>
                         </div>
                         <p>{activeRoute.description}</p>
+                        <p>{t.routeDisclaimer}</p>
                         <ol className="route-stops">
                           {routeSpots.map((s, i) => (
                             <li key={s.id}>

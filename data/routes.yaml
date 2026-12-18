@@ -1,69 +1,69 @@
 routes:
   - id: shijin
     name: 西湖十景环湖
-    description: 从白堤走到苏堤，再转向南岸。三潭印月需乘船，双峰插云宜在湖西远眺；可分两天游览，图中连线仅示意顺序。
+    description: 从断桥经白堤到孤山，先往洪春桥一带远眺双峰，再回到曲院风荷，经苏堤南行至花港。花港码头乘船游三潭印月，确认船班后返回花港，再沿南岸走向南屏、雷峰与柳浪。行程较长，建议分两天；双峰一段需往返，可视体力省略。
     en:
       name: "West Lake’s Ten Scenes"
-      description: "From Bai Causeway to Su Causeway, then on to the south shore. Three Pools Mirroring the Moon is reached by boat, while Twin Peaks is best seen from afar on the west side. Allow two days if you want to take it slowly; the line only shows the order."
+      description: "Walk from Broken Bridge across Bai Causeway to Solitary Hill. Make a detour to Hongchun Bridge to view Twin Peaks, then return to Quyuan and follow Su Causeway south to Flower Harbor. Take a boat to Three Pools and, after checking the return sailing, come back to Flower Harbor. Continue along the south shore to Nanping, Leifeng and Willow Waves. Allow two days; skip the Twin Peaks detour if needed."
     spots:
       - duanqiao
       - pinghu
+      - shuangfeng
       - quyuan
       - su-di
       - huagang
       - santan
+      - nanping
       - leifeng
       - liulang
-      - nanping
-      - shuangfeng
   - id: poetry
     name: 诗词之路
-    description: 跟着诗句游湖：白居易的白堤、林逋的梅、苏小小的桥、苏轼的堤、杨万里的荷，再到灵隐的山门。
+    description: 从白堤经孤山、西泠桥，先看曲院的荷，再沿苏堤南行。可从花港码头乘船游三潭印月，确认返航码头后上岸，乘公交或打车前往灵隐寺。登岛和灵隐路程较长，可分开游览。
     en:
       name: "Path of Poetry"
-      description: "Explore the lake through poetry, from the willows of Bai Causeway and Lin Bu's plum blossoms to Su Xiaoxiao's bridge, Su Causeway and Yang Wanli's lotus flowers. Continue to Three Pools before finishing at Lingyin Temple."
+      description: "Follow Bai Causeway past Solitary Hill and Xiling Bridge to the lotus at Quyuan, then walk south along Su Causeway. At Flower Harbor, take a boat to Three Pools; check the return pier before sailing. From shore, take a bus or taxi to Lingyin Temple. The island and temple can be visited separately if time is short."
     spots:
       - bai-di
       - gushan
       - xiling-qiao
-      - su-di
       - quyuan
+      - su-di
       - santan
       - lingyin
   - id: legend
     name: 传说与忠魂
-    description: 从断桥的相会、西泠桥苏小小的传说，到雷峰塔的镇压、岳王庙的忠骨与虎跑泉的济公故事，串起西湖最动人的民间记忆。
+    description: 从断桥沿白堤到西泠桥，接着就近参观岳王庙。再经苏堤、花港往南到虎跑，最后向东北走至净慈寺与雷峰塔。全程较长，岳王庙至虎跑可乘公交或打车；建议分两段游览。
     en:
       name: "Legends and Loyal Spirits"
-      description: "Follow the story of Lady White Snake from her meeting with Xu Xian on Broken Bridge to her imprisonment beneath Leifeng Pagoda. Along the way, discover Su Xiaoxiao's love story, pay tribute to Yue Fei and hear tales of the monk Ji Gong."
+      description: "Walk from Broken Bridge along Bai Causeway to Xiling Bridge and the nearby Yue Fei Temple. Continue south via Su Causeway and Flower Harbor to Hupao Spring, then northeast to Jingci Temple and Leifeng Pagoda. This is a long outing: take a bus or taxi from Yue Fei Temple to Hupao, or split it into two walks."
     spots:
       - duanqiao
       - xiling-qiao
-      - leifeng
       - yuewang
-      - nanping
       - hupao
+      - nanping
+      - leifeng
   - id: islands
     name: 湖中三岛
-    description: 从苏堤眺望阮公墩，循着张岱的文字找湖心亭，再乘船上小瀛洲看水中石塔。三岛并非都能登岸，乘船前请确认停靠点和返程码头。
+    description: 在苏堤北段向东远眺阮公墩，再向南找湖心亭；这两处以远观为主，不保证能够登岛。走到苏堤南端附近的花港码头，乘船游小瀛洲和三潭印月；购票前请确认航线、停靠点与返程码头。
     en:
       name: "Three Lake Islands"
-      description: "Look out to Ruandun from Su Causeway, find Mid-Lake Pavilion through Zhang Dai's prose, then take a boat to Xiaoyingzhou to see the stone pagodas in the water. Not every island allows landing—check the pier and return boat before setting out."
+      description: "Look east from northern Su Causeway for Ruandun, then look south for Mid-Lake Pavilion. Treat both as views from shore; landing is not guaranteed. Continue to Flower Harbor pier near the south end of the causeway for a boat to Xiaoyingzhou and Three Pools. Check the sailing, stops and return pier before buying a ticket."
     spots: [su-di, ruan, huxin, santan]
   - id: tea
     name: 茶山桂雨
-    description: 从茅家埠的水湾出发，经杨公堤转入龙井村看茶园，再往九溪十八涧听溪，最后到满觉陇寻桂香。山路有起伏，建议留半天，村落之间可搭车接驳。
+    description: 从杨公堤进入茅家埠，再往龙井村看茶园，沿九溪步道向南至九溪烟树。最后乘公交或打车前往满觉陇赏桂；龙井至九溪有山路和涉水路段，雨后留意路况，建议安排一整天。
     en:
       name: "Tea Hills and Osmanthus Rain"
-      description: "Start at the bays of Maojiabu, cross Yanggong Causeway to the tea gardens of Longjing Village, listen to the stream at Nine Creeks, and finish with osmanthus in Manjue Long. Expect some ups and downs on the hill paths; allow half a day, and take local transport between villages."
-    spots: [maojiabu, yanggong, longjing, jiu-xi, manjue]
+      description: "Leave Yanggong Causeway for Maojiabu, continue to the tea gardens of Longjing Village, then follow the Nine Creeks path south to Jiuxi Yanshu. Take a bus or taxi to Manjue Long for the osmanthus. Allow a full day; the Longjing–Nine Creeks path has uneven ground and stream crossings, so check conditions after rain."
+    spots: [yanggong, maojiabu, longjing, jiu-xi, manjue]
   - id: skyline
     name: 双塔与老城
-    description: 在断桥回望保俶塔，沿东岸南行经钱王祠到柳浪闻莺，隔水望雷峰塔。最后转入清河坊，登吴山看老城亮灯。
+    description: 先登宝石山看保俶塔，从北山街下至断桥；沿东岸南行，经钱王祠和柳浪闻莺，转入清河坊登吴山。下山后沿南山路往西南到雷峰塔；最后一段较长，可乘公交或打车。
     en:
       name: "Two Pagodas and the Old City"
-      description: "Look back at Baochu Pagoda from Broken Bridge, walk south along the east shore past Qian Wang Shrine to Orioles Singing in the Willows, and gaze across at Leifeng Pagoda. Finish in Qinghefang and climb Wu Hill as the old city lights up."
-    spots: [duanqiao, baochu, qianwangci, liulang, leifeng, chenghuang]
+      description: "Climb Baoshi Hill to Baochu Pagoda, then descend to Beishan Street and Broken Bridge. Walk south along the east shore past Qian Wang Shrine and Willow Waves, then head into Qinghefang and up Wu Hill. Descend and follow Nanshan Road southwest to Leifeng Pagoda; take a bus or taxi for this longer final leg if preferred."
+    spots: [baochu, duanqiao, qianwangci, liulang, chenghuang, leifeng]
   - id: baidi
     name: 白堤孤山
     description: 从断桥沿白堤向西南走，经平湖秋月登孤山，过西泠桥到岳王庙。全程步行约三公里，适合半日慢走。
