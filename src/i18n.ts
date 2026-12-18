@@ -41,6 +41,8 @@ export interface UiStrings {
   zoomIn: string;
   zoomOut: string;
   resetView: string;
+  pauseMotion: string;
+  resumeMotion: string;
   mapAria: string;
   mapControlsAria: string;
   markerAria: (name: string, type: string) => string;
@@ -99,8 +101,10 @@ const zh: UiStrings = {
   zoomIn: "放大",
   zoomOut: "缩小",
   resetView: "重置视图",
+  pauseMotion: "暂停地图动画",
+  resumeMotion: "播放地图动画",
   mapAria: "西湖导览示意图",
-  mapControlsAria: "地图缩放控制",
+  mapControlsAria: "地图控制",
   markerAria: (name, type) => `${name}（${type}）`,
   aboutTitle: "关于开放西湖",
   aboutIntro:
@@ -160,8 +164,10 @@ const en: UiStrings = {
   zoomIn: "Zoom in",
   zoomOut: "Zoom out",
   resetView: "Reset view",
+  pauseMotion: "Pause map animations",
+  resumeMotion: "Resume map animations",
   mapAria: "Guide map of West Lake",
-  mapControlsAria: "Map zoom controls",
+  mapControlsAria: "Map controls",
   markerAria: (name, type) => `${name} (${type})`,
   aboutTitle: "About Open West Lake",
   aboutIntro:

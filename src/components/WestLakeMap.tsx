@@ -48,6 +48,8 @@ const compactLabels = new Set(["duanqiao", "lingyin", "longjing", "leifeng", "sa
 
 export default function WestLakeMap({ spots, locale, selectedId, activeRoute, onSelect, focus }: Props) {
   const t = getStrings(locale);
+  const [paused, setPaused] = useState(false);
+  const motionLabel = paused ? t.resumeMotion : t.pauseMotion;
   const svgRef = useRef<SVGSVGElement | null>(null);
   const [transform, setTransform] = useState<Transform>({ x: 0, y: 0, k: 1 });
   const transformRef = useRef(transform);
@@ -224,6 +226,7 @@ export default function WestLakeMap({ spots, locale, selectedId, activeRoute, on
       <svg
         ref={svgRef}
         className="map-svg"
+        data-paused={paused}
         viewBox={`0 0 ${W} ${H}`}
         preserveAspectRatio="xMidYMid meet"
         role="group"
@@ -322,7 +325,7 @@ export default function WestLakeMap({ spots, locale, selectedId, activeRoute, on
         </g>
       </svg>
 
-      <div className="map-controls" aria-label={t.mapControlsAria}>
+      <div className="map-controls" role="group" aria-label={t.mapControlsAria}>
         <button type="button" onClick={() => zoomBy(1.25)} aria-label={t.zoomIn} title={t.zoomIn}>
           +
         </button>
@@ -332,6 +335,11 @@ export default function WestLakeMap({ spots, locale, selectedId, activeRoute, on
         <button type="button" onClick={reset} aria-label={t.resetView} title={t.resetView}>
           <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
             <path d="M3 8V3H8M12 3H17V8M17 12V17H12M8 17H3V12" />
+          </svg>
+        </button>
+        <button type="button" className="motion-toggle" onClick={() => setPaused((value) => !value)} aria-label={motionLabel} title={motionLabel}>
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+            <path d={paused ? "M5 3L17 10L5 17Z" : "M5 3H8V17H5ZM12 3H15V17H12Z"} />
           </svg>
         </button>
       </div>

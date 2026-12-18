@@ -281,6 +281,79 @@ button {
   cursor: grabbing;
 }
 
+.map-svg[data-paused="true"] * {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .lake-mist {
+    animation: lakeMist 34s ease-in-out infinite alternate;
+  }
+
+  .lake-flock {
+    animation: lakeFlight 22s ease-in-out infinite alternate;
+  }
+
+  .bird-wings {
+    animation: lakeWings 2.8s ease-in-out infinite;
+  }
+
+  .boat-drift {
+    animation: lakeDrift 14s ease-in-out infinite alternate;
+  }
+
+  .boat-rock {
+    animation: lakeRock 4.8s ease-in-out infinite alternate;
+  }
+
+  .boat-wake,
+  .lake-glints {
+    animation: lakeShimmer 5s ease-in-out infinite alternate;
+  }
+
+  .lake-ripple {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: lakeRipple 4.2s ease-out infinite;
+  }
+}
+
+@keyframes lakeMist {
+  from { transform: translateX(-32px); }
+  to { transform: translateX(32px); }
+}
+
+@keyframes lakeFlight {
+  from { transform: translate(-24px, 3px); }
+  55% { transform: translate(42px, -18px); }
+  to { transform: translate(105px, -7px); }
+}
+
+@keyframes lakeWings {
+  0%, 45%, 100% { transform: scaleY(1); }
+  22%, 65% { transform: scaleY(.32); }
+}
+
+@keyframes lakeDrift {
+  from { transform: translate(-20px, 2px); }
+  to { transform: translate(20px, -3px); }
+}
+
+@keyframes lakeRock {
+  from { transform: translateY(-1px) rotate(-1.5deg); }
+  to { transform: translateY(1px) rotate(1.5deg); }
+}
+
+@keyframes lakeShimmer {
+  from { transform: translateX(-4px); opacity: .18; }
+  to { transform: translateX(4px); opacity: .9; }
+}
+
+@keyframes lakeRipple {
+  from { transform: scale(.65); opacity: .9; }
+  to { transform: scale(1.52); opacity: 0; }
+}
+
 .map-controls {
   position: absolute;
   top: 16px;
@@ -1015,6 +1088,10 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .map-controls .motion-toggle {
+    display: none;
+  }
+
   .marker-pulse, .route-line, .detail {
     animation: none;
   }
