@@ -72,7 +72,7 @@ function LeifengPagoda({ x, y }: { x: number; y: number }) {
   );
 }
 
-function EastShore({ locale }: { locale: Locale }) {
+function EastShore() {
   return (
     <g>
       <pattern id="windows" width="10" height="11" patternUnits="userSpaceOnUse">
@@ -90,15 +90,6 @@ function EastShore({ locale }: { locale: Locale }) {
           <rect width={w} height={h} fill="url(#windows)" />
           <path d={`M${w} 0l12 -7v${h}l-12 7Z`} fill="#426d71" />
           <path d={`M0 0l12 -7h${w}l-12 7Z`} fill="#fff1d1" />
-        </g>
-      ))}
-      {[[1100, 328], [1100, 432]].map(([x, y], i) => (
-        <g key={y} transform={`translate(${x} ${y})`}>
-          <rect x="-79" y="-27" width="158" height="54" rx="7" fill={i ? "#a45440" : "#285659"} stroke="#ffedbf" strokeWidth="3" />
-          <path d="M-70 18H70" stroke="#ffcb81" strokeWidth="6" strokeDasharray="10 4" />
-          <text textAnchor="middle" y="4" fontFamily="var(--sans)" fontWeight="700" fontSize="18" fill="#fff8dd">
-            {i ? (locale === "zh" ? "湖滨银泰 in77" : "Hubin in77") : (locale === "zh" ? "杭州嘉里中心" : "Kerry Centre")}
-          </text>
         </g>
       ))}
       <Grove x={1014} y={368} count={5} scale={0.7} />
@@ -250,7 +241,7 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
       <Grove x={323} y={214} count={9} />
       <Grove x={770} y={195} count={13} />
       <Grove x={953} y={278} count={6} blossom />
-      <EastShore locale={locale} />
+      <EastShore />
       {[976, 952, 927, 910, 942].map((x, i) => (
         <use key={x} href="#willow" transform={`translate(${x} ${501 + i * 21}) scale(1.22)`} />
       ))}
