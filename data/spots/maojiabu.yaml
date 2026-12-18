@@ -35,3 +35,11 @@ en:
       url: "https://zh.wikipedia.org/wiki/茅家埠"
     - title: "Wikipedia · Yanggong Causeway"
       url: "https://zh.wikipedia.org/wiki/杨公堤"
+
+image:
+  src: "./spots/maojiabu.webp"
+  artist: "Liuxingy"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E8%A5%BF%E6%B9%96%E8%8C%85%E5%AE%B6%E5%9F%A0.jpg"
+  source: "Wikimedia Commons"

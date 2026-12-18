@@ -34,6 +34,22 @@ export default function DetailPanel({ spot, locale, onBack, onLocate }: Props) {
         <p className="detail-aliases">{t.alsoKnownAs(spot.aliases.join(" · "))}</p>
       )}
 
+      {spot.image && (
+        <figure className="detail-figure">
+          <img src={spot.image.src} alt={spot.name} width={800} height={533} loading="lazy" decoding="async" />
+          <figcaption>
+            {t.photoCredit}
+            <a href={spot.image.sourceUrl} target="_blank" rel="noreferrer">
+              {spot.image.artist}
+            </a>
+            {spot.image.source ? ` · ${spot.image.source}` : ""} ·{" "}
+            <a href={spot.image.licenseUrl} target="_blank" rel="noreferrer">
+              {spot.image.license}
+            </a>
+          </figcaption>
+        </figure>
+      )}
+
       <p className="detail-lead">{spot.summary}</p>
       {spot.tip && (
         <section className="visit-tip">

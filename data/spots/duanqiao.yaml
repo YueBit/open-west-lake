@@ -45,3 +45,11 @@ en:
   sources:
     - title: "Wikipedia · Lingering Snow at Broken Bridge"
       url: "https://zh.wikipedia.org/wiki/西湖十景"
+
+image:
+  src: "./spots/duanqiao.webp"
+  artist: "94rain"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Duanqiao_on_a_snowy_day,_Westlake,_Hangzhou_-_20181209.jpg"
+  source: "Wikimedia Commons"

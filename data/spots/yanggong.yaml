@@ -33,3 +33,11 @@ en:
   sources:
     - title: "Wikipedia · Yanggong Causeway"
       url: "https://zh.wikipedia.org/wiki/杨公堤"
+
+image:
+  src: "./spots/yanggong.webp"
+  artist: "钉钉"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E6%9D%A8%E5%85%AC%E5%A0%A4.jpg"
+  source: "Wikimedia Commons"

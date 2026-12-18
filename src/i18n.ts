@@ -28,6 +28,7 @@ export interface UiStrings {
   back: string;
   locate: string;
   alsoKnownAs: (aliases: string) => string;
+  photoCredit: string;
   visitTip: string;
   poemKicker: string;
   relatedPeople: string;
@@ -86,6 +87,7 @@ const zh: UiStrings = {
   back: "← 返回导览",
   locate: "◎ 地图定位",
   alsoKnownAs: (aliases) => `又称：${aliases}`,
+  photoCredit: "图片：",
   visitTip: "游览小笺",
   poemKicker: "诗 词",
   relatedPeople: "相关人物",
@@ -147,6 +149,7 @@ const en: UiStrings = {
   back: "← Back to guide",
   locate: "◎ Locate on map",
   alsoKnownAs: (aliases) => `Also known as: ${aliases}`,
+  photoCredit: "Photo: ",
   visitTip: "Visiting Tip",
   poemKicker: "POEM",
   relatedPeople: "People",

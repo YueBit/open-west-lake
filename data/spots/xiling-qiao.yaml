@@ -49,3 +49,11 @@ en:
       url: "https://zh.wikipedia.org/wiki/西泠桥"
     - title: "Wikipedia · Su Xiaoxiao"
       url: "https://zh.wikipedia.org/wiki/苏小小"
+
+image:
+  src: "./spots/xiling-qiao.webp"
+  artist: "钉钉"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:Xiling_Bridge,_Hangzhou.jpg"
+  source: "Wikimedia Commons"

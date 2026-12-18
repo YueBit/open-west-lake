@@ -45,3 +45,11 @@ en:
   sources:
     - title: "Wikipedia · Quyuan Fenghe"
       url: "https://zh.wikipedia.org/wiki/曲院风荷"
+
+image:
+  src: "./spots/quyuan.webp"
+  artist: "zhiyin586@163.com"
+  license: "CC BY 3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96._%E6%9B%B2%E9%99%A2%E9%A3%8E%E8%8D%B7_-_panoramio.jpg"
+  source: "Wikimedia Commons"

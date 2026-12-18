@@ -43,3 +43,11 @@ en:
   sources:
     - title: "Wikipedia · Solitary Hill"
       url: "https://zh.wikipedia.org/wiki/孤山_(杭州)"
+
+image:
+  src: "./spots/gushan.webp"
+  artist: "ping lin"
+  license: "CC BY-SA 3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E5%AD%A4%E5%B1%B1%E9%81%A0%E7%9C%BA_-_panoramio_(1).jpg"
+  source: "Wikimedia Commons"

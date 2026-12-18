@@ -33,3 +33,11 @@ en:
   sources:
     - title: "Wikipedia · Three Pools Mirroring the Moon"
       url: "https://zh.wikipedia.org/wiki/三潭印月"
+
+image:
+  src: "./spots/santan.webp"
+  artist: "江上清风1961"
+  license: "CC BY 3.0"
+  licenseUrl: "https://creativecommons.org/licenses/by/3.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96%E4%B8%89%E6%BD%AD%E5%8D%B0%E6%9C%88,_2007-08-16.jpg"
+  source: "Wikimedia Commons"

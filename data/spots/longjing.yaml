@@ -33,3 +33,11 @@ en:
   sources:
     - title: "Wikipedia · West Lake Longjing"
       url: "https://zh.wikipedia.org/wiki/西湖龙井"
+
+image:
+  src: "./spots/longjing.webp"
+  artist: "Tyg728"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E4%BA%95%E6%9D%91%E8%8C%B6%E5%9B%AD.jpg"
+  source: "Wikimedia Commons"

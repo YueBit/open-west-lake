@@ -33,3 +33,11 @@ en:
   sources:
     - title: "Wikipedia · Evening Bell at Nanping Hill"
       url: "https://zh.wikipedia.org/wiki/南屏晚钟"
+
+image:
+  src: "./spots/nanping.webp"
+  artist: "Tyg728"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E5%87%80%E6%85%88%E5%AF%BA.jpg"
+  source: "Wikimedia Commons"

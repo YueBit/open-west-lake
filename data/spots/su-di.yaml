@@ -49,3 +49,11 @@ en:
       url: "https://zh.wikisource.org/wiki/軾在潁州與趙德麟同治西湖未成改揚州三月十六日湖成德麟有詩見懷次韻"
     - title: "Wikipedia · Su Causeway"
       url: "https://zh.wikipedia.org/wiki/苏堤"
+
+image:
+  src: "./spots/su-di.webp"
+  artist: "Yumeto"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:20250715_Su_Di.jpg"
+  source: "Wikimedia Commons"

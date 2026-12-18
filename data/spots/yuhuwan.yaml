@@ -35,3 +35,11 @@ en:
       url: "https://zh.wikipedia.org/wiki/西湖"
     - title: "Wikipedia · Yanggong Causeway"
       url: "https://zh.wikipedia.org/wiki/杨公堤"
+
+image:
+  src: "./spots/yuhuwan.webp"
+  artist: "吴越勵氏"
+  license: "CC BY-SA 2.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0/"
+  sourceUrl: "https://www.flickr.com/photos/80126834@N05/8101690538"
+  source: "Flickr"

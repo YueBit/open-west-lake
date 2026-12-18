@@ -782,6 +782,42 @@ button {
   color: var(--muted);
 }
 
+.detail-figure {
+  margin: 0 0 18px;
+}
+
+.detail-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #e8eee6;
+  box-shadow: 0 3px 12px rgba(23, 63, 56, 0.12);
+}
+
+.detail-figure figcaption {
+  margin-top: 6px;
+  font-size: 10.5px;
+  line-height: 1.55;
+  color: #8a7f6e;
+  text-align: right;
+  word-break: break-word;
+}
+
+.detail-figure figcaption a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(138, 127, 110, 0.45);
+  text-underline-offset: 2px;
+}
+
+.detail-figure figcaption a:hover {
+  color: var(--accent);
+}
+
 .detail-lead {
   margin: 0 0 18px;
   font-family: var(--serif);

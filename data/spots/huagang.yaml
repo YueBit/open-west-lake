@@ -33,3 +33,11 @@ en:
   sources:
     - title: "Wikipedia · Viewing Fish at Flower Harbor"
       url: "https://zh.wikipedia.org/wiki/花港观鱼"
+
+image:
+  src: "./spots/huagang.webp"
+  artist: "钉钉"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E6%B8%AF%E8%A7%82%E9%B1%BC.jpg"
+  source: "Wikimedia Commons"

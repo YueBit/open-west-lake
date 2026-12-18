@@ -33,3 +33,11 @@ en:
   sources:
     - title: "Wikipedia · Orioles Singing in the Willows"
       url: "https://zh.wikipedia.org/wiki/柳浪闻莺"
+
+image:
+  src: "./spots/liulang.webp"
+  artist: "Zhou Guanhuai"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96%E5%8D%81%E6%99%AF-%E6%9F%B3%E6%B5%AA%E9%97%BB%E8%8E%BA.jpg"
+  source: "Wikimedia Commons"

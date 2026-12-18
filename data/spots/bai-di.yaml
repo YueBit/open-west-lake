@@ -49,3 +49,11 @@ en:
       url: "https://zh.wikipedia.org/wiki/白堤"
     - title: "Wikisource · Spring Stroll on Qiantang Lake"
       url: "https://zh.wikisource.org/wiki/錢塘湖春行"
+
+image:
+  src: "./spots/bai-di.webp"
+  artist: "三猎"
+  license: "CC BY-SA 4.0"
+  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E5%A0%A4%E6%A1%83%E8%8A%B16.jpg"
+  source: "Wikimedia Commons"

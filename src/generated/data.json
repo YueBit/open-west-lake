@@ -82,6 +82,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/bai-di.webp",
+        "artist": "三猎",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E5%A0%A4%E6%A1%83%E8%8A%B16.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "bai-di.yaml"
     },
     {
@@ -136,6 +144,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/baochu.webp",
+        "artist": "Yinweichen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Baochu_Pagoda.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "baochu.yaml"
     },
     {
@@ -189,6 +205,14 @@
             "url": "https://zh.wikipedia.org/wiki/吴山_(杭州)"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/chenghuang.webp",
+        "artist": "zhiyin586@163.com",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E_%E5%90%B4%E5%B1%B1%E5%9F%8E%E9%9A%8D%E9%98%81_-_panoramio.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "chenghuang.yaml"
     },
@@ -266,6 +290,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/duanqiao.webp",
+        "artist": "94rain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Duanqiao_on_a_snowy_day,_Westlake,_Hangzhou_-_20181209.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "duanqiao.yaml"
     },
     {
@@ -331,6 +363,14 @@
             "url": "https://zh.wikipedia.org/wiki/郭庄"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/guozhuang.webp",
+        "artist": "猫猫的日记本",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fenyang_Villa_08_2014-11.JPG",
+        "source": "Wikimedia Commons"
       },
       "_file": "guozhuang.yaml"
     },
@@ -408,6 +448,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/gushan.webp",
+        "artist": "ping lin",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%AD%A4%E5%B1%B1%E9%81%A0%E7%9C%BA_-_panoramio_(1).jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "gushan.yaml"
     },
     {
@@ -465,6 +513,14 @@
             "url": "https://zh.wikipedia.org/wiki/花港观鱼"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/huagang.webp",
+        "artist": "钉钉",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E6%B8%AF%E8%A7%82%E9%B1%BC.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "huagang.yaml"
     },
@@ -530,6 +586,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/hupao.webp",
+        "artist": "Sh1019",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hupao.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "hupao.yaml"
     },
     {
@@ -588,6 +652,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/huxin.webp",
+        "artist": "Bjoertvedt",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:West_Lake_IMG_8759_huxin_pavillion_island.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "huxin.yaml"
     },
     {
@@ -639,6 +711,14 @@
             "url": "https://zh.wikipedia.org/wiki/九溪十八涧"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/jiu-xi.webp",
+        "artist": "BetacommandBot",
+        "license": "Public domain",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%BA%AA%E7%83%9F%E6%A0%91.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "jiu-xi.yaml"
     },
@@ -701,6 +781,14 @@
             "url": "https://zh.wikipedia.org/wiki/雷峰塔"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/leifeng.webp",
+        "artist": "Yinweichen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_at_Dusk.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "leifeng.yaml"
     },
@@ -780,6 +868,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/lingyin.webp",
+        "artist": "Tyg728",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hangzhou_Lingyin-Temple_20161003.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "lingyin.yaml"
     },
     {
@@ -835,6 +931,14 @@
             "url": "https://zh.wikipedia.org/wiki/柳浪闻莺"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/liulang.webp",
+        "artist": "Zhou Guanhuai",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96%E5%8D%81%E6%99%AF-%E6%9F%B3%E6%B5%AA%E9%97%BB%E8%8E%BA.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "liulang.yaml"
     },
@@ -898,6 +1002,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/longjing.webp",
+        "artist": "Tyg728",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E9%BE%99%E4%BA%95%E6%9D%91%E8%8C%B6%E5%9B%AD.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "longjing.yaml"
     },
     {
@@ -949,6 +1061,14 @@
             "url": "https://zh.wikipedia.org/wiki/满觉陇"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/manjue.webp",
+        "artist": "吴越勵氏",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/80126834@N05/8101676659",
+        "source": "Flickr"
       },
       "_file": "manjue.yaml"
     },
@@ -1012,6 +1132,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/maojiabu.webp",
+        "artist": "Liuxingy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E8%A5%BF%E6%B9%96%E8%8C%85%E5%AE%B6%E5%9F%A0.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "maojiabu.yaml"
     },
     {
@@ -1069,6 +1197,14 @@
             "url": "https://zh.wikipedia.org/wiki/南屏晚钟"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/nanping.webp",
+        "artist": "Tyg728",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%87%80%E6%85%88%E5%AF%BA.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "nanping.yaml"
     },
@@ -1146,6 +1282,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/pinghu.webp",
+        "artist": "钉钉",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Autumn_Moon_Over_the_Calm_Lake.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "pinghu.yaml"
     },
     {
@@ -1203,6 +1347,14 @@
             "url": "https://zh.wikipedia.org/wiki/钱王祠"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/qianwangci.webp",
+        "artist": "Marcushsu",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Qian_Wang_Temple_front.JPG",
+        "source": "Wikimedia Commons"
       },
       "_file": "qianwangci.yaml"
     },
@@ -1278,6 +1430,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/quyuan.webp",
+        "artist": "zhiyin586@163.com",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96._%E6%9B%B2%E9%99%A2%E9%A3%8E%E8%8D%B7_-_panoramio.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "quyuan.yaml"
     },
     {
@@ -1335,6 +1495,14 @@
             "url": "https://zh.wikipedia.org/wiki/阮公墩"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/ruan.webp",
+        "artist": "User:CatOnMars",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruangongdun_20230716_114205.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "ruan.yaml"
     },
@@ -1394,6 +1562,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/santan.webp",
+        "artist": "江上清风1961",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96%E4%B8%89%E6%BD%AD%E5%8D%B0%E6%9C%88,_2007-08-16.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "santan.yaml"
     },
     {
@@ -1445,6 +1621,14 @@
             "url": "https://zh.wikipedia.org/wiki/双峰插云"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/shuangfeng.webp",
+        "artist": "松照庵",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E9%AB%98%E5%B3%B0%E9%A0%82%E8%A7%80%E6%99%AF%E5%8F%B0.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "shuangfeng.yaml"
     },
@@ -1527,6 +1711,14 @@
             "url": "https://zh.wikipedia.org/wiki/苏堤"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/su-di.webp",
+        "artist": "Yumeto",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:20250715_Su_Di.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "su-di.yaml"
     },
@@ -1618,6 +1810,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/xiling-qiao.webp",
+        "artist": "钉钉",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xiling_Bridge,_Hangzhou.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "xiling-qiao.yaml"
     },
     {
@@ -1677,6 +1877,14 @@
             "url": "https://zh.wikipedia.org/wiki/杨公堤"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/yanggong.webp",
+        "artist": "钉钉",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E6%9D%A8%E5%85%AC%E5%A0%A4.jpg",
+        "source": "Wikimedia Commons"
       },
       "_file": "yanggong.yaml"
     },
@@ -1754,6 +1962,14 @@
           }
         ]
       },
+      "image": {
+        "src": "./spots/yuewang.webp",
+        "artist": "Liuxingy",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E5%B2%B3%E7%8E%8B%E5%BA%99.jpg",
+        "source": "Wikimedia Commons"
+      },
       "_file": "yuewang.yaml"
     },
     {
@@ -1811,6 +2027,14 @@
             "url": "https://zh.wikipedia.org/wiki/杨公堤"
           }
         ]
+      },
+      "image": {
+        "src": "./spots/yuhuwan.webp",
+        "artist": "吴越勵氏",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "sourceUrl": "https://www.flickr.com/photos/80126834@N05/8101690538",
+        "source": "Flickr"
       },
       "_file": "yuhuwan.yaml"
     }

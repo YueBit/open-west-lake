@@ -31,3 +31,11 @@ en:
   sources:
     - title: "Wikipedia · Nine Creeks and Eighteen Gullies"
       url: "https://zh.wikipedia.org/wiki/九溪十八涧"
+
+image:
+  src: "./spots/jiu-xi.webp"
+  artist: "BetacommandBot"
+  license: "Public domain"
+  licenseUrl: "https://creativecommons.org/publicdomain/mark/1.0/"
+  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E4%B9%9D%E6%BA%AA%E7%83%9F%E6%A0%91.jpg"
+  source: "Wikimedia Commons"
