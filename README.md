@@ -47,7 +47,6 @@ Push to `main`, and make sure **Settings → Pages → Build and deployment → 
 
 - Code: [MIT](./LICENSE)
 - Text and map: [CC BY-SA 4.0](./LICENSE-CONTENT)
-- Place photos: from Wikimedia Commons / Flickr, with author and license shown on each place page
 - Heading font: 字制区喜脉体 / FontQu Smile — see `src/assets/fonts/README.md`
 
 The map is a schematic, not to scale, and not for navigation. Content is compiled from public sources; if you spot an error, open an issue or PR with a source if you can.
@@ -115,7 +114,6 @@ en:               # 英文内容
 
 - 代码：[MIT](./LICENSE)
 - 文字与地图：[CC BY-SA 4.0](./LICENSE-CONTENT)
-- 景点照片：来自 Wikimedia Commons / Flickr，作者与授权见各景点详情页
 - 标题字体：字制区喜脉体（FontQu Smile），见 `src/assets/fonts/README.md`
 
 地图只是示意图，不按真实比例，不能用于实际导航。内容整理自公开资料，发现问题欢迎开 Issue 或 PR，最好顺手带上出处。

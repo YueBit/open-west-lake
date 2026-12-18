@@ -33,11 +33,3 @@ en:
   sources:
     - title: "Wikisource · Watching Snow at Mid-Lake Pavilion"
       url: "https://zh.wikisource.org/wiki/湖心亭看雪"
-
-image:
-  src: "./spots/huxin.webp"
-  artist: "Bjoertvedt"
-  license: "CC BY-SA 4.0"
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File:West_Lake_IMG_8759_huxin_pavillion_island.jpg"
-  source: "Wikimedia Commons"

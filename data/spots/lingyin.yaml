@@ -45,11 +45,3 @@ en:
   sources:
     - title: "Wikipedia · Lingyin Temple"
       url: "https://zh.wikipedia.org/wiki/灵隐寺"
-
-image:
-  src: "./spots/lingyin.webp"
-  artist: "Tyg728"
-  license: "CC BY-SA 4.0"
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hangzhou_Lingyin-Temple_20161003.jpg"
-  source: "Wikimedia Commons"

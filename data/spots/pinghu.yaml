@@ -45,11 +45,3 @@ en:
   sources:
     - title: "Wikipedia · Autumn Moon over the Calm Lake"
       url: "https://zh.wikipedia.org/wiki/平湖秋月"
-
-image:
-  src: "./spots/pinghu.webp"
-  artist: "钉钉"
-  license: "CC BY-SA 4.0"
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File:Autumn_Moon_Over_the_Calm_Lake.jpg"
-  source: "Wikimedia Commons"

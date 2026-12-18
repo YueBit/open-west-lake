@@ -33,11 +33,3 @@ en:
   sources:
     - title: "Wikipedia · Leifeng Pagoda"
       url: "https://zh.wikipedia.org/wiki/雷峰塔"
-
-image:
-  src: "./spots/leifeng.webp"
-  artist: "Yinweichen"
-  license: "CC BY-SA 4.0"
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_at_Dusk.jpg"
-  source: "Wikimedia Commons"

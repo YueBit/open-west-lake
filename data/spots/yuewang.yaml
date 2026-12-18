@@ -45,11 +45,3 @@ en:
   sources:
     - title: "Wikipedia · Yue Fei Temple"
       url: "https://zh.wikipedia.org/wiki/岳王庙"
-
-image:
-  src: "./spots/yuewang.webp"
-  artist: "Liuxingy"
-  license: "CC BY-SA 4.0"
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E6%B9%96_%E5%B2%B3%E7%8E%8B%E5%BA%99.jpg"
-  source: "Wikimedia Commons"

@@ -32,20 +32,6 @@ const spots = fs
         !Number.isFinite(spot.y) || spot.y < 0 || spot.y > 900) {
       throw new Error(`${file}: coordinates must be within the 1200×900 map`);
     }
-    if (spot.image !== undefined) {
-      if (typeof spot.image !== "object" || spot.image === null) {
-        throw new Error(`${file}: image must be a mapping`);
-      }
-      for (const key of ["src", "artist", "license", "licenseUrl", "sourceUrl"]) {
-        if (typeof spot.image[key] !== "string" || !spot.image[key].trim()) {
-          throw new Error(`${file}: image.${key} must be a non-empty string`);
-        }
-      }
-      const imagePath = path.join(root, "public", spot.image.src.replace(/^\.\//, ""));
-      if (!fs.existsSync(imagePath)) {
-        throw new Error(`${file}: image not found: ${spot.image.src}`);
-      }
-    }
     if (spot.en !== undefined) {
       requireText(spot.en, ["name", "summary", "story"], `${file}.en`);
     }

@@ -33,11 +33,3 @@ en:
   sources:
     - title: "Wikipedia · Hupao Spring"
       url: "https://zh.wikipedia.org/wiki/虎跑泉"
-
-image:
-  src: "./spots/hupao.webp"
-  artist: "Sh1019"
-  license: "CC BY-SA 3.0"
-  licenseUrl: "http://creativecommons.org/licenses/by-sa/3.0/"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File:Hupao.jpg"
-  source: "Wikimedia Commons"

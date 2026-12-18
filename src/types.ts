@@ -11,15 +11,6 @@ export interface Source {
   url: string;
 }
 
-export interface SpotImage {
-  src: string;
-  artist: string;
-  license: string;
-  licenseUrl: string;
-  sourceUrl: string;
-  source?: string;
-}
-
 export interface SpotText {
   name: string;
   /** Short label used on the map when the full name would be too long. */
@@ -41,7 +32,6 @@ export interface Spot extends SpotText {
   x: number;
   y: number;
   order?: number;
-  image?: SpotImage;
   en?: SpotText;
 }
 

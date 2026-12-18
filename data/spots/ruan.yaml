@@ -33,11 +33,3 @@ en:
   sources:
     - title: "Wikipedia · Ruandun Island"
       url: "https://zh.wikipedia.org/wiki/阮公墩"
-
-image:
-  src: "./spots/ruan.webp"
-  artist: "User:CatOnMars"
-  license: "CC BY-SA 4.0"
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File:Ruangongdun_20230716_114205.jpg"
-  source: "Wikimedia Commons"

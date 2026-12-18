@@ -33,11 +33,3 @@ en:
   sources:
     - title: "Wikipedia · Qian Wang Shrine"
       url: "https://zh.wikipedia.org/wiki/钱王祠"
-
-image:
-  src: "./spots/qianwangci.webp"
-  artist: "Marcushsu"
-  license: "CC BY-SA 3.0"
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File:Qian_Wang_Temple_front.JPG"
-  source: "Wikimedia Commons"

@@ -33,11 +33,3 @@ en:
   sources:
     - title: "Wikipedia · Guo Zhuang"
       url: "https://zh.wikipedia.org/wiki/郭庄"
-
-image:
-  src: "./spots/guozhuang.webp"
-  artist: "猫猫的日记本"
-  license: "CC BY-SA 4.0"
-  licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0"
-  sourceUrl: "https://commons.wikimedia.org/wiki/File:Fenyang_Villa_08_2014-11.JPG"
-  source: "Wikimedia Commons"
