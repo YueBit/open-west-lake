@@ -7,7 +7,7 @@
 1. **修订内容**：编辑 `data/spots/<id>.yaml` 中的简介、故事、诗词、人物或来源。
 2. **新增景点**：复制一个现有 YAML 文件并修改字段，确认 `id` 唯一。
 3. **新增路线**：编辑 `data/routes.yaml`，`spots` 中引用已存在的景点 id。
-4. **改进地图与界面**：`src/components/WestLakeMap.tsx` 是手绘 SVG 地图与交互逻辑。
+4. **改进地图与界面**：`src/components/LakeLandscape.tsx` 是 AI 生成的漫画风 SVG 示意图，`src/components/WestLakeMap.tsx` 负责地图交互。
 5. **报告问题**：提交 Issue，说明页面、期望结果与实际结果；内容问题请尽量附来源。
 
 ## 内容约定

@@ -70,7 +70,7 @@ const zh: UiStrings = {
   siteTitle: "开放西湖 · Open West Lake",
   spotTitle: (name) => `${name} · 开放西湖`,
   metaDescription:
-    "开放西湖 — 一张手绘漫画地图，带你逛遍西湖十景与千年故事。开源、可协作的西湖导览 wiki。",
+    "开放西湖 — 一张 AI 生成的漫画风示意图，带你逛遍西湖十景与千年故事。开源、可协作的西湖导览 wiki。",
   heroKicker: "杭州 · 西湖漫游指南",
   heroTitle: "湖山有故事",
   heroDesc: (spots, routes) => `${spots} 处景点　/　${routes} 条主题路线`,
@@ -91,21 +91,21 @@ const zh: UiStrings = {
   sourcesHeading: "资料来源与延伸阅读",
   contributeA: "发现错误或想补充故事？欢迎在 GitHub 上编辑",
   contributeB: "并提交 PR。",
-  mapCredit: "手绘示意图 · CC BY-SA 4.0",
+  mapCredit: "AI 生成示意图 · CC BY-SA 4.0",
   mapHintDesktop: "滚轮缩放 · 拖拽平移 · 点击标记查看故事",
   mapHintMobile: "点击圆点查看景点 · 双指缩放地图",
   zoomIn: "放大",
   zoomOut: "缩小",
   resetView: "重置视图",
-  mapAria: "西湖手绘导览地图",
+  mapAria: "西湖导览示意图",
   mapControlsAria: "地图缩放控制",
   markerAria: (name, type) => `${name}（${type}）`,
   aboutTitle: "关于开放西湖",
   aboutIntro:
-    "「开放西湖」是一个开源的手绘西湖导览与 wiki。我们希望用一张温暖的手绘地图，把西湖的景点、历史、诗词与传说连成一张可以自由探索的知识网络。",
+    "「开放西湖」是一个开源的西湖导览与 wiki。我们希望用一张温暖的 AI 生成漫画风地图，把西湖的景点、历史、诗词与传说连成一张可以自由探索的知识网络。",
   aboutMapHeading: "地图说明",
   aboutMapBody:
-    "地图为手绘示意图，不按真实地理比例绘制；景点位置使用地图像素坐标，方便绘制与标注，不能用于实际导航。",
+    "地图为 AI 生成的漫画风示意图，不按真实地理比例绘制；景点位置使用地图像素坐标，方便标注与展示，不能用于实际导航。",
   aboutContributeHeading: "如何贡献",
   aboutLi1a: "新增或修订景点：编辑 ",
   aboutLi1b: "（坐标需为 1200×900 画布内的像素值），提交 Pull Request。",
@@ -114,7 +114,7 @@ const zh: UiStrings = {
   aboutLi3: "构建时脚本会校验字段与路线引用，CI 会自动构建并部署到 GitHub Pages。",
   aboutLicenseHeading: "许可与免责",
   aboutLicenseBody:
-    "代码以 MIT 许可发布，文字内容与手绘地图以 CC BY-SA 4.0 发布。内容整理自公开资料，仅供参考；如发现史实或引文错误，欢迎指出并修订。",
+    "代码以 MIT 许可发布，文字内容与 AI 生成地图以 CC BY-SA 4.0 发布。内容整理自公开资料，仅供参考；如发现史实或引文错误，欢迎指出并修订。",
   aboutFoot: "开放西湖 · Open West Lake",
 };
 
@@ -130,7 +130,7 @@ const en: UiStrings = {
   siteTitle: "Open West Lake · Hangzhou",
   spotTitle: (name) => `${name} · Open West Lake`,
   metaDescription:
-    "Open West Lake — a hand-drawn map guide to the Ten Scenes of West Lake and a thousand years of stories. An open, collaborative wiki.",
+    "Open West Lake — an AI-generated illustrated guide to the Ten Scenes of West Lake and a thousand years of stories. An open, collaborative wiki.",
   heroKicker: "HANGZHOU · WEST LAKE GUIDE",
   heroTitle: "A Lake Full of Stories",
   heroDesc: (spots, routes) => `${spots} places · ${routes} themed routes`,
@@ -151,21 +151,21 @@ const en: UiStrings = {
   sourcesHeading: "Sources & Further Reading",
   contributeA: "Found an error or want to add a story? Edit ",
   contributeB: " on GitHub and open a pull request.",
-  mapCredit: "Illustrated map · CC BY-SA 4.0",
+  mapCredit: "AI-generated illustration · CC BY-SA 4.0",
   mapHintDesktop: "Scroll to zoom · Drag to pan · Click a marker for its story",
   mapHintMobile: "Tap a dot to explore · Pinch to zoom",
   zoomIn: "Zoom in",
   zoomOut: "Zoom out",
   resetView: "Reset view",
-  mapAria: "Hand-drawn guide map of West Lake",
+  mapAria: "Guide map of West Lake",
   mapControlsAria: "Map zoom controls",
   markerAria: (name, type) => `${name} (${type})`,
   aboutTitle: "About Open West Lake",
   aboutIntro:
-    "Open West Lake is an open-source guide and wiki. Explore the hand-drawn map to discover the history, poetry and legends behind the places around West Lake.",
+    "Open West Lake is an open-source guide and wiki. Explore the AI-generated illustrated map to discover the history, poetry and legends behind the places around West Lake.",
   aboutMapHeading: "About the Map",
   aboutMapBody:
-    "This illustrated map is not to scale. Markers use pixel coordinates rather than geographic coordinates. Use it to explore the lake’s stories, not for navigation.",
+    "This AI-generated schematic map is not to scale. Markers use pixel coordinates rather than geographic coordinates. Use it to explore the lake’s stories, not for navigation.",
   aboutContributeHeading: "How to Contribute",
   aboutLi1a: "Add or edit a place: edit ",
   aboutLi1b: " (coordinates are pixels on the 1200×900 canvas) and open a pull request.",
@@ -175,7 +175,7 @@ const en: UiStrings = {
     "The build script validates fields and route references; CI builds and deploys to GitHub Pages automatically.",
   aboutLicenseHeading: "License & Disclaimer",
   aboutLicenseBody:
-    "Code is released under MIT; text content and the hand-drawn map are released under CC BY-SA 4.0. Content is compiled from public sources for reference only. If you spot a factual or citation error, please point it out and help revise it.",
+    "Code is released under MIT; text content and the AI-generated map are released under CC BY-SA 4.0. Content is compiled from public sources for reference only. If you spot a factual or citation error, please point it out and help revise it.",
   aboutFoot: "Open West Lake",
 };
 
