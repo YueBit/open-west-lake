@@ -1,139 +1,152 @@
 <p align="center">
-  <img src="public/favicon.png" alt="开放西湖 Open West Lake" width="160" />
+  <img src="public/favicon.png" alt="开放西湖 · Open West Lake" width="160" />
 </p>
 
 # 开放西湖 · Open West Lake
 
-> 一张手绘漫画地图，带你逛遍西湖十景与千年故事。开源、可协作的西湖导览与 wiki。
+> 沿着湖岸和长堤慢慢走，看看桥、寺院、园林与山丘留下的故事。
 
-「开放西湖」是一个纯静态的开源导览网站：以一张手绘风格的西湖示意图为底，在地图上标记景点、历史故事、人物与诗词，所有内容都存放在仓库的文本文件里，任何人都可以通过 Pull Request 一起修订和补充。
+> Walk the lake’s edges and causeways. Find the stories held by its bridges, temples, gardens and hills.
 
-## 特性
+「开放西湖」是一份开源的杭州西湖导览与 wiki。手绘地图标出湖边景点；每个点都可以通往一段历史、一首诗，或一个流传已久的故事。景点和路线资料以 YAML 保存，任何人都可以修订、补充，再通过 pull request 与大家分享。
 
-- **手绘漫画地图**：1200×900 的 SVG 手绘示意图，支持滚轮/双指缩放、拖拽平移、重置视图
-- **中英文切换**：顶部按钮一键切换中文/English，界面、地图标注、景点与路线内容全部双语，选择会保存在本地
-- **像素坐标标注**：景点位置直接使用地图像素坐标，新增景点只需在 YAML 里填两个数字
-- **景点 wiki**：每个景点包含简介、历史故事、相关诗词、人物、标签与资料来源
-- **主题路线**：内置「西湖十景环湖」「诗词之路」「传说与忠魂」等路线，地图上连线并编号
-- **全文搜索**：按景点名、别名、人物、诗句、故事内容搜索
-- **深链接**：`#/spot/<id>` 可直接分享到某个景点
-- **纯静态、无后端**：Vite + React + TypeScript，构建时校验数据，GitHub Actions 自动部署到 GitHub Pages
-- **响应式**：桌面端「地图 + 侧栏」，移动端「地图 + 下方内容区」，支持触屏双指缩放
+**Open West Lake** is an open-source guide and wiki to West Lake in Hangzhou. A hand-drawn map marks places around the water, each with a history, a poem or a story passed down over time. Spot and route data live in YAML files; anyone can correct them or add new material through a pull request.
 
-## 本地开发
+## 特性 · Features
 
-需要 Node.js 18+。
+| 中文 | English |
+| --- | --- |
+| **手绘地图**：1200 × 900 SVG 示意图，支持缩放、拖拽和平移。 | **Illustrated map:** a 1200 × 900 SVG schematic; zoom, drag and pan to explore. |
+| **中英文切换**：界面、地图标注、景点和路线可切换语言，选择会保存在本地。 | **Chinese and English:** switch the interface, map labels, places and routes; your choice is saved on this device. |
+| **景点故事**：查看简介、历史、诗词、相关人物、标签与资料来源。 | **Place guides:** read summaries, history, poetry, related people, tags and sources. |
+| **主题路线**：沿着景点顺序漫游，路线在地图上连线并编号。 | **Walking routes:** follow a themed sequence, shown with a numbered line on the map. |
+| **全文搜索**：按名称、别名、人物、诗句或故事查找景点。 | **Search:** find places by name, alias, person, poem or story. |
+| **可分享的链接**：`#/spot/<id>` 可直接打开一个景点。 | **Shareable links:** `#/spot/<id>` opens a place directly. |
+| **静态、无后端**：Vite、React 与 TypeScript 构建，由 GitHub Actions 部署到 GitHub Pages。 | **Static, no backend:** built with Vite, React and TypeScript; GitHub Actions deploys it to GitHub Pages. |
+| **适配手机与桌面**：小屏上地图在上、内容在下；支持触屏操作。 | **Desktop and mobile:** the map sits above the guide on small screens, with touch controls. |
+
+## 本地开发 · Local development
+
+需要 Node.js 18 或更高版本。
+
+Requires Node.js 18 or later.
 
 ```bash
 npm install
-npm run dev      # 启动开发服务器
-npm run build    # 校验数据 + 类型检查 + 构建到 dist/
-npm run preview  # 预览构建结果
+npm run dev      # 启动开发服务器 / Start the development server
+npm run build    # 校验数据、类型检查并构建 / Validate data, type-check and build
+npm run preview  # 预览生产构建 / Preview the production build
 ```
 
-`npm run dev` / `npm run build` 会先运行 `scripts/build-data.mjs`，把 `data/spots/*.yaml` 和 `data/routes.yaml` 编译成 `src/generated/data.json`，并校验字段、路线引用与 `en` 翻译块。
+开发和构建前，`scripts/build-data.mjs` 会将 `data/spots/*.yaml` 与 `data/routes.yaml` 编译为 `src/generated/data.json`，并检查必填字段、地图坐标、路线引用和英文翻译块。
 
-界面语言按「本地保存的选择 → 浏览器语言」自动决定，并可在页面右上角随时切换。
+Before development and production builds, `scripts/build-data.mjs` compiles `data/spots/*.yaml` and `data/routes.yaml` into `src/generated/data.json`. It checks required fields, map coordinates, route references and English translation blocks.
 
-## 目录结构
+首次打开时，界面语言根据浏览器设置选择；之后优先使用你上次保存的选择。可随时在页面右上角切换。
+
+On your first visit, the interface follows your browser language. After that, it uses your saved choice. Switch languages at any time from the top-right corner.
+
+## 目录结构 · Project structure
 
 ```
 data/
-  spots/            每个景点一个 YAML 文件
-  routes.yaml       主题路线
+  spots/              每个景点一个 YAML 文件 / One YAML file per place
+  routes.yaml         主题路线 / Themed routes
 scripts/
-  build-data.mjs    YAML → JSON，并做基础校验
+  build-data.mjs      编译数据并校验 / Compile and validate data
 src/
   components/
-    WestLakeMap.tsx 手绘 SVG 地图、缩放平移、标记点
-    DetailPanel.tsx 景点详情面板
-  App.tsx           页面布局、搜索、路线、hash 路由
-  styles.css        宣纸底 + 黛青/朱红的视觉样式
+    WestLakeMap.tsx   SVG 地图与交互 / SVG map and controls
+    DetailPanel.tsx   景点详情 / Place details
+  App.tsx             布局、搜索、路线与链接 / Layout, search, routes and links
+  styles.css          页面样式 / Page styles
 .github/workflows/
-  deploy-pages.yml  推送到 main 后自动部署 GitHub Pages
+  deploy-pages.yml    GitHub Pages 自动部署 / GitHub Pages deployment
 ```
 
-## 添加或修订一个景点
+## 添加或修订景点 · Add or edit a place
 
-在 `data/spots/` 下新建 `<id>.yaml`（例如 `duanqiao.yaml`），参考现有文件填写：
+在 `data/spots/` 下新建 `<id>.yaml`，也可以从现有文件复制一个作为起点。下面以断桥为例：
+
+Create `data/spots/<id>.yaml`, or copy an existing file to get started. This example uses Broken Bridge:
 
 ```yaml
-id: duanqiao            # 唯一 id，也是 URL 中的标识
+id: duanqiao            # 唯一 ID，也是链接中的标识 / Unique ID, also used in links
 name: 断桥残雪
 aliases: [断桥]
-type: 桥堤               # 桥堤 / 园林 / 古迹 / 寺观 / 山水（可扩展）
+type: 桥堤               # 桥堤 / 园林 / 古迹 / 寺观 / 山水 — Causeway / Garden / Historic site / Temple / Landscape
 region: 北山
-x: 840                  # 地图像素坐标，画布 1200 × 900
+x: 840                  # 地图画布像素坐标 / Pixel coordinates on the map
 y: 231
-order: 1
+order: 1                 # 可选：列表顺序 / Optional: list order
 summary: 一句话简介
 story: |
   第一段故事……
 
   第二段故事……
-poem:                   # 可选
+poem:                   # 可选 / Optional
   title: 断桥残雪
   author: 王洧（宋）
   lines:
     - 望湖亭外半青山，跨水修梁影亦寒。
-people: [许仙, 白娘子]   # 可选
-tags: [西湖十景, 传说]    # 可选
-sources:                # 建议填写，方便核对
+people: [许仙, 白娘子]   # 可选 / Optional
+tags: [西湖十景, 传说]   # 可选 / Optional
+sources:                # 建议填写，方便核对 / Add sources to help readers verify details
   - title: 维基百科 · 西湖十景
     url: https://zh.wikipedia.org/wiki/西湖十景
-en:                     # 英文翻译（可选，建议补充）
+en:                     # 英文内容 / English text
   name: Lingering Snow at Broken Bridge
-  label: Broken Bridge    # 可选：地图上显示的短名称
+  label: Broken Bridge    # 可选：地图短标签 / Optional: short map label
   aliases: [Broken Bridge]
-  summary: One-line summary in English
+  summary: A short description in English.
   story: |
-    English story paragraphs...
-  tip: Optional visitor tip in English
+    A story in English...
+  tip: A visitor tip in English.
   people: [Xu Xian, Lady White Snake]
   tags: [Ten Scenes, Legend]
 ```
 
-> 坐标原点在左上角，x 向右、y 向下；当前地图只绘出了西湖核心环湖区域，新增景点前可以先本地 `npm run dev` 在控制台里调试坐标。
+坐标原点在画布左上角，`x` 向右、`y` 向下。地图不按真实地理比例绘制，只标出西湖及周边的示意位置，不能用于实际导航。
 
-主题路线在 `data/routes.yaml` 中维护：
+The coordinate origin is the canvas’s top-left corner: `x` increases to the right and `y` downward. The map is schematic, not to scale, and its markers are not for navigation.
+
+路线写在 `data/routes.yaml`。每条路线列出已有景点的 ID；英文名称和简介放在 `en` 块中：
+
+Routes live in `data/routes.yaml`. List existing place IDs in `spots`; add an English name and description in the `en` block:
 
 ```yaml
 routes:
-  - id: shijin
-    name: 西湖十景环湖
-    description: 路线简介
-    spots: [duanqiao, pinghu, su-di]
+  - id: baidi
+    name: 白堤孤山
+    description: 从断桥沿白堤向西南走，经平湖秋月与孤山。
+    en:
+      name: Bai Causeway and Solitary Hill
+      description: Walk southwest from Broken Bridge along Bai Causeway, past Autumn Moon and Solitary Hill.
+    spots: [duanqiao, bai-di, pinghu, gushan]
 ```
 
-提交 PR 前请先运行 `npm run build`，确认数据校验和构建通过。更详细的约定见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
+提交 pull request 前运行 `npm run build`。贡献规范见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
-## 部署到 GitHub Pages
+Run `npm run build` before opening a pull request. See [CONTRIBUTING.md](./CONTRIBUTING.md) for contribution guidelines.
 
-1. 在 GitHub 创建公开仓库 `open-west-lake`，把本仓库推送到 `main` 分支。
-2. 打开仓库 **Settings → Pages**，把 **Build and deployment → Source** 设为 **GitHub Actions**。
-3. 推送后 `.github/workflows/deploy-pages.yml` 会自动构建并发布，地址通常为 `https://<你的用户名>.github.io/open-west-lake/`。
-4. 如果绑定自定义域名，在 Pages 设置里填写域名即可；Vite 使用相对路径（`base: "./"`），无需改配置。
+## 部署到 GitHub Pages · Deploy to GitHub Pages
 
-## 许可
+1. 将仓库推送到 GitHub 的 `main` 分支。
+2. 在仓库 **Settings → Pages** 中，将 **Build and deployment → Source** 设为 **GitHub Actions**。
+3. 推送后，`.github/workflows/deploy-pages.yml` 会自动构建并部署。默认地址格式为 `https://<用户名>.github.io/open-west-lake/`。
+4. 使用自定义域名时，在 Pages 设置中填写域名。Vite 使用相对路径，无需修改配置。
 
-- 代码：[MIT](./LICENSE)
-- 文字内容与手绘地图：[CC BY-SA 4.0](./LICENSE-CONTENT)
-- 标题字体：字制区喜脉体 / FontQu Smile（免费可商用，已按本站用字子集化，见 `src/assets/fonts/README.md`）
+1. Push the repository to the `main` branch on GitHub.
+2. In **Settings → Pages**, set **Build and deployment → Source** to **GitHub Actions**.
+3. A push triggers `.github/workflows/deploy-pages.yml` to build and deploy the site. The default URL format is `https://<username>.github.io/open-west-lake/`.
+4. To use a custom domain, enter it in Pages settings. Vite uses relative paths, so no configuration change is needed.
 
-地图为手绘示意图，不按真实地理比例绘制，仅用于导览与展示，不能用于实际导航。文字内容整理自公开资料（主要参考维基百科等），仅供参考；如发现错误欢迎提交 Issue / PR 修订。
+## 许可与说明 · License and notes
 
----
+- 代码 · Code: [MIT](./LICENSE)
+- 文字内容与手绘地图 · Text and illustrated map: [CC BY-SA 4.0](./LICENSE-CONTENT)
+- 标题字体 · Heading font: 字制区喜脉体 / FontQu Smile. See `src/assets/fonts/README.md` for details.
 
-## English
+地图为手绘示意图，不按真实地理比例绘制，不能用于实际导航。文字内容整理自公开资料，仅供参考；欢迎通过 Issue 或 pull request 指出错误并附上资料来源。
 
-**Open West Lake** is an open-source, static West Lake (Hangzhou) guide & wiki built around a hand-drawn schematic SVG map. Spot data, stories, poems and routes live as YAML files in this repository; contributors add or fix content via pull requests. Built with Vite + React + TypeScript and deployed automatically to GitHub Pages via GitHub Actions.
-
-```bash
-npm install && npm run dev
-```
-
-- Add a spot: create `data/spots/<id>.yaml` with pixel coordinates (`x`, `y`) on the 1200×900 map canvas.
-- Add a route: edit `data/routes.yaml`.
-- Build: `npm run build` (validates data, type-checks, bundles).
-
-Code is MIT-licensed; content and map are CC BY-SA 4.0. The map is schematic and not to geographic scale.
+The illustrated map is not to scale and is not for navigation. Text is compiled from public sources for reference. If you spot an error, open an issue or pull request and include a source where possible.
