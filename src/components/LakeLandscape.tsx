@@ -86,27 +86,97 @@ function LeifengPagoda({ x, y }: { x: number; y: number }) {
   );
 }
 
+function ZhejiangGlobalCenter() {
+  return (
+    <g transform="translate(1038 202)">
+      <path d="M-80 -20Q0 -5 94 -25L88 0H-75Z" fill="#476d74" />
+      <path d="M-81 -21Q0 -6 96 -26M-70 -16l-6 17m16-16-5 16m16-15-4 15m130-20 6 19" stroke="#f1dbb5" strokeWidth="4" fill="none" />
+      <path d="M35 0a21 21 0 0 1 42 0Z" fill="#f1dfbc" stroke="#627e80" />
+      <path d="M44 0q12-40 24 0M56 -20V0M39 -10h34" fill="none" stroke="#849998" strokeWidth="1.5" />
+      <path d="M0 -137v-24m-3 20v-13h6v13" stroke="#416474" strokeWidth="1.5" fill="#bcd4ca" />
+      <path d="M-25 0L-14 -88L-18 -131L-14 -132V-141L-5 -144L0 -149L5 -144L14 -141V-132L18 -131L14 -88L25 0Z" fill="url(#city-glass)" stroke="#426671" strokeWidth="1.5" />
+      <path d="M0 -149L14 -141V-132L18 -131L14 -88L9 -115L0 -82Z" fill="#305669" />
+      <path d="M-18 -131L-9 -116L0 -82V-149L-5 -144L-14 -141V-132Z" fill="#b6d8d4" opacity=".65" />
+      {[-3, -2, -1, 0, 1, 2, 3].map((i) => (
+        <path key={i} d={`M${i * 7} -11L${i * 4} -88L${i * 4.5} ${-145 + Math.abs(i) * 2}`} stroke="#e2f1de" strokeWidth="1.3" opacity=".78" fill="none" />
+      ))}
+      {Array.from({ length: 13 }, (_, i) => (
+        <path key={i} d={`M${-22 + i * .65} ${-14 - i * 6}h${44 - i * 1.3}`} stroke="#335967" opacity=".58" />
+      ))}
+      <path d="M-25 0v-12h50V0" fill="#caab84" />
+      <path d="M-18 0v-8m12 8v-8M6 0v-8M18 0v-8" stroke="#39555b" strokeWidth="7" />
+    </g>
+  );
+}
+
 function EastShore() {
   return (
     <g>
-      <pattern id="windows" width="10" height="11" patternUnits="userSpaceOnUse">
-        <path d="M2 2h6v6H2Z" fill="#fff3ce" opacity=".72" />
-      </pattern>
-      <path d="M979 199L1260 175V554L980 548L1016 484L1018 318Z" fill="#e4d8b4" />
-      <path d="M982 286L1260 265M1012 373L1260 351M1004 465L1260 443M1083 193L1112 557M1176 188L1201 557" stroke="#fff5db" strokeWidth="9" fill="none" />
-      {[[998, 273, 42, 76], [1047, 267, 44, 131], [1101, 264, 34, 95],
-        [1145, 260, 50, 64], [1023, 343, 41, 57], [1136, 333, 48, 91],
-        [1040, 431, 38, 46], [1093, 426, 52, 63], [1161, 419, 37, 80],
-        [995, 530, 52, 44], [1061, 527, 40, 58], [1120, 523, 65, 47]
-      ].map(([x, y, w, h], i) => (
-        <g key={x} transform={`translate(${x} ${y - h})`}>
-          <rect width={w} height={h} fill={i % 3 ? "#649799" : "#cb8869"} />
-          <rect width={w} height={h} fill="url(#windows)" />
-          <path d={`M${w} 0l12 -7v${h}l-12 7Z`} fill="#426d71" />
-          <path d={`M0 0l12 -7h${w}l-12 7Z`} fill="#fff1d1" />
+      <defs>
+        <linearGradient id="city-glass">
+          <stop stopColor="#537f8c" />
+          <stop offset=".35" stopColor="#a3ced1" />
+          <stop offset=".6" stopColor="#689aa6" />
+          <stop offset="1" stopColor="#365e74" />
+        </linearGradient>
+        <pattern id="city-fins" width="5" height="10" patternUnits="userSpaceOnUse">
+          <path d="M1 0v10" stroke="#ffefcd" opacity=".65" />
+          <path d="M0 8h5" stroke="#426475" opacity=".55" />
+        </pattern>
+        <g id="lakeside-shops">
+          <path d="M0 0v-30h64V0Z" fill="currentColor" />
+          <path d="M0 -30l13-8h63l-12 8Z" fill="#fff0cf" />
+          <path d="M64 0v-30l12-8v30Z" fill="#98765d" />
+          <path d="M5 -20h54M5 -8h54" stroke="#426669" strokeWidth="7" strokeDasharray="9 4" strokeLinecap="butt" />
+          <path d="M-2 -14h66l12-8" fill="none" stroke="#ffdfaa" strokeWidth="3" />
+        </g>
+      </defs>
+      <path d="M968 193L1250 161V554L980 548L1016 484L1018 318Z" fill="#e4d8b4" />
+      <path d="M982 297L1250 277M1012 371L1250 354M1004 457L1250 441M1056 222L1110 557M1176 188L1201 557" stroke="#fff5db" strokeWidth="9" fill="none" />
+      <ZhejiangGlobalCenter />
+      <Grove x={958} y={211} count={15} scale={.55} />
+      <path d="M957 205Q987 237 1114 210T1260 217" fill="none" stroke="#7ebdbc" strokeWidth="10" />
+      <Grove x={947} y={214} count={4} scale={.65} />
+      <path d="M1048 210l4 23" stroke="#fff3cf" strokeWidth="12" />
+      {/* Wulin Square and the twin towers of Hangzhou Center, south of the canal. */}
+      <g transform="translate(1054 251)">
+        <path d="M-42 0v-15h84V0Z" fill="#bc7655" />
+        <path d="M-45 -16h90M-47 1h94M-27 -19h54" stroke="#fff2cd" strokeWidth="4" />
+        <path d="M-36 -2v-11m12 11v-11m12 11v-11M0 -2v-11M12 -2v-11M24 -2v-11M36 -2v-11" stroke="#f5d9aa" strokeWidth="5" />
+        <ellipse cy="20" rx="39" ry="16" fill="#f6eace" />
+        <ellipse cy="20" rx="22" ry="8" fill="#61b4b5" />
+        <path d="M-15 21q6-15 15 0q9-15 15 0M0 20V5" stroke="#fffde5" strokeWidth="2" fill="none" />
+      </g>
+      {[[1106, 95], [1150, 74]].map(([x, height]) => (
+        <g key={x} transform={`translate(${x} ${265 - height})`}>
+          <rect width="35" height={height} fill="url(#city-glass)" />
+          <rect width="35" height={height} fill="url(#city-fins)" />
+          <path d={`M35 0l9 5v${height - 5}h-9Z`} fill="#42616c" />
+          <path d="M0 0h35l9 5" stroke="#ffefcc" strokeWidth="2" fill="none" />
         </g>
       ))}
+      <path d="M1100 240l71-8 27 7v38l-98 6Z" fill="#bc9076" />
+      <path d="M1100 240l71-8 27 7v22l-98 6Z" fill="url(#city-fins)" />
+      <path d="M1100 267l98-6-10 10-79 5Z" fill="#594f48" />
+      {/* Lower street frontages around Kerry Centre and Hubin, behind the promenade. */}
+      <path d="M1101 351v-72q0-10 32-10t32 10v72Z" fill="url(#city-glass)" />
+      <ellipse cx="1133" cy="279" rx="32" ry="9" fill="#c6dad2" />
+      {[293, 302, 311, 320].map(y => (
+        <path key={y} d={`M1101 ${y}q32 12 64 0`} stroke="#dce5d0" strokeWidth="3" fill="none" />
+      ))}
+      <use href="#lakeside-shops" transform="translate(1018 350) scale(.84 1.1)" color="#d7a683" />
+      <use href="#lakeside-shops" transform="translate(1091 357) scale(1.34 .9)" color="#e6bc88" />
+      <use href="#lakeside-shops" transform="translate(1021 408) scale(.84 .8)" color="#ca7858" />
+      <use href="#lakeside-shops" transform="translate(1102 405) scale(1.13 1.05)" color="#d89f78" />
+      <use href="#lakeside-shops" transform="translate(1017 445) scale(.95 .75)" color="#f1cfa2" />
+      <use href="#lakeside-shops" transform="translate(1110 440) scale(.92 .7)" color="#b66249" />
+      <use href="#village" transform="translate(1033 503) scale(.76)" />
+      <use href="#village" transform="translate(1148 507) scale(-.94 .94)" />
+      <use href="#village" transform="translate(1088 534) scale(.8)" />
+      <Grove x={1005} y={294} count={4} scale={.55} />
+      <Grove x={1082} y={291} count={4} scale={.5} />
       <Grove x={1014} y={368} count={5} scale={0.7} />
+      <Grove x={991} y={466} count={9} scale={.65} />
       <Grove x={1115} y={469} count={7} scale={0.8} blossom />
       <Grove x={992} y={550} count={13} />
     </g>
