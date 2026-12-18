@@ -93,7 +93,7 @@ function ZhejiangGlobalCenter() {
       <path d="M-81 -21Q0 -6 96 -26M-70 -16l-6 17m16-16-5 16m16-15-4 15m130-20 6 19" stroke="#f1dbb5" strokeWidth="4" fill="none" />
       <path d="M35 0a21 21 0 0 1 42 0Z" fill="#f1dfbc" stroke="#627e80" />
       <path d="M44 0q12-40 24 0M56 -20V0M39 -10h34" fill="none" stroke="#849998" strokeWidth="1.5" />
-      <g transform="scale(.68)">
+      <g transform="scale(.46)">
         <path d="M0 -137v-24m-3 20v-13h6v13" stroke="#416474" strokeWidth="1.5" fill="#bcd4ca" />
         <path d="M-25 0L-14 -88L-18 -131L-14 -132V-141L-5 -144L0 -149L5 -144L14 -141V-132L18 -131L14 -88L25 0Z" fill="url(#city-glass)" stroke="#426671" strokeWidth="1.5" />
         <path d="M0 -149L14 -141V-132L18 -131L14 -88L9 -115L0 -82Z" fill="#305669" />
