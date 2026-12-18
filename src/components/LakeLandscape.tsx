@@ -93,18 +93,20 @@ function ZhejiangGlobalCenter() {
       <path d="M-81 -21Q0 -6 96 -26M-70 -16l-6 17m16-16-5 16m16-15-4 15m130-20 6 19" stroke="#f1dbb5" strokeWidth="4" fill="none" />
       <path d="M35 0a21 21 0 0 1 42 0Z" fill="#f1dfbc" stroke="#627e80" />
       <path d="M44 0q12-40 24 0M56 -20V0M39 -10h34" fill="none" stroke="#849998" strokeWidth="1.5" />
-      <path d="M0 -137v-24m-3 20v-13h6v13" stroke="#416474" strokeWidth="1.5" fill="#bcd4ca" />
-      <path d="M-25 0L-14 -88L-18 -131L-14 -132V-141L-5 -144L0 -149L5 -144L14 -141V-132L18 -131L14 -88L25 0Z" fill="url(#city-glass)" stroke="#426671" strokeWidth="1.5" />
-      <path d="M0 -149L14 -141V-132L18 -131L14 -88L9 -115L0 -82Z" fill="#305669" />
-      <path d="M-18 -131L-9 -116L0 -82V-149L-5 -144L-14 -141V-132Z" fill="#b6d8d4" opacity=".65" />
-      {[-3, -2, -1, 0, 1, 2, 3].map((i) => (
-        <path key={i} d={`M${i * 7} -11L${i * 4} -88L${i * 4.5} ${-145 + Math.abs(i) * 2}`} stroke="#e2f1de" strokeWidth="1.3" opacity=".78" fill="none" />
-      ))}
-      {Array.from({ length: 13 }, (_, i) => (
-        <path key={i} d={`M${-22 + i * .65} ${-14 - i * 6}h${44 - i * 1.3}`} stroke="#335967" opacity=".58" />
-      ))}
-      <path d="M-25 0v-12h50V0" fill="#caab84" />
-      <path d="M-18 0v-8m12 8v-8M6 0v-8M18 0v-8" stroke="#39555b" strokeWidth="7" />
+      <g transform="scale(.68)">
+        <path d="M0 -137v-24m-3 20v-13h6v13" stroke="#416474" strokeWidth="1.5" fill="#bcd4ca" />
+        <path d="M-25 0L-14 -88L-18 -131L-14 -132V-141L-5 -144L0 -149L5 -144L14 -141V-132L18 -131L14 -88L25 0Z" fill="url(#city-glass)" stroke="#426671" strokeWidth="1.5" />
+        <path d="M0 -149L14 -141V-132L18 -131L14 -88L9 -115L0 -82Z" fill="#305669" />
+        <path d="M-18 -131L-9 -116L0 -82V-149L-5 -144L-14 -141V-132Z" fill="#b6d8d4" opacity=".65" />
+        {[-3, -2, -1, 0, 1, 2, 3].map((i) => (
+          <path key={i} d={`M${i * 7} -11L${i * 4} -88L${i * 4.5} ${-145 + Math.abs(i) * 2}`} stroke="#e2f1de" strokeWidth="1.3" opacity=".78" fill="none" />
+        ))}
+        {Array.from({ length: 13 }, (_, i) => (
+          <path key={i} d={`M${-22 + i * .65} ${-14 - i * 6}h${44 - i * 1.3}`} stroke="#335967" opacity=".58" />
+        ))}
+        <path d="M-25 0v-12h50V0" fill="#caab84" />
+        <path d="M-18 0v-8m12 8v-8M6 0v-8M18 0v-8" stroke="#39555b" strokeWidth="7" />
+      </g>
     </g>
   );
 }
