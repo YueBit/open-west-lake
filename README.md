@@ -9,9 +9,9 @@
 
 ## 中文
 
-一张 AI 生成的漫画风地图，带你沿着湖岸和长堤，把西湖十景和它们背后的故事逛个遍。
+一张画风地图，带你沿着湖岸和长堤，把西湖背后的故事逛个遍。
 
-「开放西湖」是个开源的小站。地图是 AI 画的示意图，别太较真比例，也别拿它导航；湖边那些小点，点开有故事、有诗词、有来来往往的人。所有景点和路线都写在仓库的 YAML 里，想补一段历史、改一个错字，不用碰代码。
+「开放西湖」是个开源的小站。地图是示意图，别太较真比例；湖边那些小点，点开有故事、有诗词、有来来往往的人。所有景点和路线都写在仓库的 YAML 里，想补一段历史、改一个错字，不用碰代码。
 
 **这里能做什么**
 
@@ -69,16 +69,16 @@ en:               # 英文内容
 **许可**
 
 - 代码：[MIT](./LICENSE)
-- 文字与 AI 生成地图：[CC BY-SA 4.0](./LICENSE-CONTENT)
+- 文字与地图：[CC BY-SA 4.0](./LICENSE-CONTENT)
 - 标题字体：字制区喜脉体（FontQu Smile），见 `src/assets/fonts/README.md`
 
-地图只是 AI 生成的示意图，不按真实比例，不能用于实际导航。内容整理自公开资料，发现问题欢迎开 Issue 或 PR，最好顺手带上出处。
+地图只是示意图，不按真实比例，不能用于实际导航。内容整理自公开资料，发现问题欢迎开 Issue 或 PR，最好顺手带上出处。
 
 ## English
 
-An AI-generated illustrated map to wander along West Lake's shores and causeways, and to meet the stories behind its ten scenes.
+An illustrated map that takes you along the shores and causeways, through the stories behind West Lake.
 
-Open West Lake is a small open-source guide. The map is an AI-generated schematic — don't measure distances on it, and don't use it for navigation. Tap a dot by the water and you'll find a story, a poem, or someone who once passed this way. Places and routes live in YAML files; adding a story or fixing a typo doesn't require touching code.
+Open West Lake is a small open-source site. The map is a schematic — don't take its scale too seriously; tap a dot by the water and you'll find a story, a poem, or someone who once passed this way. Places and routes live in YAML files; adding a story or fixing a typo doesn't require touching code.
 
 **What's here**
 
@@ -110,7 +110,7 @@ Push to `main`, and make sure **Settings → Pages → Build and deployment → 
 **License**
 
 - Code: [MIT](./LICENSE)
-- Text and AI-generated map: [CC BY-SA 4.0](./LICENSE-CONTENT)
+- Text and map: [CC BY-SA 4.0](./LICENSE-CONTENT)
 - Heading font: 字制区喜脉体 / FontQu Smile — see `src/assets/fonts/README.md`
 
-The map is an AI-generated schematic, not to scale, and not for navigation. Content is compiled from public sources; if you spot an error, open an issue or PR with a source if you can.
+The map is a schematic, not to scale, and not for navigation. Content is compiled from public sources; if you spot an error, open an issue or PR with a source if you can.
