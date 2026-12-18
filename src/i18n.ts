@@ -241,7 +241,7 @@ export function localizeRoute(route: Route, locale: Locale): Route {
 
 export function detectLocale(): Locale {
   try {
-    const stored = localStorage.getItem("open-west-lake-locale");
+    const stored = localStorage.getItem("open-west-lake-language-choice");
     if (stored === "zh" || stored === "en") return stored;
   } catch {
     /* ignore */
@@ -251,7 +251,7 @@ export function detectLocale(): Locale {
 
 export function persistLocale(locale: Locale): void {
   try {
-    localStorage.setItem("open-west-lake-locale", locale);
+    localStorage.setItem("open-west-lake-language-choice", locale);
   } catch {
     /* ignore */
   }

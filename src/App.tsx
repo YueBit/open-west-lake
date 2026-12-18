@@ -84,7 +84,6 @@ export default function App() {
   const activeRoute = activeRouteId ? routes.find((r) => r.id === activeRouteId) ?? null : null;
 
   useEffect(() => {
-    persistLocale(locale);
     document.documentElement.lang = locale === "zh" ? "zh-CN" : "en";
     const meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute("content", t.metaDescription);
@@ -113,7 +112,11 @@ export default function App() {
     document.title = selectedSpot ? t.spotTitle(selectedSpot.name) : t.siteTitle;
   }, [selectedSpot, t]);
 
-  const toggleLocale = () => setLocale((prev) => (prev === "zh" ? "en" : "zh"));
+  const toggleLocale = () => {
+    const next = locale === "zh" ? "en" : "zh";
+    persistLocale(next);
+    setLocale(next);
+  };
 
   const selectSpot = (id: string) => {
     if (!rawSpotById.has(id)) return;

@@ -2,10 +2,54 @@
   <img src="public/favicon.png" alt="开放西湖 Open West Lake" width="160" />
 </p>
 
-# 开放西湖 · Open West Lake
+# Open West Lake · 开放西湖
 
-**在线逛：** https://yuebit.github.io/open-west-lake/  
 **Live site:** https://yuebit.github.io/open-west-lake/
+
+[English](#english) · [中文](#中文)
+
+## English
+
+An illustrated map that takes you along the shores and causeways, through the stories behind West Lake.
+
+Open West Lake is a small open-source site. The map is a schematic — don't take its scale too seriously; tap a dot by the water and you'll find a story, a poem, or someone who once passed this way. Places and routes live in YAML files; adding a story or fixing a typo doesn't require touching code.
+
+**What's here**
+
+- Zoom and drag the map, click a marker to read its story
+- The site follows your browser language by default: Chinese for Chinese settings, English otherwise. Use the top-right button to choose a language; that choice is saved on your device.
+- 8 themed routes, drawn as numbered lines on the map
+- Search places, people and poems
+- Every place has a direct link, such as `#/spot/duanqiao`
+
+**Run it**
+
+Requires Node.js 18 or later.
+
+```bash
+npm install
+npm run dev      # local dev server
+npm run build    # validate data, type-check and bundle
+npm run preview  # preview the production build
+```
+
+`data/spots/*.yaml` and `data/routes.yaml` are compiled into `src/generated/data.json` before dev/build, with checks for fields, coordinates, route references and English translations.
+
+**Add a place**
+
+Create `data/spots/<id>.yaml` or copy a neighbour. Full field docs are in [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+**Deploy**
+
+Push to `main`, and make sure **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**. The workflow builds and publishes to GitHub Pages automatically.
+
+**License**
+
+- Code: [MIT](./LICENSE)
+- Text and map: [CC BY-SA 4.0](./LICENSE-CONTENT)
+- Heading font: 字制区喜脉体 / FontQu Smile — see `src/assets/fonts/README.md`
+
+The map is a schematic, not to scale, and not for navigation. Content is compiled from public sources; if you spot an error, open an issue or PR with a source if you can.
 
 ## 中文
 
@@ -16,7 +60,7 @@
 **这里能做什么**
 
 - 缩放、拖拽地图，点标记看故事
-- 右上角切换中文 / English，地图和内容一起换
+- 默认跟随浏览器语言：中文设置显示中文，其他语言显示英文；也可在右上角手动切换，选择会保存在本机
 - 8 条主题路线，地图上会连线编号
 - 搜景点、人物、诗句，都能找得到
 - 每个景点都有固定链接，比如 `#/spot/duanqiao`，直接分享
@@ -73,44 +117,3 @@ en:               # 英文内容
 - 标题字体：字制区喜脉体（FontQu Smile），见 `src/assets/fonts/README.md`
 
 地图只是示意图，不按真实比例，不能用于实际导航。内容整理自公开资料，发现问题欢迎开 Issue 或 PR，最好顺手带上出处。
-
-## English
-
-An illustrated map that takes you along the shores and causeways, through the stories behind West Lake.
-
-Open West Lake is a small open-source site. The map is a schematic — don't take its scale too seriously; tap a dot by the water and you'll find a story, a poem, or someone who once passed this way. Places and routes live in YAML files; adding a story or fixing a typo doesn't require touching code.
-
-**What's here**
-
-- Zoom and drag the map, click a marker to read its story
-- Switch between 中文 and English from the top-right corner
-- 8 themed routes, drawn as numbered lines on the map
-- Search places, people and poems
-- Every place has a direct link, such as `#/spot/duanqiao`
-
-**Run it**
-
-```bash
-npm install
-npm run dev      # local dev server
-npm run build    # validate data, type-check and bundle
-npm run preview  # preview the production build
-```
-
-`data/spots/*.yaml` and `data/routes.yaml` are compiled into `src/generated/data.json` before dev/build, with checks for fields, coordinates, route references and English translations.
-
-**Add a place**
-
-Create `data/spots/<id>.yaml` or copy a neighbour. Full field docs are in [CONTRIBUTING.md](./CONTRIBUTING.md).
-
-**Deploy**
-
-Push to `main`, and make sure **Settings → Pages → Build and deployment → Source** is set to **GitHub Actions**. The workflow builds and publishes to GitHub Pages automatically.
-
-**License**
-
-- Code: [MIT](./LICENSE)
-- Text and map: [CC BY-SA 4.0](./LICENSE-CONTENT)
-- Heading font: 字制区喜脉体 / FontQu Smile — see `src/assets/fonts/README.md`
-
-The map is a schematic, not to scale, and not for navigation. Content is compiled from public sources; if you spot an error, open an issue or PR with a source if you can.
