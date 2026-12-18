@@ -1,0 +1,47 @@
+id: duanqiao
+name: 断桥残雪
+aliases: [断桥, 白堤东端]
+type: 桥堤
+region: 北山
+x: 840
+y: 231
+order: 1
+summary: 白堤东端的单孔石拱桥，也是《白蛇传》里许仙与白娘子相会的传说之地。
+story: |
+  断桥位于白堤东端，是里西湖与外西湖的分界。冬雪初霁，桥面阳面积雪先融，阴面雪痕犹存，远望似桥身中断，故名“断桥残雪”。
+
+  这里最深入人心的，是《白蛇传》中许仙与白娘子雨中借伞、断桥相会的故事。传说让一座普通的石拱桥，成了中国人关于重逢与情缘的共同记忆。今天的桥为民国年间重建，仍保持着单孔石拱的旧制。
+poem:
+  title: 断桥残雪
+  author: 王洧（宋）
+  lines:
+    - 望湖亭外半青山，跨水修梁影亦寒。
+    - 待伴痕边分草色，鹤惊碎玉啄阑干。
+tip: 雪停后别急着走上桥。先在北山街沿湖一侧回望，把桥拱、残雪和远处山脊放进同一幅画里。
+people: [许仙, 白娘子]
+tags: [西湖十景, 传说, 雪景, 白堤]
+sources:
+  - title: 维基百科 · 断桥残雪
+    url: https://zh.wikipedia.org/wiki/西湖十景
+
+en:
+  name: "Lingering Snow at Broken Bridge"
+  label: "Broken Bridge"
+  aliases: ["Broken Bridge", "East End of Bai Causeway"]
+  summary: "A single-arch stone bridge at the east end of Bai Causeway, and the legendary meeting place of Xu Xian and Lady White Snake."
+  story: |
+    Broken Bridge stands at the northeastern end of Bai Causeway, where the North Inner Lake meets the Outer Lake. After a snowfall, the snow melts first on the sunny side of the bridge but lingers in the shade. From a distance, the bridge appears to break in two, giving the scene its name.
+
+    Most memorable of all is the Legend of the White Snake: Xu Xian and Lady White Snake meet here in the rain and share an umbrella. The tale turned an ordinary stone arch into a shared Chinese memory of reunion and romance. The present bridge was rebuilt in the Republican era and keeps the old single-arch form.
+  tip: "When the snow stops, pause on the lakeside of Beishan Street before crossing. From here you can frame the arch, the lingering snow and the distant ridge in a single photo."
+  poem:
+    title: "Lingering Snow at Broken Bridge"
+    author: "Wang Wei (Song dynasty)"
+    lines:
+      - "Beyond Wanghu Pavilion, half the hills are green; the bridge spans the water, its shadow cold."
+      - "Beside lingering snow, grass shows through; startled cranes peck the jade-like flakes at the railing."
+  people: ["Xu Xian", "Lady White Snake"]
+  tags: ["Ten Scenes", "Legend", "Snow", "Bai Causeway"]
+  sources:
+    - title: "Wikipedia · Lingering Snow at Broken Bridge"
+      url: "https://zh.wikipedia.org/wiki/西湖十景"

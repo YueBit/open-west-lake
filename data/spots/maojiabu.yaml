@@ -1,0 +1,37 @@
+id: maojiabu
+name: 茅家埠
+aliases: [茅家埠村, 上茅家埠]
+type: 山水
+region: 湖西
+x: 228
+y: 452
+order: 24
+summary: 杨公堤西侧的湖湾村落，旧时香客由此泊舟登岸去灵隐，芦苇与水鸟之间藏着安静的水道。
+story: |
+  茅家埠在西湖西岸、杨公堤以西，由茅家埠、上茅家埠等村落组成。旧时从松木场乘船去灵隐进香的香客，多在这里泊舟登岸，再沿山路上山，码头一带曾十分热闹。
+
+  西湖西进工程之后，这里恢复了大片芦苇湿地与曲折湖湾，木栈道穿过水边，野鸭和水鸟在芦苇丛中出没。相比湖东的人流，茅家埠至今仍是西湖边少有的清静去处，也是观察西湖西岸湿地景致的好地方。
+tip: 沿杨公堤找通往水边的木栈道，傍晚斜光下芦苇与倒影最好看；水边蚊虫多，记得防蚊。
+tags: [湖西, 湿地, 芦苇, 香道, 村落]
+sources:
+  - title: 维基百科 · 茅家埠
+    url: https://zh.wikipedia.org/wiki/茅家埠
+  - title: 维基百科 · 杨公堤
+    url: https://zh.wikipedia.org/wiki/杨公堤
+
+en:
+  name: "Maojiabu Wetlands"
+  label: "Maojiabu"
+  aliases: ["Maojiabu Village", "Upper Maojiabu"]
+  summary: "Once a busy landing for pilgrims bound for Lingyin Temple, this village west of Yanggong Causeway is now a quiet haven for waterbirds."
+  story: |
+    Maojiabu lies on the west shore of West Lake, west of Yanggong Causeway, and includes Maojiabu and Upper Maojiabu. In the past pilgrims taking boats from Songmuchang to Lingyin often landed here before climbing the hill paths; the landing was once lively.
+
+    After the West Lake Westward Expansion project, broad reed wetlands and winding bays were restored. Boardwalks run by the water, and wild ducks and waterbirds appear among the reeds. Compared with the crowds on the east shore, Maojiabu remains one of the lake's quiet corners and a fine place to see the western wetlands.
+  tip: "Follow Yanggong Causeway to a boardwalk leading to the water; reeds and reflections look best in slanting evening light. Mosquitoes are numerous by the water—bring repellent."
+  tags: ["West Shore", "Wetland", "Reeds", "Pilgrim Route", "Village"]
+  sources:
+    - title: "Wikipedia · Maojiabu"
+      url: "https://zh.wikipedia.org/wiki/茅家埠"
+    - title: "Wikipedia · Yanggong Causeway"
+      url: "https://zh.wikipedia.org/wiki/杨公堤"

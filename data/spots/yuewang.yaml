@@ -1,0 +1,47 @@
+id: yuewang
+name: 岳王庙
+aliases: [岳飞墓, 岳庙]
+type: 古迹
+region: 北山
+x: 385
+y: 230
+order: 13
+summary: 纪念南宋抗金名将岳飞的祠庙与墓园，“青山有幸埋忠骨”。
+story: |
+  岳王庙位于西湖西北岸、栖霞岭下，是纪念南宋抗金名将岳飞的祠庙，始建于南宋嘉定十四年（1221年），由岳飞墓与忠烈祠组成。
+
+  岳飞以“精忠报国”著称，绍兴十一年（1141年）被以“莫须有”的罪名冤杀于临安风波亭，后平反昭雪，遗骸改葬于此。墓阙前跪着秦桧等人的铁像，墓道上有一副名联：“青山有幸埋忠骨，白铁无辜铸佞臣。”
+poem:
+  title: 满江红·写怀（节选）
+  author: 岳飞（宋）
+  lines:
+    - 三十功名尘与土，八千里路云和月。
+    - 莫等闲、白了少年头，空悲切。
+tip: 从忠烈祠走向墓园时，给两侧碑廊留些时间。比较不同年代的题字，再到墓前读“青山有幸埋忠骨”一联。
+people: [岳飞, 秦桧]
+tags: [古迹, 祠庙, 历史人物, 忠烈]
+sources:
+  - title: 维基百科 · 岳王庙
+    url: https://zh.wikipedia.org/wiki/岳王庙
+
+en:
+  name: "Yue Fei Temple"
+  label: "Yue Fei Temple"
+  aliases: ["Yue Fei's Tomb", "Yue Temple"]
+  summary: "Temple and tomb honoring Yue Fei, the Southern Song general who fought the Jin—'the green hills are fortunate to hold his loyal bones'."
+  story: |
+    Yue Fei Temple stands on the northwest shore of West Lake below Qixia Ridge. Founded in 1221, the fourteenth year of the Jiading reign of the Southern Song, it honors the general Yue Fei, who fought the Jin invaders, and consists of his tomb and the Shrine of Loyal Martyrs.
+
+    Yue Fei is famed for "serving the country with utter loyalty". In 1141 he was executed on unfounded charges at Fengbo Pavilion in Lin'an; after his name was cleared, his remains were reburied here. Iron statues of Qin Hui and the other accusers kneel before the tomb gate, and a famous couplet runs along the path: "The green hills are fortunate to hold his loyal bones; white iron is innocent, yet was cast into traitors."
+  tip: "Walking from the Shrine of Loyal Martyrs to the tomb, allow time for the stele corridors on both sides. Compare inscriptions from different eras, then read the 'green hills' couplet before the tomb."
+  poem:
+    title: "Man Jiang Hong (excerpt)"
+    author: "Yue Fei (Song)"
+    lines:
+      - "Thirty years of fame and rank are dust and earth; eight thousand li of road are cloud and moon."
+      - "Do not squander your youth and wait until your hair turns white to grieve in vain."
+  people: ["Yue Fei", "Qin Hui"]
+  tags: ["Historic Site", "Shrine", "Historical Figures", "Loyalty"]
+  sources:
+    - title: "Wikipedia · Yue Fei Temple"
+      url: "https://zh.wikipedia.org/wiki/岳王庙"

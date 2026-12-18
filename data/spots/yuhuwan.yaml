@@ -1,0 +1,37 @@
+id: yuhuwan
+name: 浴鹄湾
+aliases: [浴鹄湾景区]
+type: 山水
+region: 湖西
+x: 338
+y: 618
+order: 25
+summary: 杨公堤西南侧的静谧水湾，岸线曲折、人少水静，相传元代画家黄公望曾隐居于此。
+story: |
+  浴鹄湾位于西湖西南、杨公堤以西，三台山麓。这里水面曲折，岸线自然，旧时是文人雅士隐居的好地方。相传元代画家黄公望曾在附近结庐，他的山水笔墨与这一带的湖山意趣一脉相承。
+
+  湖畔有羡鹄亭、武状元坊等小景，往东不远是花港观鱼，往西可到乌龟潭与于谦祠。与苏堤、白堤相比，浴鹄湾游人较少，适合沿湖步道慢慢走一圈。
+tip: 从杨公堤拐进浴鹄湾，沿水边步道绕到乌龟潭，全程平缓；傍晚光线斜时水面最静。
+tags: [湖西, 水湾, 黄公望, 徒步]
+sources:
+  - title: 维基百科 · 西湖
+    url: https://zh.wikipedia.org/wiki/西湖
+  - title: 维基百科 · 杨公堤
+    url: https://zh.wikipedia.org/wiki/杨公堤
+
+en:
+  name: "Yuhuwan Bay"
+  label: "Yuhuwan"
+  aliases: ["Yuhuwan Scenic Area"]
+  summary: "A quiet bay southwest of Yanggong Causeway, with winding shores and few visitors; the Yuan painter Huang Gongwang is said to have lived nearby."
+  story: |
+    Yuhuwan lies southwest of West Lake, west of Yanggong Causeway at the foot of Santai Hill. The water winds along natural shores, and in the past scholars and artists liked to retire here. The Yuan painter Huang Gongwang is said to have built a hut nearby; his landscape brushwork shares the spirit of these hills and waters.
+
+    Lakeside sights include Xianhu Pavilion and the Wuzhuangyuan Archway. Huagang is a short walk east, and Wuguitan and the Yu Qian Shrine lie to the west. Compared with Su Causeway and Bai Causeway, Yuhuwan draws fewer visitors and is pleasant for a slow circuit on the lakeside paths.
+  tip: "Turn off Yanggong Causeway into Yuhuwan and follow the water path around to Wuguitan; it is flat throughout. The water is calmest in slanting evening light."
+  tags: ["West Shore", "Bay", "Huang Gongwang", "Walking"]
+  sources:
+    - title: "Wikipedia · West Lake"
+      url: "https://zh.wikipedia.org/wiki/西湖"
+    - title: "Wikipedia · Yanggong Causeway"
+      url: "https://zh.wikipedia.org/wiki/杨公堤"

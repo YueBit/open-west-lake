@@ -1,0 +1,33 @@
+id: baochu
+name: 宝石流霞
+aliases: [宝石山, 保俶塔, 保叔塔]
+type: 山水
+region: 北山
+x: 870
+y: 175
+order: 14
+summary: 从北岸抬头，保俶塔像一支细笔，立在泛着赭红色的山岩上。
+story: |
+  宝石山临湖北岸，山体露出的岩石含有铁的氧化物。每当斜阳照过来，红褐色的岩壁会在绿树之间亮起来。“宝石流霞”说的正是山石的颜色，并不是天上的云霞。
+
+  山脊上细长的保俶塔始建于五代吴越时期，历经重修。隔湖看，北岸的保俶塔高而瘦，南岸的雷峰塔宽而稳。两塔之间的空白，恰好把一湖水的宽度显了出来。
+tip: 在白堤上往北看，先找塔尖，再沿山脊找裸露的红岩。雨后山石湿滑，不必攀上岩顶取景。
+tags: [新西湖十景, 古塔, 夕照, 远眺]
+sources:
+  - title: 维基百科 · 保俶塔
+    url: https://zh.wikipedia.org/wiki/保俶塔
+
+en:
+  name: "Rosy Glow at Baoshi Hill"
+  label: "Baochu Pagoda"
+  aliases: ["Baoshi Hill", "Baochu Pagoda", "Baoshu Pagoda"]
+  summary: "From the north shore, the slender Baochu Pagoda rises like a fine brush above rocks flushed with ochre red."
+  story: |
+    Baoshi Hill stands on the north shore of West Lake. Iron oxides in its exposed rock catch the slanting sun, and the reddish cliffs glow among the green trees. "Rosy Glow" refers to the colour of the stone itself, not to clouds in the sky.
+
+    The slender Baochu Pagoda on the ridge was first built during the Five Dynasties and has been rebuilt many times since. Seen across the lake, Baochu Pagoda on the north shore is tall and narrow, while Leifeng Pagoda on the south shore is broad and steady. The open space between the two towers measures out the width of the lake.
+  tip: "From Bai Causeway, look north for the spire first, then follow the ridge to find the bare red rock. Rocks are slippery after rain; there is no need to climb to the summit for the view."
+  tags: ["New Ten Scenes", "Pagoda", "Sunset Glow", "Distant View"]
+  sources:
+    - title: "Wikipedia · Baochu Pagoda"
+      url: "https://zh.wikipedia.org/wiki/保俶塔"

@@ -1,0 +1,47 @@
+id: lingyin
+name: 灵隐寺
+aliases: [云林寺, 飞来峰]
+type: 寺观
+region: 北山
+x: 165
+y: 240
+order: 12
+summary: 始建于东晋的杭州古刹，面向飞来峰，济公曾在此出家。
+story: |
+  灵隐寺位于西湖西侧的灵隐山麓，始建于东晋咸和元年（326年），由印度僧人慧理开山创建，至今已近一千七百年，是杭州历史最悠久的佛教寺院之一。
+
+  寺前的飞来峰遍布五代至元代石窟造像，是中国南方石窟艺术的重要遗存。民间传说中，济公曾在灵隐寺出家，留下了许多风趣仗义的故事。寺内殿宇依山而建，古木参天，清幽深远。
+poem:
+  title: 灵隐寺
+  author: 宋之问（唐）
+  lines:
+    - 鹫岭郁岧峣，龙宫锁寂寥。
+    - 楼观沧海日，门对浙江潮。
+tip: 进寺前沿冷泉溪慢走，在对岸石壁上找笑口常开的布袋弥勒。进殿后请留意现场的摄影提示。
+people: [慧理, 济公, 宋之问]
+tags: [古寺, 石窟, 济公, 名刹]
+sources:
+  - title: 维基百科 · 灵隐寺
+    url: https://zh.wikipedia.org/wiki/灵隐寺
+
+en:
+  name: "Lingyin Temple"
+  label: "Lingyin Temple"
+  aliases: ["Yunlin Temple", "Feilai Peak"]
+  summary: "A Hangzhou monastery founded in the Eastern Jin, facing Feilai Peak; legend has it that Ji Gong became a monk here."
+  story: |
+    Lingyin Temple stands at the foot of Lingyin Hill west of West Lake. It was founded in 326, the first year of the Xianhe reign of the Eastern Jin, by the Indian monk Huili, and is one of Hangzhou's oldest Buddhist monasteries with a history spanning some 1,700 years.
+
+    Feilai Peak in front of the temple is covered with Buddhist carvings from the Five Dynasties to the Yuan, an important legacy of rock-cut art in southern China. In folk legend, Ji Gong became a monk here and left many witty, righteous tales. The halls climb the slope among towering old trees, deep and quiet.
+  tip: "Before entering, walk slowly along the Lengquan Stream and find the laughing Budai Maitreya carved on the cliff opposite. Inside the halls, follow the photography notices."
+  poem:
+    title: "Lingyin Temple"
+    author: "Song Zhiwen (Tang)"
+    lines:
+      - "The vulture peak is dense and towering; the dragon palace is locked in stillness."
+      - "From the tower, the sun rises over the sea; at the gate, the tide rolls in on the Qiantang River."
+  people: ["Huili", "Ji Gong", "Song Zhiwen"]
+  tags: ["Ancient Temple", "Grottoes", "Ji Gong", "Famous Monastery"]
+  sources:
+    - title: "Wikipedia · Lingyin Temple"
+      url: "https://zh.wikipedia.org/wiki/灵隐寺"

@@ -1,0 +1,35 @@
+id: qianwangci
+name: 钱王祠
+aliases: [表忠观]
+type: 古迹
+region: 湖东
+x: 946
+y: 480
+order: 26
+summary: 柳浪闻莺北侧的祠庙，纪念吴越国三世五王，苏轼任杭州知州时曾作《表忠观碑》。
+story: |
+  钱王祠位于西湖南岸东侧、柳浪闻莺公园北端，始建于北宋熙宁十年（1077年），初名“表忠观”，供奉吴越国三世五代国王。吴越钱氏据有两浙八十余年，兴修水利、筑捍海塘、保境安民，杭州由此成为东南都会。
+
+  苏轼任杭州知州时曾撰书《表忠观碑》，记述钱氏功业。祠庙屡经兴废，2003年在柳浪闻莺北侧重建，祠内陈列吴越国历史与钱王事迹。清代康熙、乾隆南巡时也在此留下御题。
+tip: 祠内碑廊可找苏轼《表忠观碑》的复刻；出来往南走几步就是柳浪闻莺的柳岸。
+people: [钱镠, 苏轼]
+tags: [古迹, 吴越国, 祠庙, 苏轼]
+sources:
+  - title: 维基百科 · 钱王祠
+    url: https://zh.wikipedia.org/wiki/钱王祠
+
+en:
+  name: "Qian Wang Shrine"
+  label: "Qian Wang Shrine"
+  aliases: ["Biaozhong Temple"]
+  summary: "A shrine north of Orioles Singing in the Willows honoring the five rulers of Wuyue; Su Shi composed the shrine's commemorative inscription while governor of Hangzhou."
+  story: |
+    Qian Wang Shrine stands at the north end of the Orioles Singing in the Willows park on the southeast shore of West Lake. Founded in 1077, the tenth year of the Xining reign of the Northern Song, it was first called Biaozhong Temple and honored the kings of Wuyue across three generations and five reigns. The Qian family ruled the Liangzhe region for over eighty years, building waterworks and sea walls and keeping the region peaceful, which helped Hangzhou become a great southeastern city.
+
+    As governor of Hangzhou, Su Shi composed the inscription for the Biaozhong Temple stele and wrote it out in his own hand. It recounts the achievements of the Qian family. The shrine rose and fell several times and was rebuilt north of the park in 2003, displaying Wuyue history and the Qian kings' deeds. The Kangxi and Qianlong emperors also left inscriptions on their southern tours.
+  tip: "In the stele corridor, look for a replica of Su Shi's Stele of Biaozhong Temple; a few steps south is the willow shore of Orioles Singing in the Willows."
+  people: ["Qian Liu", "Su Shi"]
+  tags: ["Historic Site", "Wuyue Kingdom", "Shrine", "Su Shi"]
+  sources:
+    - title: "Wikipedia · Qian Wang Shrine"
+      url: "https://zh.wikipedia.org/wiki/钱王祠"

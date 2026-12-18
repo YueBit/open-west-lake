@@ -1,0 +1,35 @@
+id: guozhuang
+name: 郭庄
+aliases: [汾阳别墅, 宋庄, 端友别墅]
+type: 园林
+region: 湖西
+x: 332
+y: 352
+order: 23
+summary: 杨公堤畔的清代私家园林，引西湖水入园，以借景见长，是杭州古典园林的代表。
+story: |
+  郭庄位于杨公堤卧龙桥畔，北邻曲院风荷，始建于清咸丰年间。杭州丝绸商宋端甫最初在此建“端友别墅”，俗称宋庄；民国时转售给汾阳人郭士林，改称“汾阳别墅”，因此俗称郭庄。
+
+  园林面积不大，但布置紧凑，分宅园与园林两部分，水面占全园近三成，并与西湖相通。临湖建有乘风邀月轩、赏心悦目亭和景苏阁，其中景苏阁正对苏堤。园林学家陈从周曾称赞郭庄“风姿再现，如古画之重裱”。1991年整修后对外开放。
+tip: 进园后先沿湖走到临水台，再回头看看窗框和门洞——园中许多景色是借框取景的。景苏阁前可以隔水望苏堤。
+people: [宋端甫, 郭士林, 陈从周]
+tags: [园林, 清代, 借景, 杨公堤, 江南园林]
+sources:
+  - title: 维基百科 · 郭庄
+    url: https://zh.wikipedia.org/wiki/郭庄
+
+en:
+  name: "Guo Zhuang Garden"
+  label: "Guo Zhuang"
+  aliases: ["Fenyang Villa", "Song Villa", "Duanyou Villa"]
+  summary: "A Qing-era private garden on Yanggong Causeway that borrows West Lake as its backdrop—one of Hangzhou's finest classical gardens."
+  story: |
+    Guo Zhuang stands beside Wolong Bridge on Yanggong Causeway, next to Quyuan. It was first laid out in the Xianfeng reign of the Qing by the silk merchant Song Duanfu as Duanyou Villa, commonly called Song Villa. In the Republican era it passed to Guo Shilin of Fenyang, becoming Fenyang Villa—hence the popular name Guo Zhuang.
+
+    The garden is compact but ingenious, divided into residence and garden, with water covering nearly a third of its area and connecting directly to West Lake. Lakeside pavilions include Chengfeng Yaoyue Xuan, Shangxin Yuemu Pavilion and Jingsu Pavilion, which faces Su Causeway. Garden historian Chen Congzhou praised its restoration as "like remounting an old painting". It opened to the public after restoration in 1991.
+  tip: "Walk to the lakeside terrace first, then look back through the windows and moon gates—much of the scenery is deliberately framed. Jingsu Pavilion looks across the water to Su Causeway."
+  people: ["Song Duanfu", "Guo Shilin", "Chen Congzhou"]
+  tags: ["Garden", "Qing Dynasty", "Borrowed Scenery", "Yanggong Causeway", "Jiangnan Garden"]
+  sources:
+    - title: "Wikipedia · Guo Zhuang"
+      url: "https://zh.wikipedia.org/wiki/郭庄"

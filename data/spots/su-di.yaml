@@ -1,0 +1,51 @@
+id: su-di
+name: 苏堤春晓
+aliases: [苏堤, 苏公堤]
+type: 桥堤
+region: 湖西
+x: 445
+y: 470
+order: 5
+summary: 苏轼疏浚西湖时以葑泥筑成的大堤，六桥烟柳，春晓最佳。
+story: |
+  北宋元祐四年（1089年），苏轼任杭州知州，见西湖葑草淤塞、湖水日浅，遂上奏疏浚西湖，并用挖出的葑泥筑成一条纵贯南北的长堤，后人称之为“苏堤”。
+
+  苏堤全长近三公里，自南而北建有映波、锁澜、望山、压堤、东浦、跨虹六座石桥。堤上遍植桃柳，春日晨雾未散，六桥烟柳如画，“苏堤春晓”遂列西湖十景之首。
+poem:
+  title: 轼在颍州与赵德麟同治西湖未成改扬州三月十六日湖成德麟有诗见怀次韵（节选）
+  author: 苏轼（宋）
+  lines:
+    - 六桥横绝天汉上，北山始与南屏通。
+    - 忽惊二十五万丈，老葑席卷苍云空。
+tip: 从南端往北走，依次经过映波、锁澜、望山、压堤、东浦、跨虹六桥。到桥顶时左右各看一眼，比较外西湖与西里湖的水色。
+people: [苏轼]
+tags: [西湖十景, 春景, 柳树, 桥堤]
+sources:
+  - title: 维基文库 · 东坡全集原诗
+    url: https://zh.wikisource.org/wiki/軾在潁州與趙德麟同治西湖未成改揚州三月十六日湖成德麟有詩見懷次韻
+  - title: 维基百科 · 苏堤
+    url: https://zh.wikipedia.org/wiki/苏堤
+
+en:
+  name: "Spring Dawn on Su Causeway"
+  label: "Su Causeway"
+  aliases: ["Su Causeway", "Su Gong Causeway"]
+  summary: "The long causeway Su Shi built from dredged silt, with six bridges and misty willows—best at dawn in spring."
+  story: |
+    In 1089, the fourth year of the Yuanyou reign of the Northern Song, Su Shi became governor of Hangzhou. Seeing West Lake choked with weeds and growing shallow, he petitioned to dredge it and used the excavated silt to build a long north–south causeway, which later generations called Su Causeway.
+
+    Nearly three kilometres long, the causeway carries six stone bridges—Yingbo, Suolan, Wangshan, Yadi, Dongpu and Kuahong—from south to north. Peach and willow trees line the whole length. On spring mornings before the mist lifts, the six bridges and willows look like a painting, and "Spring Dawn on Su Causeway" ranks first among the Ten Scenes.
+  tip: "Walk north from the south end across the six bridges in order: Yingbo, Suolan, Wangshan, Yadi, Dongpu, Kuahong. At each crest, glance both ways to compare the water of the Outer Lake and the West Inner Lake."
+  poem:
+    title: "Matching a Poem by Zhao Delin on the Dredging of West Lake (excerpt)"
+    author: "Su Shi (Song)"
+    lines:
+      - "The six bridges span the Milky Way; at last the North Hills meet Nanping."
+      - "Suddenly I marvel at the vast expanse of two hundred and fifty thousand zhang—old weeds swept up like clouds into the void."
+  people: ["Su Shi"]
+  tags: ["Ten Scenes", "Spring", "Willows", "Causeway"]
+  sources:
+    - title: "Wikisource · Complete Works of Dongpo (original poem)"
+      url: "https://zh.wikisource.org/wiki/軾在潁州與趙德麟同治西湖未成改揚州三月十六日湖成德麟有詩見懷次韻"
+    - title: "Wikipedia · Su Causeway"
+      url: "https://zh.wikipedia.org/wiki/苏堤"

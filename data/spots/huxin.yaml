@@ -1,0 +1,35 @@
+id: huxin
+name: 湖心亭
+aliases: [湖心亭看雪]
+type: 古迹
+region: 湖中
+x: 605
+y: 430
+order: 15
+summary: 小瀛洲以北的一座小岛，在张岱笔下，漫天大雪把它缩成了墨点。
+story: |
+  湖心亭既是亭名，也常用来指亭子所在的小岛。明代在此建亭，此后几度兴废。与小瀛洲曲折的内湖不同，湖心亭的妙处在于四面无遮挡，岸上的塔、山和长堤都成了远景。
+
+  张岱在《陶庵梦忆》里写了一次夜游。大雪下了三日，他以为湖上只有自己一个赏雪人，到亭上却碰见两位铺好毡子、温着酒的金陵客。那句“湖中焉得更有此人”，说的是对方，也像在说他自己。
+tip: 乘船经过时试着找出张岱写的“一痕”与“一点”：先认横卧的长堤，再找水中孤亭。船线是否停靠以码头公示为准。
+people: [张岱]
+tags: [湖中三岛, 明代, 雪景, 游船, 陶庵梦忆]
+sources:
+  - title: 维基文库 · 湖心亭看雪
+    url: https://zh.wikisource.org/wiki/湖心亭看雪
+
+en:
+  name: "Mid-Lake Pavilion"
+  label: "Mid-Lake Pavilion"
+  aliases: ["Watching Snow at Mid-Lake Pavilion"]
+  summary: "A small island north of Xiaoyingzhou; in Zhang Dai's essay a vast snowfall shrinks it to a dot of ink."
+  story: |
+    Mid-Lake Pavilion is both the name of a pavilion and of the small island it stands on. The pavilion was built in the Ming dynasty and rebuilt several times. Unlike the winding inner lakes of Xiaoyingzhou, its charm is its open view in every direction: pagodas, hills and causeways on shore all become distant scenery.
+
+    Zhang Dai described a night visit in his Reminiscences of Tao'an: after three days of heavy snow he thought he was the only person on the lake enjoying it, only to find two visitors from Jinling with felt mats and warm wine at the pavilion. "Who else would be out on the lake on a night like this?"—the question is about them, and perhaps about himself too.
+  tip: "When your boat passes, try to spot Zhang Dai's 'one trace' and 'one dot': first find the long causeway lying across the water, then the lone pavilion. Check at the pier whether boats stop here."
+  people: ["Zhang Dai"]
+  tags: ["Three Lake Islands", "Ming Dynasty", "Snow", "Boat", "Reminiscences of Tao'an"]
+  sources:
+    - title: "Wikisource · Watching Snow at Mid-Lake Pavilion"
+      url: "https://zh.wikisource.org/wiki/湖心亭看雪"

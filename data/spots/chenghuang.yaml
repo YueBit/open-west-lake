@@ -1,0 +1,33 @@
+id: chenghuang
+name: 吴山天风
+aliases: [吴山, 城隍阁, 城隍山]
+type: 古迹
+region: 城南
+x: 1060
+y: 650
+order: 20
+summary: 吴山伸进杭州老城，登高转个身，西湖、街巷和钱塘江便换了位置。
+story: |
+  吴山在西湖东南，山脚紧挨着清河坊。旧时山上庙宇众多，赶庙会、喝茶、摆摊的人沿山路来往。这里既有山林，也有市声，和湖西深山里的寺院很不一样。
+
+  如今从湖上望去，层层飞檐的城隍阁是辨认吴山的标志。反过来从山上向西看，湖面在屋顶尽头展开；天气晴朗时，向南还能望见钱塘江。古人用“左江右湖”四个字，概括了在吴山上向南望的视野。
+tip: 傍晚从河坊街一侧上山，先看日光下的湖，再等老城灯火渐次亮起。若不登阁，也可以在山路上听街声渐远。
+tags: [新西湖十景, 杭州老城, 清河坊, 远眺]
+sources:
+  - title: 维基百科 · 吴山（杭州）
+    url: https://zh.wikipedia.org/wiki/吴山_(杭州)
+
+en:
+  name: "Heavenly Breeze on Wu Hill"
+  label: "Wu Hill"
+  aliases: ["Wushan Hill", "Chenghuang Pavilion", "Chenghuang Hill"]
+  summary: "From the top of Wu Hill, look out over the lanes of Hangzhou's old city, West Lake and the Qiantang River."
+  story: |
+    Wu Hill lies southeast of West Lake, its foot right beside Qinghefang. In the past many temples crowded the hill, and temple fairs, tea stalls and pedlars filled the paths. Here mountain forest and city bustle meet—very different from the quiet monasteries in the western hills.
+
+    From the lake today, the tiered eaves of Chenghuang Pavilion mark Wu Hill. Looking west from the hill, the lake opens beyond the rooftops; on a clear day you can look south to the Qiantang River. The old phrase "river on the left, lake on the right" sums up the view southward from Wu Hill.
+  tip: "Climb from the Hefang Street side in the late afternoon: watch the lake in daylight, then wait for the old city's lights to come on. Even without entering the pavilion, you can listen to the street noise fade on the path."
+  tags: ["New Ten Scenes", "Old Hangzhou", "Qinghefang", "Distant View"]
+  sources:
+    - title: "Wikipedia · Wu Hill (Hangzhou)"
+      url: "https://zh.wikipedia.org/wiki/吴山_(杭州)"

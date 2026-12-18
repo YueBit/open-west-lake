@@ -1,0 +1,297 @@
+import { memo } from "react";
+import type { Locale } from "../types";
+
+function Grove({ x, y, count, scale = 1, blossom = false }: {
+  x: number; y: number; count: number; scale?: number; blossom?: boolean;
+}) {
+  const colors = blossom
+    ? ["#ed997b", "#ffd1ad", "#d97760", "#ffa897"]
+    : ["#438675", "#85ad77", "#326f65", "#a5bd75"];
+  return (
+    <g transform={`translate(${x} ${y}) scale(${scale})`}>
+      {Array.from({ length: count }, (_, i) => (
+        <use key={i} href="#tree" fill={colors[(i * 3 + Math.abs(x)) % 4]}
+          transform={`translate(${i * 14} ${Math.sin(i * 4 + x) * 6}) scale(${0.8 + (i * 7 % 5) / 8})`} />
+      ))}
+    </g>
+  );
+}
+
+function Tower({ x, y, slender = false }: { x: number; y: number; slender?: boolean }) {
+  return (
+    <g transform={`translate(${x} ${y}) scale(${slender ? "0.45 0.91" : "1 1"})`}>
+      <path d="M-27 1h54l-5-8h-44Z" fill="#e4cd9c" />
+      {Array.from({ length: slender ? 7 : 5 }, (_, i) => (
+        <g key={i} transform={`translate(0 ${-i * 17 - 6}) scale(${1 - i * 0.075} 1)`}>
+          <path d="M-20 0v-19h40V0Z" fill="#b35033" />
+          <path d="M-17 -2v-11m8 11v-11m9 11v-11m9 11v-11m8 11v-11" stroke="#ffd38a" strokeWidth="4" />
+          <path d="M-32 -19Q-23 -14 -11 -24H11Q23 -14 32 -19L25 -13H-25Z" fill="#224d4b" />
+          <path d="M-24 0H24M-31 -19Q-23 -14 -11 -24H11Q23 -14 31 -19" fill="none" stroke="#f4bc64" strokeWidth="2" />
+        </g>
+      ))}
+      <g transform={`translate(0 ${slender ? -128 : -94})`}>
+        <path d="M-20 4 0 -12 20 4Z" fill="#234e4b" />
+        <path d="M0 -8v-20" stroke="#9c5936" strokeWidth="3" />
+        <circle cy="-23" r="3.5" fill="#e1a04c" />
+      </g>
+    </g>
+  );
+}
+
+function EastShore({ locale }: { locale: Locale }) {
+  return (
+    <g>
+      <pattern id="windows" width="10" height="11" patternUnits="userSpaceOnUse">
+        <path d="M2 2h6v6H2Z" fill="#fff3ce" opacity=".72" />
+      </pattern>
+      <path d="M979 199L1260 175V554L980 548L1016 484L1018 318Z" fill="#e4d8b4" />
+      <path d="M982 286L1260 265M1012 373L1260 351M1004 465L1260 443M1083 193L1112 557M1176 188L1201 557" stroke="#fff5db" strokeWidth="9" fill="none" />
+      {[[998, 273, 42, 76], [1047, 267, 44, 131], [1101, 264, 34, 95],
+        [1145, 260, 50, 64], [1023, 343, 41, 57], [1136, 333, 48, 91],
+        [1040, 431, 38, 46], [1093, 426, 52, 63], [1161, 419, 37, 80],
+        [995, 530, 52, 44], [1061, 527, 40, 58], [1120, 523, 65, 47]
+      ].map(([x, y, w, h], i) => (
+        <g key={x} transform={`translate(${x} ${y - h})`}>
+          <rect width={w} height={h} fill={i % 3 ? "#649799" : "#cb8869"} />
+          <rect width={w} height={h} fill="url(#windows)" />
+          <path d={`M${w} 0l12 -7v${h}l-12 7Z`} fill="#426d71" />
+          <path d={`M0 0l12 -7h${w}l-12 7Z`} fill="#fff1d1" />
+        </g>
+      ))}
+      {[[1100, 328], [1100, 432]].map(([x, y], i) => (
+        <g key={y} transform={`translate(${x} ${y})`}>
+          <rect x="-79" y="-27" width="158" height="54" rx="7" fill={i ? "#a45440" : "#285659"} stroke="#ffedbf" strokeWidth="3" />
+          <path d="M-70 18H70" stroke="#ffcb81" strokeWidth="6" strokeDasharray="10 4" />
+          <text textAnchor="middle" y="4" fontFamily="var(--sans)" fontWeight="700" fontSize="18" fill="#fff8dd">
+            {i ? (locale === "zh" ? "湖滨银泰 in77" : "Hubin in77") : (locale === "zh" ? "杭州嘉里中心" : "Kerry Centre")}
+          </text>
+        </g>
+      ))}
+      <Grove x={1014} y={368} count={5} scale={0.7} />
+      <Grove x={1115} y={469} count={7} scale={0.8} blossom />
+      <Grove x={992} y={550} count={13} />
+    </g>
+  );
+}
+
+export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
+  return (
+    <g pointerEvents="none" aria-hidden="true" strokeLinejoin="round" strokeLinecap="round">
+      <defs>
+        <linearGradient id="sky" x2="0" y2="1">
+          <stop stopColor="#c6e3da" />
+          <stop offset="1" stopColor="#fff0c9" />
+        </linearGradient>
+        <linearGradient id="land" x2=".2" y2="1">
+          <stop stopColor="#92bda1" />
+          <stop offset=".48" stopColor="#f2eac1" />
+          <stop offset="1" stopColor="#a7c58f" />
+        </linearGradient>
+        <linearGradient id="jade" x2=".3" y2="1">
+          <stop stopColor="#397e79" />
+          <stop offset="1" stopColor="#c7dbac" />
+        </linearGradient>
+        <linearGradient id="water" x2=".36" y2="1">
+          <stop stopColor="#9cdad1" />
+          <stop offset=".52" stopColor="#55b4b6" />
+          <stop offset="1" stopColor="#a0d8c5" />
+        </linearGradient>
+        <pattern id="silk" width="134" height="57" patternUnits="userSpaceOnUse">
+          <path d="M4 12h27m6 0h3m41 19h42M52 42h15M17 48h7M65 6h7" stroke="#fffceb" opacity=".38" strokeWidth="1.6" />
+          <path d="M31 22h20m56 -12h11M79 51h26" stroke="#217a80" opacity=".25" />
+        </pattern>
+        <g id="tree">
+          <ellipse rx="13" ry="3" fill="#295d53" opacity=".22" />
+          <path d="M-2 1v-21h4V1" fill="#775c3c" />
+          <path d="M-11 -13Q-16 -19 -10 -24Q-10 -34 -2 -35Q7 -37 8 -27Q16 -24 11 -15Q5 -7 -11 -13" />
+          <path d="M-11 -20Q-10 -38 2 -34Q-6 -31 -5 -21Z" fill="#fff4ab" opacity=".36" />
+          <path d="M0 -7v-16m0 9-6-5m6 2 5-5" stroke="#324f40" opacity=".48" fill="none" />
+        </g>
+        <g id="willow">
+          <path d="M2 0Q-5 -18 2 -39M-1 -19Q1 -37 12 -36M-1 -24Q-7 -36 -14 -31" stroke="#855f3b" strokeWidth="4" fill="none" />
+          <path d="M-21 -21Q-19 -45 -8 -39Q2 -56 13 -39Q25 -38 19 -14Q14 -29 7 -30Q6 -22 0 -15Q1 -34 -21 -21" fill="#65995c" />
+          <path d="M-18 -9Q-24 -38 -6 -36Q-14 -25 -10 -16M-2 -25Q-1 -37 5 -39Q16 -35 11 -14M6 -35Q19 -38 17 -4" stroke="#a7c45e" strokeWidth="3.5" fill="none" />
+          <path d="M-15 -26Q-17 -18 -13 -5M7 -31Q9 -24 6 -8M19 -30Q24 -21 22 -16" stroke="#50874c" strokeWidth="2.5" fill="none" />
+        </g>
+        <g id="village">
+          <path d="M-33 0v-26h58v26Z" fill="#fff5d9" />
+          <path d="M-42 -22l9-11h52l13 11Z" fill="#325952" />
+          <path d="M-12 0v-13H3V0M-27 -8v-7h7v7M12 -8v-7h7v7" fill="#976844" />
+          <path d="M-7 3v-32L6 -42L20 -29H46V3Z" fill="#fff9df" />
+          <path d="M6 -42H37L53 -29H20Z" fill="#47665c" />
+          <path d="M-11 -27L6 -43L20 -29H53" stroke="#254846" strokeWidth="3" fill="none" />
+          <path d="M2 3v-16h9V3M20 -10v-8h6v8m6 0v-8h6v8" fill="#805739" />
+          <circle cx="6" cy="-26" r="4" fill="#325952" />
+        </g>
+        <g id="hall">
+          <path d="M-31 0h62l-4-5h-54Z" fill="#ffefcc" />
+          <path d="M-23 -5v-22h46v22" fill="#ffdfa0" />
+          <path d="M-21 -5v-18m10 18v-18M0 -5v-18M11 -5v-18M21 -5v-18" stroke="#ac4b31" strokeWidth="5" />
+          <path d="M-37 -28Q-21 -22 -9 -39H9Q21 -22 37 -28L28 -20H-28Z" fill="#234d4b" />
+          <path d="M-37 -28Q-21 -22 -9 -39H9Q21 -22 37 -28M-13 -40H13" stroke="#e7a94f" strokeWidth="2.5" fill="none" />
+          <path d="M-25 -18H25" stroke="#a9402f" strokeWidth="3" />
+        </g>
+        <g id="boat">
+          <path d="M-41 6h67m-40 5h26" stroke="#fffcdf" strokeWidth="2" />
+          <path d="M-34 -5Q0 1 32 -6L22 3H-23Z" fill="#773e2c" />
+          <path d="M-17 -4v-11H10v11" fill="#ffedba" />
+          <path d="M-21 -13l6-6H6l9 6Z" fill="#294d48" />
+          <path d="M-14 -4v-9m9 9v-9m10 9v-9" stroke="#ae5835" strokeWidth="4" />
+          <path d="M19 -5v-8l-4 4m4-2L37 4" stroke="#354f46" strokeWidth="2" fill="none" />
+          <path d="M14 -14l5-4 5 4Z" fill="#d37338" />
+        </g>
+        <path id="mist" d="M0 0q18 -9 52 -6q24 -22 56 -8q20 0 26 6q60 -1 83 8Z" fill="#fff9dd" />
+        <path id="bank" d="M356 239Q417 220 479 231C535 177 742 198 800 216Q868 219 895 270Q953 295 981 364L974 408Q1013 453 965 490L930 516Q918 568 881 588Q902 634 825 670L777 682Q747 711 669 704L619 696Q572 733 519 698L467 682C449 632 370 703 357 641Q303 601 335 556L314 514Q278 539 244 512Q197 458 253 431L277 382Q243 367 286 339Q313 328 307 290Z" />
+      </defs>
+
+      <rect x="-1200" y="-900" width="3600" height="1800" fill="#c6e3da" />
+      <rect x="-1200" width="3600" height="224" fill="url(#sky)" />
+      <circle cx="697" cy="97" r="62" fill="#ffda96" opacity=".55" />
+      <circle cx="697" cy="97" r="48" fill="#fa9865" />
+      <use href="#mist" x="529" y="105" opacity=".8" />
+      <use href="#mist" x="941" y="81" opacity=".64" />
+      <path d="M-1200 187H-40Q133 65 216 124Q302 33 400 108L447 88Q491 63 550 116Q590 97 645 132Q773 75 855 133Q940 50 1010 117Q1108 65 1240 140H2400V272H-1200Z" fill="#9fc6b5" />
+      <path d="M-1200 216H-50Q90 112 140 144L214 79Q240 46 287 111L348 160Q421 103 476 131L560 178Q634 120 692 145L770 172Q865 95 921 132Q994 85 1077 172Q1166 108 1290 171H2400V289H-1200Z" fill="url(#jade)" />
+      <use href="#mist" x="283" y="151" opacity=".65" />
+      <use href="#mist" x="682" y="169" opacity=".56" />
+      <path d="M-1200 235H-25Q81 184 155 209Q197 155 257 184Q301 136 356 176Q418 135 497 198L624 187Q725 160 790 190Q873 106 965 181Q1004 154 1051 186Q1140 141 1270 216H2400V905H-1200Z" fill="url(#land)" />
+      <path d="M-1200 335H-50Q40 179 103 263Q161 175 218 259L299 329Q150 304 0 435H-1200Z" fill="url(#jade)" />
+      <path d="M-1200 476H-80Q41 359 90 397Q157 301 211 368L287 476Q210 430 154 477L0 531H-1200Z" fill="url(#jade)" />
+      <path d="M-1200 574H0Q114 471 180 548Q218 508 277 561L407 723L0 847H-1200Z" fill="url(#jade)" />
+      <use href="#mist" x="4" y="340" opacity=".67" />
+      <use href="#mist" x="57" y="608" opacity=".5" />
+      <path d="M-1200 836H0Q110 679 218 735Q307 632 410 730Q483 677 570 765Q634 713 719 748Q784 658 881 691Q974 557 1040 623Q1141 503 1270 601H2400V1050H-1200Z" fill="url(#jade)" />
+      <path d="M-1200 875H0Q147 752 260 834Q360 722 531 847Q606 776 781 832Q897 684 984 761Q1065 685 1233 736H2400V1080H-1200Z" fill="url(#jade)" />
+      <use href="#mist" x="875" y="790" opacity=".6" />
+      <g fill="none" stroke="#fff6d7" strokeWidth="6" opacity=".85">
+        <path d="M-40 541Q173 527 207 481T289 342Q290 203 443 206T835 193Q989 191 1004 336T996 496Q962 570 895 656T657 730Q512 796 322 709T-30 874" />
+        <path d="M261 386Q219 282 89 269M973 553Q1040 541 1062 696M977 289Q1112 269 1260 349M1002 438Q1106 378 1290 473" />
+      </g>
+      <use href="#bank" fill="url(#water)" stroke="#629f86" strokeWidth="15" />
+      <use href="#bank" fill="url(#silk)" stroke="#fff2c9" strokeWidth="6" />
+      <defs>
+        <path id="causeways" d="M325 273L302 405L322 555L386 677M437 211L445 470L466 690M421 237L482 266L561 246L680 335L880 205" fill="none" />
+      </defs>
+      <use href="#causeways" stroke="#578f71" strokeWidth="17" />
+      <use href="#causeways" stroke="#f6dfa6" strokeWidth="9" />
+      {Array.from({ length: 6 }, (_, i) => (
+        <g key={i} transform={`translate(${439 + i * 2 + Math.max(0, i - 3) * 6} ${282 + i * 71})`}>
+          <path d="M-8 0H8" stroke="#fff9df" strokeWidth="13" />
+          <use href="#tree" x="-7" y="34" fill={i % 2 ? "#88ab5b" : "#ed9378"} />
+          <use href="#willow" transform="translate(8 61) scale(.75)" />
+        </g>
+      ))}
+      {Array.from({ length: 7 }, (_, i) => (
+        <use key={i} href={i % 3 ? "#willow" : "#tree"} transform={`translate(${690 + i * 18} ${328.5 - i * 11.7}) scale(.6)`} fill="#f6a085" />
+      ))}
+      <g transform="translate(840 231) rotate(-33)">
+        <path d="M-39 6Q0 -31 39 6H19Q0 -14 -19 6Z" fill="#fff6d9" stroke="#a4875a" strokeWidth="2" />
+        <path d="M-39 0Q0 -37 39 0" stroke="#fffae9" fill="none" strokeWidth="4" />
+      </g>
+      <g fill="#98bc75" stroke="#f7e9b6" strokeWidth="4">
+        <path d="M476 251Q495 213 541 222Q587 184 650 246L683 335Q640 337 598 297Q521 300 476 251Z" />
+        <path d="M487 380Q511 351 545 365Q579 351 584 377Q537 398 487 380Z" />
+        <path d="M570 437Q600 415 643 434Q634 455 570 437Z" />
+        <path d="M571 552Q576 505 634 518Q683 498 704 545Q723 586 650 582Q581 601 571 552Z" />
+        <path d="M322 604Q356 552 407 593Q430 596 455 661L512 700L398 702Z" />
+      </g>
+      <path d="M594 551Q598 524 630 537L675 530Q707 567 648 564Q599 579 594 551Z" fill="#76bdb0" />
+      <path d="M587 549L634 553L681 545M646 574L634 553L629 529" fill="none" stroke="#fff1ce" strokeWidth="5" />
+      <Grove x={495} y={260} count={9} />
+      <Grove x={588} y={284} count={6} blossom />
+      <Grove x={505} y={378} count={6} scale={0.8} />
+      <Grove x={583} y={545} count={4} scale={0.7} />
+      <Grove x={342} y={639} count={7} blossom />
+      <Grove x={340} y={672} count={6} />
+      <Grove x={81} y={267} count={10} />
+      <Grove x={323} y={214} count={9} />
+      <Grove x={770} y={195} count={13} />
+      <Grove x={953} y={278} count={6} blossom />
+      <EastShore locale={locale} />
+      {[976, 952, 927, 910, 942].map((x, i) => (
+        <use key={x} href="#willow" transform={`translate(${x} ${501 + i * 21}) scale(1.22)`} />
+      ))}
+      <Grove x={457} y={746} count={9} />
+      <Grove x={648} y={729} count={8} />
+      <Grove x={790} y={703} count={7} blossom />
+      <Grove x={987} y={679} count={10} />
+      <Grove x={263} y={808} count={9} blossom />
+      <Grove x={35} y={740} count={9} scale={1.8} />
+      <Grove x={1079} y={856} count={8} scale={1.9} />
+      <path d="M-1200 557H-70Q74 368 227 491Q155 499 107 564L0 663H-1200Z" fill="#74a46a" />
+      <g fill="none" stroke="#c4d77b" strokeWidth="6">
+        {[0, 1, 2, 3, 4, 5].map(i => (
+          <path key={i} d={`M-25 ${519 + i * 20}Q64 ${422 + i * 15} ${194 - i * 18} ${482 + i * 10}`} />
+        ))}
+      </g>
+      <use href="#village" transform="translate(149 452) scale(.84)" />
+      <Grove x={65} y={455} count={4} />
+      <path d="M-1200 702H-53Q16 507 187 521Q136 644 28 692Z" fill="url(#jade)" />
+      <use href="#mist" transform="translate(13 574) scale(.66)" opacity=".75" />
+      <use href="#hall" x="122" y="266" />
+      <use href="#hall" x="179" y="264" />
+      <use href="#hall" x="155" y="238" />
+      <use href="#hall" x="371" y="220" />
+      <use href="#hall" x="611" y="257" />
+      <use href="#hall" x="606" y="436" />
+      <use href="#hall" transform="translate(682 551) scale(.65)" />
+      <use href="#hall" x="616" y="746" />
+      <use href="#hall" x="1040" y="662" />
+      <use href="#hall" transform="translate(1040 635) scale(.77)" />
+      <use href="#hall" transform="translate(1040 615) scale(.54)" />
+      <Tower x={849} y={185} slender />
+      <Tower x={764} y={710} />
+      {[592, 635, 675].map((x, i) => (
+        <g key={x} transform={`translate(${x} ${i === 1 ? 636 : 617})`}>
+          <ellipse rx="17" ry="4" fill="none" stroke="#fffbe2" strokeWidth="2" />
+          <path d="M-7 0H7L4 -6Q12 -14 3 -18L7 -21L0 -30L-7 -21L-3 -18Q-12 -14 -4 -6Z" fill="#fff1ce" stroke="#836e50" strokeWidth="1.4" />
+          <circle cy="-12" r="2.5" fill="#665539" />
+        </g>
+      ))}
+      <use href="#boat" x="762" y="391" />
+      <use href="#boat" transform="translate(527 568) scale(-.78 .78)" />
+      <use href="#boat" transform="translate(865 565) scale(.65)" />
+      <g stroke="#fffae0" opacity=".85" fill="none" strokeWidth="2">
+        <path d="M724 404h23m8 0h12m-38 6h10m-251 169h26m13 0h34m-31 6h11M844 575h21" />
+        <path d="M820 354h47m17 0h43m-90 6h14m37 0h25M607 645h50m-38 6h30M560 448h31m13 3h30" />
+      </g>
+      {[345, 367, 381, 398, 357, 385].map((x, i) => (
+        <g key={x} transform={`translate(${x} ${345 + i * 9})`}>
+          <ellipse rx="14" ry="6" fill="#438b60" />
+          <path d="M0 0Q-12 -3 -10 -14L-4 -10L0 -18L5 -10L10 -14Q11 -3 0 0" fill="#fc9d97" />
+        </g>
+      ))}
+      <path d="M452 65q10 -3 15 7q2 -10 13 -12m4 26q8 -2 12 5q3 -9 12 -9M421 84q8 -3 10 4q3 -8 11 -10" fill="none" stroke="#365c53" strokeWidth="2.7" />
+      <Grove x={-32} y={874} count={8} scale={2.4} />
+      <Grove x={197} y={908} count={7} scale={1.7} />
+      <Grove x={810} y={906} count={9} scale={1.8} />
+      <Grove x={1007} y={880} count={8} scale={2.5} />
+      <path d="M-1200 805H-80C162 810 288 976 537 892Q705 826 836 889Q1171 838 1300 794H2400V1810H-1200Z" fill="url(#jade)" />
+      <g fill="#204f47" fontFamily="var(--display)" fontWeight="700">
+        {locale === "zh" ? (
+          <>
+            <text x="54" y="85" fontSize="55" letterSpacing="9">西湖</text>
+            <rect x="186" y="40" width="28" height="51" rx="4" fill="#bc4933" />
+            <text x="192" y="60" fontSize="16" fill="#fff8df">杭<tspan x="192" dy="21">州</tspan></text>
+            <text x="57" y="113" fontSize="14" letterSpacing="4">WEST LAKE</text>
+            <text x="694" y="475" fontSize="33" letterSpacing="13" fill="#165e65" opacity=".8">外西湖</text>
+            <text x="699" y="502" fontSize="14" letterSpacing="5" fill="#185c61">WAI XI HU</text>
+            <text x="675" y="240" fontSize="17" letterSpacing="4" fill="#266f70">北里湖</text>
+            <text x="369" y="500" fontSize="17" fill="#266f70" textAnchor="middle">西<tspan x="369" dy="20">里</tspan><tspan x="369" dy="20">湖</tspan></text>
+          </>
+        ) : (
+          <>
+            <text x="54" y="80" fontSize="42" letterSpacing="3" fontFamily="var(--display)">WEST LAKE</text>
+            <rect x="342" y="40" width="28" height="51" rx="4" fill="#bc4933" />
+            <text x="348" y="60" fontSize="16" fill="#fff8df" fontFamily="var(--display)">杭<tspan x="348" dy="21">州</tspan></text>
+            <text x="57" y="108" fontSize="12" letterSpacing="4" fontFamily="var(--display)">HANGZHOU · ZHEJIANG</text>
+            <text x="775" y="470" fontSize="27" letterSpacing="1" fill="#165e65" opacity=".8" textAnchor="middle">Outer West Lake</text>
+            <text x="710" y="238" fontSize="13" fill="#266f70" textAnchor="middle">North Inner Lake</text>
+            <text x="378" y="503" fontSize="13" fill="#266f70" textAnchor="middle">West</text>
+            <text x="378" y="520" fontSize="13" fill="#266f70" textAnchor="middle">Inner Lake</text>
+          </>
+        )}
+      </g>
+    </g>
+  );
+});

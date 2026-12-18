@@ -1,0 +1,45 @@
+id: gushan
+name: 孤山
+aliases: [孤山寺, 放鹤亭, 西泠印社]
+type: 古迹
+region: 北山
+x: 570
+y: 245
+order: 3
+summary: 西湖最大的天然岛屿，林逋“梅妻鹤子”隐居处，也是西泠印社所在地。
+story: |
+  孤山是西湖中最大的天然岛屿，因孤峙湖中而得名。北宋诗人林逋隐居于此，种梅养鹤，人称“梅妻鹤子”，并写下咏梅名句“疏影横斜水清浅，暗香浮动月黄昏”。
+
+  孤山也是江南金石文化的重镇——西泠印社于清光绪三十年（1904年）在孤山南麓创立，以“保存金石，研究印学”为宗旨。山上还有放鹤亭、文澜阁、孤山寺遗址等古迹。
+poem:
+  title: 山园小梅（其一·节选）
+  author: 林逋（宋）
+  lines:
+    - 疏影横斜水清浅，暗香浮动月黄昏。
+tip: 从平湖秋月绕到孤山北麓的放鹤亭，冬末春初可寻梅；再往西走，留意西泠印社石壁上的篆刻。
+people: [林逋, 吴昌硕]
+tags: [古迹, 梅花, 西泠印社, 岛屿]
+sources:
+  - title: 维基百科 · 孤山
+    url: https://zh.wikipedia.org/wiki/孤山_(杭州)
+
+en:
+  name: "Solitary Hill"
+  label: "Solitary Hill"
+  aliases: ["Gushan Temple", "Fanghe Pavilion", "Xiling Seal Society"]
+  summary: "The largest natural island in West Lake, retreat of the poet Lin Bu and home of the Xiling Seal Art Society."
+  story: |
+    Solitary Hill is the largest natural island in West Lake, named for standing alone amid the water. The Northern Song poet Lin Bu lived here as a recluse, planting plum trees and keeping cranes—"a plum wife and crane children"—and wrote the famous lines on the faint scent and slanting shadows of plum blossom.
+
+    The hill is also a centre of Jiangnan seal carving: the Xiling Seal Art Society was founded at its southern foot in 1904 (the 30th year of the Guangxu reign), with the aim of preserving epigraphy and studying seal carving. The hill also holds Fanghe Pavilion, Wenlan Library and the ruins of Gushan Temple.
+  tip: "Walk from Autumn Moon around to Fanghe Pavilion at the northern foot of Solitary Hill to look for plum blossom in late winter; further west, notice the seal carvings on the rock walls of the Xiling Seal Art Society."
+  poem:
+    title: "Little Plum Blossoms in a Mountain Garden (I, excerpt)"
+    author: "Lin Bu (Song)"
+    lines:
+      - "Sparse shadows slant across the shallow water; a faint fragrance drifts through the moonlit dusk."
+  people: ["Lin Bu", "Wu Changshuo"]
+  tags: ["Historic Site", "Plum Blossom", "Xiling Seal Society", "Island"]
+  sources:
+    - title: "Wikipedia · Solitary Hill"
+      url: "https://zh.wikipedia.org/wiki/孤山_(杭州)"

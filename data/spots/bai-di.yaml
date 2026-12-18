@@ -1,0 +1,51 @@
+id: bai-di
+name: 白堤
+aliases: [白沙堤, 白公堤]
+type: 桥堤
+region: 北山
+x: 760
+y: 283
+order: 21
+summary: 横贯西湖北部的长堤，东起断桥、西接孤山，因白居易“绿杨阴里白沙堤”而闻名。
+story: |
+  白堤旧称“白沙堤”，东起断桥，西连孤山与平湖秋月，全长约一公里，是西湖三堤之一。旧日堤面铺白沙，故而得名。白居易任杭州刺史时曾主持疏浚西湖、筑堤蓄水，后人便以“白堤”纪念这位诗人。
+
+  不过，今日白堤的走向与白居易当年所筑的白公堤并不完全重合；唐代诗人笔下的“白沙堤”早已有之，后人为纪念白居易而沿用“白堤”之名。堤上桃柳相间，春晨薄雾未散时，从断桥一路走到孤山，是西湖最经典的一段步行路。
+poem:
+  title: 钱塘湖春行（节选）
+  author: 白居易（唐）
+  lines:
+    - 几处早莺争暖树，谁家新燕啄春泥。
+    - 最爱湖东行不足，绿杨阴里白沙堤。
+tip: 从断桥往西南走完整条白堤约一公里，清晨或傍晚最好。桥上看两岸，北侧是北里湖，南侧是开阔的外西湖。
+people: [白居易]
+tags: [桥堤, 春景, 柳树, 白居易, 徒步]
+sources:
+  - title: 维基百科 · 白堤
+    url: https://zh.wikipedia.org/wiki/白堤
+  - title: 维基文库 · 钱塘湖春行
+    url: https://zh.wikisource.org/wiki/錢塘湖春行
+
+en:
+  name: "Bai Causeway"
+  label: "Bai Causeway"
+  aliases: ["Baisha Causeway", "Bai Gong Causeway"]
+  summary: "A long causeway across the north of West Lake, running from Broken Bridge to Solitary Hill and celebrated in Bai Juyi's poem of willows and white sand."
+  story: |
+    Bai Causeway runs southwest for about a kilometre from Broken Bridge to Autumn Moon at the foot of Solitary Hill. One of West Lake's three great causeways, it was once called Baisha (White Sand) Causeway after the pale sand used to pave it.
+
+    Bai Juyi served as governor of Hangzhou and oversaw the dredging of West Lake and the building of embankments to store water; later generations named the causeway in his honour. The present-day causeway does not exactly follow the line of his Bai Gong Causeway—the "white-sand causeway" was already there in Tang poetry—but the name endured. In spring, willows and peach trees line the path, and the walk from Broken Bridge to Solitary Hill is one of the lake's classic routes.
+  tip: "Walk southwest from Broken Bridge at dawn or dusk. As you cross the causeway, the North Inner Lake lies to your right and the wide expanse of the Outer Lake to your left."
+  poem:
+    title: "Spring Stroll on Qiantang Lake (excerpt)"
+    author: "Bai Juyi (Tang)"
+    lines:
+      - "Where early orioles vie for warm trees, new swallows peck at spring mud."
+      - "I never tire of walking east of the lake: green willows shade the white-sand causeway."
+  people: ["Bai Juyi"]
+  tags: ["Causeway", "Spring", "Willows", "Bai Juyi", "Walking"]
+  sources:
+    - title: "Wikipedia · Bai Causeway"
+      url: "https://zh.wikipedia.org/wiki/白堤"
+    - title: "Wikisource · Spring Stroll on Qiantang Lake"
+      url: "https://zh.wikisource.org/wiki/錢塘湖春行"

@@ -1,0 +1,35 @@
+id: huagang
+name: 花港观鱼
+aliases: [花港, 红鱼池]
+type: 园林
+region: 湖西
+x: 495
+y: 730
+order: 6
+summary: 花家山下、苏堤南端的临水公园，红鱼池中锦鲤成群。
+story: |
+  花港观鱼位于苏堤南端西侧、花家山下。相传花家山麓有一条小溪流经此处注入西湖，因名“花港”。南宋时内侍卢允升在此建私家园林，引水养鱼，遂成“花港观鱼”一景。
+
+  今日的花港观鱼是西湖边的大型公园，以红鱼池、牡丹园、花港、大草坪等景区组成。池中红鲤成群，游人倚栏投饵，鱼群翻涌争食，是几代杭州人的共同记忆。
+tip: 在红鱼池边选一段有树荫的栏杆，等鱼群从暗处游进亮处，最容易看清鳞片的颜色。请勿投喂。
+people: [卢允升]
+tags: [西湖十景, 观鱼, 公园, 牡丹]
+sources:
+  - title: 维基百科 · 花港观鱼
+    url: https://zh.wikipedia.org/wiki/花港观鱼
+
+en:
+  name: "Viewing Fish at Flower Harbor"
+  label: "Flower Harbor"
+  aliases: ["Flower Harbor", "Red Fish Pond"]
+  summary: "A lakeside park at the southern end of Su Causeway, below Huajia Hill, where red carp gather in the Red Fish Pond."
+  story: |
+    Viewing Fish at Flower Harbor lies west of the southern end of Su Causeway, at the foot of Huajia Hill. A stream once ran from the hill into West Lake here, giving the place its name. In the Southern Song, the court eunuch Lu Yunsheng built a private garden here and brought in water to raise fish, creating the scene.
+
+    Today it is a large park made up of the Red Fish Pond, Peony Garden, Flower Harbor and lawns. Generations of Hangzhou families remember leaning over the railings to watch red carp jostle for food.
+  tip: "Pick a shaded stretch of railing by the Red Fish Pond and wait for the fish to swim from shadow into light, where their scales show best. Please do not feed the fish."
+  people: ["Lu Yunsheng"]
+  tags: ["Ten Scenes", "Fish Watching", "Park", "Peony"]
+  sources:
+    - title: "Wikipedia · Viewing Fish at Flower Harbor"
+      url: "https://zh.wikipedia.org/wiki/花港观鱼"

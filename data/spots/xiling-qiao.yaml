@@ -1,0 +1,51 @@
+id: xiling-qiao
+name: 西泠桥
+aliases: [西陵桥, 苏小小墓, 慕才亭]
+type: 桥堤
+region: 北山
+x: 482
+y: 266
+order: 22
+summary: 孤山西麓的单孔石拱桥，桥畔慕才亭下长眠着南齐才女苏小小，南侧还有秋瑾墓。
+story: |
+  西泠桥位于孤山西侧，连接北山街与孤山，是一座单孔石拱桥。它与断桥、长桥并称西湖三大情人桥，桥畔的慕才亭下，是南齐钱塘名伎苏小小的墓。
+
+  相传苏小小常乘油壁车游湖，与少年阮郁相恋，留下“妾乘油壁车，郎骑青骢马。何处结同心，西陵松柏下”的歌谣。历代文人多有题咏，袁枚甚至刻了一方“钱塘苏小是乡亲”的印章随身携带。桥南侧的草坪上，还立着清末革命烈士秋瑾的汉白玉雕像。
+poem:
+  title: 钱塘苏小小歌
+  author: 苏小小（南齐）
+  lines:
+    - 妾乘油壁车，郎骑青骢马。
+    - 何处结同心，西陵松柏下。
+tip: 站在桥西看桥拱与孤山树影；过桥后到慕才亭读一读亭柱上的楹联，再往南去看秋瑾像。
+people: [苏小小, 阮郁, 秋瑾]
+tags: [桥堤, 传说, 古迹, 苏小小, 秋瑾]
+sources:
+  - title: 维基百科 · 西泠桥
+    url: https://zh.wikipedia.org/wiki/西泠桥
+  - title: 维基百科 · 苏小小
+    url: https://zh.wikipedia.org/wiki/苏小小
+
+en:
+  name: "Xiling Bridge"
+  label: "Xiling Bridge"
+  aliases: ["Xiling Bridge", "Su Xiaoxiao's Tomb", "Mucai Pavilion"]
+  summary: "A single-arch stone bridge at the foot of Solitary Hill, where Su Xiaoxiao of the Southern Qi rests beneath Mucai Pavilion; Qiu Jin's statue stands nearby."
+  story: |
+    Xiling Bridge stands west of Solitary Hill, linking Beishan Street with the island. Along with Broken Bridge and Changqiao, it is one of West Lake's three "lovers' bridges"; beneath Mucai Pavilion beside it lies the tomb of Su Xiaoxiao, a famous singer and courtesan of Qiantang in the Southern Qi.
+
+    Legend has it that Su Xiaoxiao rode a lacquered carriage around the lake and fell in love with the young man Ruan Yu, leaving the song "I ride my lacquered carriage, you on your dapple-grey horse; where shall we join our hearts? Beneath the pines and cypresses of Xiling." Writers through the ages wrote of her—Yuan Mei even carried a seal reading "Su Xiaoxiao of Qiantang and I share a hometown". On the lawn south of the bridge stands a white marble statue of the revolutionary martyr Qiu Jin.
+  tip: "View the arch and the trees of Solitary Hill from the west side; after crossing, read the couplets on Mucai Pavilion, then walk south to Qiu Jin's statue."
+  poem:
+    title: "Song of Su Xiaoxiao of Qiantang"
+    author: "Su Xiaoxiao (Southern Qi)"
+    lines:
+      - "I ride my lacquered carriage; you ride your dapple-grey horse."
+      - "Where shall we join our hearts? Beneath the pines and cypresses of Xiling."
+  people: ["Su Xiaoxiao", "Ruan Yu", "Qiu Jin"]
+  tags: ["Bridge", "Legend", "Historic Site", "Su Xiaoxiao", "Qiu Jin"]
+  sources:
+    - title: "Wikipedia · Xiling Bridge"
+      url: "https://zh.wikipedia.org/wiki/西泠桥"
+    - title: "Wikipedia · Su Xiaoxiao"
+      url: "https://zh.wikipedia.org/wiki/苏小小"

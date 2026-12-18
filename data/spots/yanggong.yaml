@@ -1,0 +1,35 @@
+id: yanggong
+name: 杨公堤
+aliases: [西山路, 里六桥]
+type: 桥堤
+region: 湖西
+x: 302
+y: 405
+order: 19
+summary: 苏堤以西的另一条六桥长堤，把茅家埠、乌龟潭和浴鹄湾串在一起。
+story: |
+  明弘治年间，杭州知府杨孟瑛主持疏浚西湖，清理被侵占的湖面，用挖出的淤泥在湖西筑堤。后人把这条堤叫作杨公堤。与苏堤的六桥相对，这里的六座桥被称为“里六桥”。
+
+  从北向南，六桥依次为环碧、流金、卧龙、隐秀、景行、浚源。沿堤走，东边不时露出开阔的西里湖，西边却是芦苇和树丛分隔的小片水湾。桥孔把两种水景接到了一起。
+tip: 从曲院风荷往南，挑一处临水支路走到桥侧，比站在桥面更容易看清拱桥和倒影。过车道请走人行横道。
+people: [杨孟瑛]
+tags: [明代, 疏浚, 茅家埠, 浴鹄湾, 乌龟潭]
+sources:
+  - title: 维基百科 · 杨公堤
+    url: https://zh.wikipedia.org/wiki/杨公堤
+
+en:
+  name: "Yanggong Causeway"
+  label: "Yanggong Causeway"
+  aliases: ["Xishan Road", "Inner Six Bridges"]
+  summary: "Another six-bridge causeway west of Su Causeway, linking Maojiabu, Wuguitan and Yuhuwan."
+  story: |
+    In the Hongzhi reign of the Ming, the Hangzhou prefect Yang Mengying oversaw the dredging of West Lake, clearing encroached lakebed and using the silt to build a causeway on the west side. Later generations called it Yanggong Causeway. Opposite Su Causeway's six bridges, these are called the "Inner Six Bridges".
+
+    From north to south they are Huanbi, Liujin, Wolong, Yinxiu, Jingxing and Junyuan. As you walk along the causeway, look east across the open waters of the West Inner Lake and west towards small bays separated by reeds and thickets. The bridge arches join the two waterscapes.
+  tip: "Heading south from Quyuan, take a side path to the water and look at a bridge from the side—arches and reflections show better than from the deck. Use the crossings when you meet the road."
+  people: ["Yang Mengying"]
+  tags: ["Ming Dynasty", "Dredging", "Maojiabu", "Yuhuwan", "Wuguitan"]
+  sources:
+    - title: "Wikipedia · Yanggong Causeway"
+      url: "https://zh.wikipedia.org/wiki/杨公堤"

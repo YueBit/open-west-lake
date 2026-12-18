@@ -1,0 +1,33 @@
+id: jiu-xi
+name: 九溪烟树
+aliases: [九溪十八涧, 九溪]
+type: 山水
+region: 湖西
+x: 145
+y: 690
+order: 28
+summary: 龙井以南的山谷溪流，九溪十八涧穿林而过，晨雾未散时水声与树影如画。
+story: |
+  九溪烟树在西湖西南的群山之间，北起龙井村，南至九溪村，又称“九溪十八涧”。溪水沿途汇合九坞之水，蜿蜒穿行于山林与茶园之间，全长约七公里，最终注入钱塘江。
+
+  旧时人说“九溪十八涧”，形容溪流众多、曲折回环。沿溪步道两侧是茶树与古树，雨后溪水丰沛，山间云雾升腾，“九溪烟树”由此得名，列为新西湖十景之一。
+tip: 从龙井村沿溪步道往南走，雨后水量大、石面滑，建议穿防滑鞋；经过茶园时请勿踩踏茶树。
+tags: [新西湖十景, 溪流, 茶园, 徒步]
+sources:
+  - title: 维基百科 · 九溪十八涧
+    url: https://zh.wikipedia.org/wiki/九溪十八涧
+
+en:
+  name: "Misty Trees at Nine Creeks"
+  label: "Nine Creeks"
+  aliases: ["Nine Creeks and Eighteen Gullies", "Nine Creeks"]
+  summary: "A valley stream south of Longjing where the Nine Creeks wind through woods and tea terraces, at their best in morning mist."
+  story: |
+    Misty Trees at Nine Creeks lies in the hills southwest of West Lake, running from Longjing Village in the north to Jiuxi Village in the south, and is also called Nine Creeks and Eighteen Gullies. The stream gathers water from nine valleys, winding about seven kilometres through woods and tea gardens before reaching the Qiantang River.
+
+    The old name evokes many streams and countless bends. Footpaths follow the water between tea bushes and old trees; after rain the stream runs full and mist rises in the hills—hence the scene's name, one of the New Ten Scenes.
+  tip: "Walk south from Longjing Village along the creek path. After rain the water is high and stones are slippery, so wear shoes with good traction and stay on the paths through the tea gardens."
+  tags: ["New Ten Scenes", "Stream", "Tea Garden", "Walking"]
+  sources:
+    - title: "Wikipedia · Nine Creeks and Eighteen Gullies"
+      url: "https://zh.wikipedia.org/wiki/九溪十八涧"

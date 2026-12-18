@@ -1,0 +1,35 @@
+id: santan
+name: 三潭印月
+aliases: [小瀛洲, 三潭]
+type: 山水
+region: 湖中
+x: 640
+y: 540
+order: 7
+summary: 西湖湖心的小瀛洲岛，三座石塔立在水中，月夜塔中点烛，湖面映出多轮“月亮”。
+story: |
+  三潭印月位于西湖湖心，是西湖中最大的岛——小瀛洲。北宋元祐年间，苏轼疏浚西湖后，在湖中立三座石塔作为禁种菱芡的界标，后来逐渐演化为今日的三潭景观。
+
+  岛南湖中有三座葫芦形石塔，塔身各开五孔。中秋之夜，塔中点燃烛火，孔口蒙纸，烛光透出，与天上明月、湖中倒影交相辉映，虚实相生，构成“天上月一轮，湖中影成三”的奇景。
+tip: 登岛后找“我心相印亭”附近的开阔水面，从不同角度数一数三座石塔。先确认末班船时间，不要为等月亮错过返程。
+people: [苏轼]
+tags: [西湖十景, 赏月, 岛屿, 石塔]
+sources:
+  - title: 维基百科 · 三潭印月
+    url: https://zh.wikipedia.org/wiki/三潭印月
+
+en:
+  name: "Three Pools Mirroring the Moon"
+  label: "Three Pools"
+  aliases: ["Xiaoyingzhou", "Three Pools"]
+  summary: "On Mid-Autumn night, candles inside three stone pagodas off Xiaoyingzhou cast a scattering of moons across the lake."
+  story: |
+    Three Pools Mirroring the Moon is at the heart of West Lake, on Xiaoyingzhou, the largest of the three mid-lake islands. In the Yuanyou reign of the Northern Song, after Su Shi dredged the lake, three stone pagodas were set in the water as boundary markers forbidding water-chestnut planting; they gradually became today's Three Pools.
+
+    South of the island stand three gourd-shaped stone pagodas, each with five openings. On Mid-Autumn night candles are lit inside with paper over the holes; the light shines out and joins the moon in the sky and its reflection in the lake—"one moon in heaven, three shadows on the water".
+  tip: "Once on the island, find the open water near Wo Xin Xiang Yin Pavilion and count the three pagodas from different angles. Check when the last boat leaves so you don't miss it while waiting for moonrise."
+  people: ["Su Shi"]
+  tags: ["Ten Scenes", "Moon Viewing", "Island", "Stone Pagoda"]
+  sources:
+    - title: "Wikipedia · Three Pools Mirroring the Moon"
+      url: "https://zh.wikipedia.org/wiki/三潭印月"

@@ -1,0 +1,47 @@
+id: pinghu
+name: 平湖秋月
+aliases: [平湖秋月亭]
+type: 园林
+region: 北山
+x: 680
+y: 335
+order: 2
+summary: 孤山东南、白堤西端的中秋赏月胜地，湖面开阔，月色如练。
+story: |
+  平湖秋月位于孤山东南麓、白堤西端，是西湖观赏中秋月色的绝佳处。这里视野开阔，秋夜月临湖上，水天一碧，“万顷湖平长似镜，四时月好最宜秋”。
+
+  唐代此地已有望湖亭，清代康熙、乾隆年间扩建为御书楼、御碑亭等建筑。如今园林临水而筑，曲桥、亭台与湖光相接，颇得“湖平如镜、秋月当空”的意境。
+poem:
+  title: 饮湖上初晴后雨（其二）
+  author: 苏轼（宋）
+  lines:
+    - 水光潋滟晴方好，山色空蒙雨亦奇。
+    - 欲把西湖比西子，淡妆浓抹总相宜。
+tip: 从白堤西端走到临水平台，选一处没有树枝遮挡的视角。月亮刚升起时，水面的光带会随游船的尾波断开。
+people: [苏轼, 康熙, 乾隆]
+tags: [西湖十景, 赏月, 园林, 白堤]
+sources:
+  - title: 维基百科 · 平湖秋月
+    url: https://zh.wikipedia.org/wiki/平湖秋月
+
+en:
+  name: "Autumn Moon over the Calm Lake"
+  label: "Autumn Moon"
+  aliases: ["Pinghu Qiuyue Pavilion"]
+  summary: "A Mid-Autumn moon-viewing spot southeast of Solitary Hill at the west end of Bai Causeway, with wide water and moonlight like white silk."
+  story: |
+    Autumn Moon over the Calm Lake sits at the southeast foot of Solitary Hill, at the west end of Bai Causeway—a superb place to watch the Mid-Autumn moon. The view is wide; on an autumn night the moon rests over the lake and water and sky turn one blue, as the old couplet says: "The vast lake lies still as a mirror; the moon shines in every season, but loveliest in autumn."
+
+    Wanghu Pavilion stood here as early as the Tang dynasty. During the Qing dynasty, the Kangxi and Qianlong emperors oversaw additions including an imperial library and a pavilion housing an inscribed stone tablet. Today's garden is built at the water's edge, with zigzag bridges and pavilions meeting the lake light—capturing the mood of a mirror-calm lake and a bright autumn moon.
+  tip: "Walk to the water terrace at the west end of Bai Causeway and pick a view not blocked by branches. As the moon rises, its path on the water breaks and rejoins with each boat's wake."
+  poem:
+    title: "Drinking on the Lake, Clear Then Rainy (II)"
+    author: "Su Shi (Song)"
+    lines:
+      - "Shimmering water is lovely in clear weather; misty hills are wondrous in rain."
+      - "If West Lake were the beauty Xi Shi, light or heavy makeup would both suit her."
+  people: ["Su Shi", "Kangxi Emperor", "Qianlong Emperor"]
+  tags: ["Ten Scenes", "Moon Viewing", "Garden", "Bai Causeway"]
+  sources:
+    - title: "Wikipedia · Autumn Moon over the Calm Lake"
+      url: "https://zh.wikipedia.org/wiki/平湖秋月"

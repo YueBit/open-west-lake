@@ -1,0 +1,35 @@
+id: hupao
+name: 虎跑梦泉
+aliases: [虎跑泉, 虎跑寺, 虎跑公园]
+type: 山水
+region: 南山
+x: 520
+y: 835
+order: 27
+summary: 南山脚下的清泉，相传性空禅师梦得虎移泉，泉水清冽，与龙井茶并称“西湖双绝”。
+story: |
+  虎跑泉位于西湖南侧的大慈山麓。相传唐代高僧性空居于此地，苦于无水，一日梦见神人遣二虎移来南岳衡山童子泉，醒来果见泉水涌出，故名“虎跑泉”。
+
+  虎跑泉水清冽甘醇，用虎跑水冲泡龙井茶被视为最佳搭配，故有“西湖双绝”之说。泉边还有济公道院与弘一法师纪念馆，济公传说与李叔同出家故事都为这处山泉增添了人文色彩。“虎跑梦泉”名列新西湖十景。
+tip: 带一只空杯到泉边接水，或到园内茶室点一杯龙井。石阶湿滑，雨后慢走。
+people: [性空, 济公, 弘一法师]
+tags: [新西湖十景, 名泉, 济公, 龙井茶]
+sources:
+  - title: 维基百科 · 虎跑泉
+    url: https://zh.wikipedia.org/wiki/虎跑泉
+
+en:
+  name: "Hupao Dream Spring"
+  label: "Hupao Spring"
+  aliases: ["Hupao Spring", "Hupao Temple", "Hupao Park"]
+  summary: "A clear spring at the foot of the southern hills, said to have been moved by tigers in a monk's dream; with Longjing tea it forms the 'Two Treasures of West Lake'."
+  story: |
+    Hupao Spring lies at the foot of Daci Hill south of West Lake. Legend has it that Xingkong, a Tang dynasty monk, struggled to find water here. One day he dreamed that a deity sent two tigers to bring Tongzi Spring from Mount Heng; when he woke, the spring was flowing—hence the name Hupao (Tiger Running) Spring.
+
+    The water is cool and sweet, and brewing Longjing tea with it is considered the finest pairing, hence the saying "Two Treasures of West Lake". Nearby are the Ji Gong Shrine and the Memorial Hall of Master Hongyi (Li Shutong), who left secular life to become a Buddhist monk. Hupao Dream Spring is one of the New Ten Scenes.
+  tip: "Bring an empty cup to collect spring water, or order a cup of Longjing in the tea house. Stone steps are slippery after rain—take your time."
+  people: ["Xingkong", "Ji Gong", "Master Hongyi"]
+  tags: ["New Ten Scenes", "Famous Spring", "Ji Gong", "Longjing Tea"]
+  sources:
+    - title: "Wikipedia · Hupao Spring"
+      url: "https://zh.wikipedia.org/wiki/虎跑泉"

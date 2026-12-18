@@ -1,0 +1,35 @@
+id: liulang
+name: 柳浪闻莺
+aliases: [聚景园]
+type: 园林
+region: 湖东
+x: 905
+y: 525
+order: 9
+summary: 西湖南岸东侧的滨湖公园，南宋御花园聚景园旧址，柳丝如浪，莺啼婉转。
+story: |
+  柳浪闻莺位于西湖东南岸，南宋时为皇家御花园“聚景园”。园中广植柳树，沿湖成行，春风拂过，万千柳丝翻涌如浪；林间黄莺婉转啼鸣，故名“柳浪闻莺”。
+
+  聚景园随南宋覆灭而荒废，清代在此重建亭台。今日的柳浪闻莺是免费开放的滨湖公园，三月的柳色与莺声依旧是西湖春天最生动的注脚。
+tip: 春日清晨从湖边转进柳林，停下脚步听一会儿。风起时看树梢，风停时看水里的柳丝。
+people: [南宋皇室]
+tags: [西湖十景, 公园, 柳树, 春景]
+sources:
+  - title: 维基百科 · 柳浪闻莺
+    url: https://zh.wikipedia.org/wiki/柳浪闻莺
+
+en:
+  name: "Orioles Singing in the Willows"
+  label: "Willow Waves"
+  aliases: ["Jujing Garden"]
+  summary: "A lakeside park on the southeast shore, once the Southern Song imperial garden Jujing Yuan, where willows roll like waves and orioles sing."
+  story: |
+    Orioles Singing in the Willows lies on the southeast shore of West Lake. In the Southern Song it was the imperial garden Jujing Yuan. Willows were planted in long rows by the water; when a spring breeze sweeps through, countless branches surge like waves, and orioles sing in the grove—hence the name.
+
+    Jujing Yuan fell into ruin with the Southern Song, and pavilions were rebuilt here in the Qing. Today it is a free lakeside park; the willow green and oriole song of March remain the liveliest notes of Hangzhou's spring.
+  tip: "On a spring morning, step from the lakeshore into the willow grove and pause to listen. When the wind rises, watch the treetops; when it falls, watch the willows in the water."
+  people: ["Southern Song Court"]
+  tags: ["Ten Scenes", "Park", "Willows", "Spring"]
+  sources:
+    - title: "Wikipedia · Orioles Singing in the Willows"
+      url: "https://zh.wikipedia.org/wiki/柳浪闻莺"

@@ -1,0 +1,35 @@
+id: nanping
+name: 南屏晚钟
+aliases: [净慈寺]
+type: 寺观
+region: 南山
+x: 645
+y: 750
+order: 10
+summary: 南屏山麓净慈寺的钟声，暮色中回荡于西湖山水之间。
+story: |
+  南屏晚钟指的是西湖南岸南屏山麓净慈寺的钟声。净慈寺始建于五代后周时期，是西湖四大古刹之一，与灵隐寺齐名。
+
+  寺内钟楼悬有古钟，每逢傍晚击钟，钟声浑厚悠长，穿过南屏山的林壑，在湖面上久久回荡，故称“南屏晚钟”。净慈寺还与济公传说密切相关——相传济公曾在此运木修寺，留下了“运木古井”的故事。
+tip: 从净慈寺前看对面的雷峰塔，再回身看南屏山的岩壁。钟声并非整点报时，想听钟请先确认寺院当日安排。
+people: [济公, 永明延寿]
+tags: [西湖十景, 古寺, 钟声, 济公]
+sources:
+  - title: 维基百科 · 南屏晚钟
+    url: https://zh.wikipedia.org/wiki/南屏晚钟
+
+en:
+  name: "Evening Bell at Nanping Hill"
+  label: "Nanping Bell"
+  aliases: ["Jingci Temple"]
+  summary: "At dusk, the sound of the bell at Jingci Temple rolls across the lake from the foot of Nanping Hill."
+  story: |
+    Evening Bell at Nanping Hill refers to the bell of Jingci Temple at the foot of Nanping Hill on the south shore. Jingci Temple was founded in the Later Zhou of the Five Dynasties and is one of West Lake's four great monasteries, equal in fame to Lingyin Temple.
+
+    An ancient bell hangs in the temple's bell tower. Struck at dusk, its deep, long tone passes through the woods of Nanping Hill and lingers over the lake—hence the name. Jingci Temple is also closely tied to the legends of Ji Gong, who is said to have brought timber here by magic to repair the temple, leaving the story of the "Well of Transported Timber".
+  tip: "Look from Jingci Temple toward Leifeng Pagoda opposite, then turn back to the cliffs of Nanping Hill. The bell does not strike on the hour; check the temple's schedule if you want to hear it."
+  people: ["Ji Gong", "Yongming Yanshou"]
+  tags: ["Ten Scenes", "Ancient Temple", "Bell", "Ji Gong"]
+  sources:
+    - title: "Wikipedia · Evening Bell at Nanping Hill"
+      url: "https://zh.wikipedia.org/wiki/南屏晚钟"

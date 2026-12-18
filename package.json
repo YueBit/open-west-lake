@@ -1,0 +1,25 @@
+{
+  "name": "open-west-lake",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "开放西湖 — 基于手绘漫画地图的西湖导览与开放 wiki",
+  "scripts": {
+    "build-data": "node scripts/build-data.mjs",
+    "dev": "npm run build-data && vite",
+    "build": "npm run build-data && tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "js-yaml": "^4.1.0",
+    "typescript": "^5.5.4",
+    "vite": "^5.4.6"
+  }
+}

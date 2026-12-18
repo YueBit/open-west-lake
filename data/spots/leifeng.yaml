@@ -1,0 +1,35 @@
+id: leifeng
+name: 雷峰夕照
+aliases: [雷峰塔, 黄妃塔]
+type: 寺观
+region: 南山
+x: 795
+y: 712
+order: 8
+summary: 西湖南岸夕照山上的古塔，白娘子被镇雷峰塔的传说让它家喻户晓。
+story: |
+  雷峰塔位于西湖南岸夕照山上，始建于五代吴越国时期（977年），为吴越王钱俶为庆贺黄妃得子而建，初名“黄妃塔”。夕阳西下时，塔影横斜，湖光染金，故有“雷峰夕照”之称。
+
+  民间传说《白蛇传》中，白娘子被法海镇于雷峰塔下，使此塔名闻天下。1924年，年久失修的雷峰塔轰然倒塌；2002年新塔在原址落成，塔内保留并展示着旧塔遗址与地宫文物。
+tip: 想看塔影，傍晚在长桥一带隔水望塔；想看老塔留下了什么，则到新塔底层看旧塔遗址。
+people: [钱俶, 白娘子, 法海]
+tags: [西湖十景, 传说, 古塔, 夕照]
+sources:
+  - title: 维基百科 · 雷峰塔
+    url: https://zh.wikipedia.org/wiki/雷峰塔
+
+en:
+  name: "Leifeng Pagoda in Evening Glow"
+  label: "Leifeng Pagoda"
+  aliases: ["Leifeng Pagoda", "Huangfei Pagoda"]
+  summary: "On the south shore, Leifeng Pagoda rises above Sunset Hill. Legend has it that Lady White Snake was imprisoned beneath the tower."
+  story: |
+    Leifeng Pagoda stands on Sunset Hill on the south shore of West Lake. In 977, King Qian Chu of Wuyue had the original tower built to celebrate the birth of Consort Huang's son. It was first known as Huangfei Pagoda. At sunset the tower's shadow slants across the water and the lake turns gold, giving the scene its name.
+
+    In the Legend of the White Snake, Lady White Snake is imprisoned beneath Leifeng Pagoda by the monk Fahai, making the tower famous throughout China. The neglected pagoda collapsed in 1924; a new pagoda was completed on the site in 2002, preserving and displaying the old foundations and relics from the underground chamber.
+  tip: "For the pagoda's reflection, look across the water from Changqiao in the late afternoon; to see what remains of the old tower, visit the ruins and relics in the new pagoda's base."
+  people: ["Qian Chu", "Lady White Snake", "Fahai"]
+  tags: ["Ten Scenes", "Legend", "Pagoda", "Sunset Glow"]
+  sources:
+    - title: "Wikipedia · Leifeng Pagoda"
+      url: "https://zh.wikipedia.org/wiki/雷峰塔"

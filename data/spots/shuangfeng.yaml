@@ -1,0 +1,33 @@
+id: shuangfeng
+name: 双峰插云
+aliases: [双峰插云亭, 南北高峰]
+type: 山水
+region: 北山
+x: 255
+y: 140
+order: 11
+summary: 南高峰与北高峰遥相对峙，云雾缭绕时峰尖直插云端。
+story: |
+  双峰插云指的是西湖西侧群山中的南高峰与北高峰。两峰遥相对峙，峰顶常有云雾缭绕；尤其是春夏之交，山间云气出没，双峰时隐时现，宛如插入云霄。
+
+  观赏此景的最佳位置在洪春桥畔的“双峰插云”碑亭一带。从这里望去，南北两峰并立天际，是西湖群山最具气势的一景。
+tip: 选雨后云层刚散的时刻到洪春桥一带，先找山脊的缺口，再看峰顶如何从云里露出来。这个景名说的是远望，不必连爬两座山。
+tags: [西湖十景, 山峰, 云雾, 远眺]
+sources:
+  - title: 维基百科 · 双峰插云
+    url: https://zh.wikipedia.org/wiki/双峰插云
+
+en:
+  name: "Twin Peaks Piercing the Clouds"
+  label: "Twin Peaks"
+  aliases: ["Shuangfeng Chayun Pavilion", "South and North High Peaks"]
+  summary: "The South and North High Peaks face each other across the western hills; when mist gathers, their summits seem to pierce the clouds."
+  story: |
+    Twin Peaks Piercing the Clouds refers to the South High Peak and North High Peak in the hills west of West Lake. The two peaks face each other, their summits often wrapped in mist; especially when spring turns to summer, cloud drifts in and out and the peaks appear and vanish as if rising into the sky.
+
+    The best viewpoint is by the stele pavilion at Hongchun Bridge. From here the two peaks stand side by side on the horizon—the most imposing view in the western hills.
+  tip: "Go to Hongchun Bridge just after rain when the clouds are breaking up: find the gap in the ridge, then watch the summits emerge. The name is about a distant view—there is no need to climb both hills."
+  tags: ["Ten Scenes", "Peaks", "Clouds and Mist", "Distant View"]
+  sources:
+    - title: "Wikipedia · Twin Peaks Piercing the Clouds"
+      url: "https://zh.wikipedia.org/wiki/双峰插云"

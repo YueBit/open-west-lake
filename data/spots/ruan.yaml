@@ -1,0 +1,35 @@
+id: ruan
+name: 阮墩环碧
+aliases: [阮公墩, 阮墩]
+type: 园林
+region: 湖中
+x: 545
+y: 365
+order: 16
+summary: 清代一次疏湖留下的小岛，树梢几乎把岛上的屋顶全部藏了起来。
+story: |
+  清嘉庆年间，浙江巡抚阮元主持疏浚西湖。挖出来的葑泥堆积成墩，后人为纪念他，称之为阮公墩。它与湖心亭、小瀛洲合称湖中三岛，面积最小。
+
+  新堆的泥土松软，不宜造高楼。后来人们在岛上布置竹篱、茅舍和小径，保留了水边村居的模样。从远处看，岛上的绿荫与水中的倒影几乎一样厚，这就是“环碧”。
+tip: 从苏堤北段向东望，找一团紧贴水面的浓绿。把视线往南移，还能比较湖心亭露出水面的屋檐。
+people: [阮元]
+tags: [新西湖十景, 湖中三岛, 清代, 疏浚]
+sources:
+  - title: 维基百科 · 阮公墩
+    url: https://zh.wikipedia.org/wiki/阮公墩
+
+en:
+  name: "Ruandun Island"
+  label: "Ruandun"
+  aliases: ["Ruangong Dun", "Ruandun"]
+  summary: "This islet grew from silt dredged during the Qing dynasty. Its dense canopy hides almost every rooftop."
+  story: |
+    In the Jiaqing reign of the Qing, the Zhejiang governor Ruan Yuan oversaw the dredging of West Lake. The excavated silt was piled into a mound; later generations named it Ruangong Dun in his memory. With Mid-Lake Pavilion and Xiaoyingzhou it forms the Three Lake Islands, and it is the smallest.
+
+    Newly piled soil was too soft for tall buildings. Later bamboo fences, thatched huts and paths were laid out, keeping the look of a waterside hamlet. From afar, the green canopy and its reflection in the water are almost equally deep—hence "ringed with jade".
+  tip: "Look east from the northern part of Su Causeway for a dense green mound close to the water. Look south to spot the eaves of Mid-Lake Pavilion."
+  people: ["Ruan Yuan"]
+  tags: ["New Ten Scenes", "Three Lake Islands", "Qing Dynasty", "Dredging"]
+  sources:
+    - title: "Wikipedia · Ruandun Island"
+      url: "https://zh.wikipedia.org/wiki/阮公墩"

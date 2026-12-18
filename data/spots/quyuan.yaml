@@ -1,0 +1,47 @@
+id: quyuan
+name: 曲院风荷
+aliases: [麯院风荷, 曲院]
+type: 园林
+region: 北山
+x: 410
+y: 318
+order: 4
+summary: 南宋官家酿酒的“麯院”旧址，夏日荷风送香，是西湖赏荷的首选地。
+story: |
+  曲院风荷位于西湖西北角，南宋时为官家酿酒之地，取金沙涧之水制曲酿酒，院中遍植荷花。夏日风来，荷香与酒香相融，“麯院风荷”由此得名，后演作“曲院风荷”。
+
+  今日曲院风荷是西湖边规模最大的荷花专类园，分为岳湖、竹素园、风荷、曲院、滨湖密林等景区。六月荷花盛开，接天莲叶，是西湖夏日最鲜明的一抹颜色。
+poem:
+  title: 晓出净慈寺送林子方
+  author: 杨万里（宋）
+  lines:
+    - 毕竟西湖六月中，风光不与四时同。
+    - 接天莲叶无穷碧，映日荷花别样红。
+tip: 盛夏趁早到，沿荷池的小桥走一圈。迎光看叶脉，背光找花苞；雨停后还可以看水珠怎样滚过荷叶。
+people: [杨万里]
+tags: [西湖十景, 荷花, 园林, 夏日]
+sources:
+  - title: 维基百科 · 曲院风荷
+    url: https://zh.wikipedia.org/wiki/曲院风荷
+
+en:
+  name: "Lotus in the Breeze at Quyuan"
+  label: "Quyuan"
+  aliases: ["Quyuan Fenghe", "Quyuan"]
+  summary: "Site of the Southern Song imperial winery 'Quyuan'; in summer lotus fragrance rides the breeze at West Lake's favorite lotus garden."
+  story: |
+    Quyuan lies at the northwest corner of West Lake. In the Southern Song it was an imperial winery, drawing water from the Jinsha Stream to make yeast and wine, with lotus planted throughout the grounds. In summer the scent of lotus blended with wine—hence the name, later written with the character for "curved" instead of "yeast".
+
+    Today Quyuan is the largest lotus garden by West Lake, with areas including Yuehu, Zhusuyuan, Fenghe, Quyuan and the lakeside woods. In June the lotus blooms, leaves reach the sky, and the garden becomes summer's clearest color on the lake.
+  tip: "Come early in high summer and walk the little bridges around the lotus ponds. Let sunlight shine through the leaves to reveal their veins, then look for buds in silhouette; after rain, watch how water beads roll across the leaves."
+  poem:
+    title: "Leaving Jingci Temple at Dawn to See Off Lin Zifang"
+    author: "Yang Wanli (Song)"
+    lines:
+      - "After all, it is midsummer on West Lake; the scenery differs from the other seasons."
+      - "Lotus leaves reach the sky in endless green; lotus flowers in the sun are a startling red."
+  people: ["Yang Wanli"]
+  tags: ["Ten Scenes", "Lotus", "Garden", "Summer"]
+  sources:
+    - title: "Wikipedia · Quyuan Fenghe"
+      url: "https://zh.wikipedia.org/wiki/曲院风荷"

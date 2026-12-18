@@ -1,0 +1,1956 @@
+{
+  "spots": [
+    {
+      "id": "bai-di",
+      "name": "白堤",
+      "aliases": [
+        "白沙堤",
+        "白公堤"
+      ],
+      "type": "桥堤",
+      "region": "北山",
+      "x": 760,
+      "y": 283,
+      "order": 21,
+      "summary": "横贯西湖北部的长堤，东起断桥、西接孤山，因白居易“绿杨阴里白沙堤”而闻名。",
+      "story": "白堤旧称“白沙堤”，东起断桥，西连孤山与平湖秋月，全长约一公里，是西湖三堤之一。旧日堤面铺白沙，故而得名。白居易任杭州刺史时曾主持疏浚西湖、筑堤蓄水，后人便以“白堤”纪念这位诗人。\n\n不过，今日白堤的走向与白居易当年所筑的白公堤并不完全重合；唐代诗人笔下的“白沙堤”早已有之，后人为纪念白居易而沿用“白堤”之名。堤上桃柳相间，春晨薄雾未散时，从断桥一路走到孤山，是西湖最经典的一段步行路。\n",
+      "poem": {
+        "title": "钱塘湖春行（节选）",
+        "author": "白居易（唐）",
+        "lines": [
+          "几处早莺争暖树，谁家新燕啄春泥。",
+          "最爱湖东行不足，绿杨阴里白沙堤。"
+        ]
+      },
+      "tip": "从断桥往西南走完整条白堤约一公里，清晨或傍晚最好。桥上看两岸，北侧是北里湖，南侧是开阔的外西湖。",
+      "people": [
+        "白居易"
+      ],
+      "tags": [
+        "桥堤",
+        "春景",
+        "柳树",
+        "白居易",
+        "徒步"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 白堤",
+          "url": "https://zh.wikipedia.org/wiki/白堤"
+        },
+        {
+          "title": "维基文库 · 钱塘湖春行",
+          "url": "https://zh.wikisource.org/wiki/錢塘湖春行"
+        }
+      ],
+      "en": {
+        "name": "Bai Causeway",
+        "label": "Bai Causeway",
+        "aliases": [
+          "Baisha Causeway",
+          "Bai Gong Causeway"
+        ],
+        "summary": "A long causeway across the north of West Lake, running from Broken Bridge to Solitary Hill and celebrated in Bai Juyi's poem of willows and white sand.",
+        "story": "Bai Causeway runs southwest for about a kilometre from Broken Bridge to Autumn Moon at the foot of Solitary Hill. One of West Lake's three great causeways, it was once called Baisha (White Sand) Causeway after the pale sand used to pave it.\n\nBai Juyi served as governor of Hangzhou and oversaw the dredging of West Lake and the building of embankments to store water; later generations named the causeway in his honour. The present-day causeway does not exactly follow the line of his Bai Gong Causeway—the \"white-sand causeway\" was already there in Tang poetry—but the name endured. In spring, willows and peach trees line the path, and the walk from Broken Bridge to Solitary Hill is one of the lake's classic routes.\n",
+        "tip": "Walk southwest from Broken Bridge at dawn or dusk. As you cross the causeway, the North Inner Lake lies to your right and the wide expanse of the Outer Lake to your left.",
+        "poem": {
+          "title": "Spring Stroll on Qiantang Lake (excerpt)",
+          "author": "Bai Juyi (Tang)",
+          "lines": [
+            "Where early orioles vie for warm trees, new swallows peck at spring mud.",
+            "I never tire of walking east of the lake: green willows shade the white-sand causeway."
+          ]
+        },
+        "people": [
+          "Bai Juyi"
+        ],
+        "tags": [
+          "Causeway",
+          "Spring",
+          "Willows",
+          "Bai Juyi",
+          "Walking"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Bai Causeway",
+            "url": "https://zh.wikipedia.org/wiki/白堤"
+          },
+          {
+            "title": "Wikisource · Spring Stroll on Qiantang Lake",
+            "url": "https://zh.wikisource.org/wiki/錢塘湖春行"
+          }
+        ]
+      },
+      "_file": "bai-di.yaml"
+    },
+    {
+      "id": "baochu",
+      "name": "宝石流霞",
+      "aliases": [
+        "宝石山",
+        "保俶塔",
+        "保叔塔"
+      ],
+      "type": "山水",
+      "region": "北山",
+      "x": 870,
+      "y": 175,
+      "order": 14,
+      "summary": "从北岸抬头，保俶塔像一支细笔，立在泛着赭红色的山岩上。",
+      "story": "宝石山临湖北岸，山体露出的岩石含有铁的氧化物。每当斜阳照过来，红褐色的岩壁会在绿树之间亮起来。“宝石流霞”说的正是山石的颜色，并不是天上的云霞。\n\n山脊上细长的保俶塔始建于五代吴越时期，历经重修。隔湖看，北岸的保俶塔高而瘦，南岸的雷峰塔宽而稳。两塔之间的空白，恰好把一湖水的宽度显了出来。\n",
+      "tip": "在白堤上往北看，先找塔尖，再沿山脊找裸露的红岩。雨后山石湿滑，不必攀上岩顶取景。",
+      "tags": [
+        "新西湖十景",
+        "古塔",
+        "夕照",
+        "远眺"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 保俶塔",
+          "url": "https://zh.wikipedia.org/wiki/保俶塔"
+        }
+      ],
+      "en": {
+        "name": "Rosy Glow at Baoshi Hill",
+        "label": "Baochu Pagoda",
+        "aliases": [
+          "Baoshi Hill",
+          "Baochu Pagoda",
+          "Baoshu Pagoda"
+        ],
+        "summary": "From the north shore, the slender Baochu Pagoda rises like a fine brush above rocks flushed with ochre red.",
+        "story": "Baoshi Hill stands on the north shore of West Lake. Iron oxides in its exposed rock catch the slanting sun, and the reddish cliffs glow among the green trees. \"Rosy Glow\" refers to the colour of the stone itself, not to clouds in the sky.\n\nThe slender Baochu Pagoda on the ridge was first built during the Five Dynasties and has been rebuilt many times since. Seen across the lake, Baochu Pagoda on the north shore is tall and narrow, while Leifeng Pagoda on the south shore is broad and steady. The open space between the two towers measures out the width of the lake.\n",
+        "tip": "From Bai Causeway, look north for the spire first, then follow the ridge to find the bare red rock. Rocks are slippery after rain; there is no need to climb to the summit for the view.",
+        "tags": [
+          "New Ten Scenes",
+          "Pagoda",
+          "Sunset Glow",
+          "Distant View"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Baochu Pagoda",
+            "url": "https://zh.wikipedia.org/wiki/保俶塔"
+          }
+        ]
+      },
+      "_file": "baochu.yaml"
+    },
+    {
+      "id": "chenghuang",
+      "name": "吴山天风",
+      "aliases": [
+        "吴山",
+        "城隍阁",
+        "城隍山"
+      ],
+      "type": "古迹",
+      "region": "城南",
+      "x": 1060,
+      "y": 650,
+      "order": 20,
+      "summary": "吴山伸进杭州老城，登高转个身，西湖、街巷和钱塘江便换了位置。",
+      "story": "吴山在西湖东南，山脚紧挨着清河坊。旧时山上庙宇众多，赶庙会、喝茶、摆摊的人沿山路来往。这里既有山林，也有市声，和湖西深山里的寺院很不一样。\n\n如今从湖上望去，层层飞檐的城隍阁是辨认吴山的标志。反过来从山上向西看，湖面在屋顶尽头展开；天气晴朗时，向南还能望见钱塘江。古人用“左江右湖”四个字，概括了在吴山上向南望的视野。\n",
+      "tip": "傍晚从河坊街一侧上山，先看日光下的湖，再等老城灯火渐次亮起。若不登阁，也可以在山路上听街声渐远。",
+      "tags": [
+        "新西湖十景",
+        "杭州老城",
+        "清河坊",
+        "远眺"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 吴山（杭州）",
+          "url": "https://zh.wikipedia.org/wiki/吴山_(杭州)"
+        }
+      ],
+      "en": {
+        "name": "Heavenly Breeze on Wu Hill",
+        "label": "Wu Hill",
+        "aliases": [
+          "Wushan Hill",
+          "Chenghuang Pavilion",
+          "Chenghuang Hill"
+        ],
+        "summary": "From the top of Wu Hill, look out over the lanes of Hangzhou's old city, West Lake and the Qiantang River.",
+        "story": "Wu Hill lies southeast of West Lake, its foot right beside Qinghefang. In the past many temples crowded the hill, and temple fairs, tea stalls and pedlars filled the paths. Here mountain forest and city bustle meet—very different from the quiet monasteries in the western hills.\n\nFrom the lake today, the tiered eaves of Chenghuang Pavilion mark Wu Hill. Looking west from the hill, the lake opens beyond the rooftops; on a clear day you can look south to the Qiantang River. The old phrase \"river on the left, lake on the right\" sums up the view southward from Wu Hill.\n",
+        "tip": "Climb from the Hefang Street side in the late afternoon: watch the lake in daylight, then wait for the old city's lights to come on. Even without entering the pavilion, you can listen to the street noise fade on the path.",
+        "tags": [
+          "New Ten Scenes",
+          "Old Hangzhou",
+          "Qinghefang",
+          "Distant View"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Wu Hill (Hangzhou)",
+            "url": "https://zh.wikipedia.org/wiki/吴山_(杭州)"
+          }
+        ]
+      },
+      "_file": "chenghuang.yaml"
+    },
+    {
+      "id": "duanqiao",
+      "name": "断桥残雪",
+      "aliases": [
+        "断桥",
+        "白堤东端"
+      ],
+      "type": "桥堤",
+      "region": "北山",
+      "x": 840,
+      "y": 231,
+      "order": 1,
+      "summary": "白堤东端的单孔石拱桥，也是《白蛇传》里许仙与白娘子相会的传说之地。",
+      "story": "断桥位于白堤东端，是里西湖与外西湖的分界。冬雪初霁，桥面阳面积雪先融，阴面雪痕犹存，远望似桥身中断，故名“断桥残雪”。\n\n这里最深入人心的，是《白蛇传》中许仙与白娘子雨中借伞、断桥相会的故事。传说让一座普通的石拱桥，成了中国人关于重逢与情缘的共同记忆。今天的桥为民国年间重建，仍保持着单孔石拱的旧制。\n",
+      "poem": {
+        "title": "断桥残雪",
+        "author": "王洧（宋）",
+        "lines": [
+          "望湖亭外半青山，跨水修梁影亦寒。",
+          "待伴痕边分草色，鹤惊碎玉啄阑干。"
+        ]
+      },
+      "tip": "雪停后别急着走上桥。先在北山街沿湖一侧回望，把桥拱、残雪和远处山脊放进同一幅画里。",
+      "people": [
+        "许仙",
+        "白娘子"
+      ],
+      "tags": [
+        "西湖十景",
+        "传说",
+        "雪景",
+        "白堤"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 断桥残雪",
+          "url": "https://zh.wikipedia.org/wiki/西湖十景"
+        }
+      ],
+      "en": {
+        "name": "Lingering Snow at Broken Bridge",
+        "label": "Broken Bridge",
+        "aliases": [
+          "Broken Bridge",
+          "East End of Bai Causeway"
+        ],
+        "summary": "A single-arch stone bridge at the east end of Bai Causeway, and the legendary meeting place of Xu Xian and Lady White Snake.",
+        "story": "Broken Bridge stands at the northeastern end of Bai Causeway, where the North Inner Lake meets the Outer Lake. After a snowfall, the snow melts first on the sunny side of the bridge but lingers in the shade. From a distance, the bridge appears to break in two, giving the scene its name.\n\nMost memorable of all is the Legend of the White Snake: Xu Xian and Lady White Snake meet here in the rain and share an umbrella. The tale turned an ordinary stone arch into a shared Chinese memory of reunion and romance. The present bridge was rebuilt in the Republican era and keeps the old single-arch form.\n",
+        "tip": "When the snow stops, pause on the lakeside of Beishan Street before crossing. From here you can frame the arch, the lingering snow and the distant ridge in a single photo.",
+        "poem": {
+          "title": "Lingering Snow at Broken Bridge",
+          "author": "Wang Wei (Song dynasty)",
+          "lines": [
+            "Beyond Wanghu Pavilion, half the hills are green; the bridge spans the water, its shadow cold.",
+            "Beside lingering snow, grass shows through; startled cranes peck the jade-like flakes at the railing."
+          ]
+        },
+        "people": [
+          "Xu Xian",
+          "Lady White Snake"
+        ],
+        "tags": [
+          "Ten Scenes",
+          "Legend",
+          "Snow",
+          "Bai Causeway"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Lingering Snow at Broken Bridge",
+            "url": "https://zh.wikipedia.org/wiki/西湖十景"
+          }
+        ]
+      },
+      "_file": "duanqiao.yaml"
+    },
+    {
+      "id": "guozhuang",
+      "name": "郭庄",
+      "aliases": [
+        "汾阳别墅",
+        "宋庄",
+        "端友别墅"
+      ],
+      "type": "园林",
+      "region": "湖西",
+      "x": 332,
+      "y": 352,
+      "order": 23,
+      "summary": "杨公堤畔的清代私家园林，引西湖水入园，以借景见长，是杭州古典园林的代表。",
+      "story": "郭庄位于杨公堤卧龙桥畔，北邻曲院风荷，始建于清咸丰年间。杭州丝绸商宋端甫最初在此建“端友别墅”，俗称宋庄；民国时转售给汾阳人郭士林，改称“汾阳别墅”，因此俗称郭庄。\n\n园林面积不大，但布置紧凑，分宅园与园林两部分，水面占全园近三成，并与西湖相通。临湖建有乘风邀月轩、赏心悦目亭和景苏阁，其中景苏阁正对苏堤。园林学家陈从周曾称赞郭庄“风姿再现，如古画之重裱”。1991年整修后对外开放。\n",
+      "tip": "进园后先沿湖走到临水台，再回头看看窗框和门洞——园中许多景色是借框取景的。景苏阁前可以隔水望苏堤。",
+      "people": [
+        "宋端甫",
+        "郭士林",
+        "陈从周"
+      ],
+      "tags": [
+        "园林",
+        "清代",
+        "借景",
+        "杨公堤",
+        "江南园林"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 郭庄",
+          "url": "https://zh.wikipedia.org/wiki/郭庄"
+        }
+      ],
+      "en": {
+        "name": "Guo Zhuang Garden",
+        "label": "Guo Zhuang",
+        "aliases": [
+          "Fenyang Villa",
+          "Song Villa",
+          "Duanyou Villa"
+        ],
+        "summary": "A Qing-era private garden on Yanggong Causeway that borrows West Lake as its backdrop—one of Hangzhou's finest classical gardens.",
+        "story": "Guo Zhuang stands beside Wolong Bridge on Yanggong Causeway, next to Quyuan. It was first laid out in the Xianfeng reign of the Qing by the silk merchant Song Duanfu as Duanyou Villa, commonly called Song Villa. In the Republican era it passed to Guo Shilin of Fenyang, becoming Fenyang Villa—hence the popular name Guo Zhuang.\n\nThe garden is compact but ingenious, divided into residence and garden, with water covering nearly a third of its area and connecting directly to West Lake. Lakeside pavilions include Chengfeng Yaoyue Xuan, Shangxin Yuemu Pavilion and Jingsu Pavilion, which faces Su Causeway. Garden historian Chen Congzhou praised its restoration as \"like remounting an old painting\". It opened to the public after restoration in 1991.\n",
+        "tip": "Walk to the lakeside terrace first, then look back through the windows and moon gates—much of the scenery is deliberately framed. Jingsu Pavilion looks across the water to Su Causeway.",
+        "people": [
+          "Song Duanfu",
+          "Guo Shilin",
+          "Chen Congzhou"
+        ],
+        "tags": [
+          "Garden",
+          "Qing Dynasty",
+          "Borrowed Scenery",
+          "Yanggong Causeway",
+          "Jiangnan Garden"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Guo Zhuang",
+            "url": "https://zh.wikipedia.org/wiki/郭庄"
+          }
+        ]
+      },
+      "_file": "guozhuang.yaml"
+    },
+    {
+      "id": "gushan",
+      "name": "孤山",
+      "aliases": [
+        "孤山寺",
+        "放鹤亭",
+        "西泠印社"
+      ],
+      "type": "古迹",
+      "region": "北山",
+      "x": 570,
+      "y": 245,
+      "order": 3,
+      "summary": "西湖最大的天然岛屿，林逋“梅妻鹤子”隐居处，也是西泠印社所在地。",
+      "story": "孤山是西湖中最大的天然岛屿，因孤峙湖中而得名。北宋诗人林逋隐居于此，种梅养鹤，人称“梅妻鹤子”，并写下咏梅名句“疏影横斜水清浅，暗香浮动月黄昏”。\n\n孤山也是江南金石文化的重镇——西泠印社于清光绪三十年（1904年）在孤山南麓创立，以“保存金石，研究印学”为宗旨。山上还有放鹤亭、文澜阁、孤山寺遗址等古迹。\n",
+      "poem": {
+        "title": "山园小梅（其一·节选）",
+        "author": "林逋（宋）",
+        "lines": [
+          "疏影横斜水清浅，暗香浮动月黄昏。"
+        ]
+      },
+      "tip": "从平湖秋月绕到孤山北麓的放鹤亭，冬末春初可寻梅；再往西走，留意西泠印社石壁上的篆刻。",
+      "people": [
+        "林逋",
+        "吴昌硕"
+      ],
+      "tags": [
+        "古迹",
+        "梅花",
+        "西泠印社",
+        "岛屿"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 孤山",
+          "url": "https://zh.wikipedia.org/wiki/孤山_(杭州)"
+        }
+      ],
+      "en": {
+        "name": "Solitary Hill",
+        "label": "Solitary Hill",
+        "aliases": [
+          "Gushan Temple",
+          "Fanghe Pavilion",
+          "Xiling Seal Society"
+        ],
+        "summary": "The largest natural island in West Lake, retreat of the poet Lin Bu and home of the Xiling Seal Art Society.",
+        "story": "Solitary Hill is the largest natural island in West Lake, named for standing alone amid the water. The Northern Song poet Lin Bu lived here as a recluse, planting plum trees and keeping cranes—\"a plum wife and crane children\"—and wrote the famous lines on the faint scent and slanting shadows of plum blossom.\n\nThe hill is also a centre of Jiangnan seal carving: the Xiling Seal Art Society was founded at its southern foot in 1904 (the 30th year of the Guangxu reign), with the aim of preserving epigraphy and studying seal carving. The hill also holds Fanghe Pavilion, Wenlan Library and the ruins of Gushan Temple.\n",
+        "tip": "Walk from Autumn Moon around to Fanghe Pavilion at the northern foot of Solitary Hill to look for plum blossom in late winter; further west, notice the seal carvings on the rock walls of the Xiling Seal Art Society.",
+        "poem": {
+          "title": "Little Plum Blossoms in a Mountain Garden (I, excerpt)",
+          "author": "Lin Bu (Song)",
+          "lines": [
+            "Sparse shadows slant across the shallow water; a faint fragrance drifts through the moonlit dusk."
+          ]
+        },
+        "people": [
+          "Lin Bu",
+          "Wu Changshuo"
+        ],
+        "tags": [
+          "Historic Site",
+          "Plum Blossom",
+          "Xiling Seal Society",
+          "Island"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Solitary Hill",
+            "url": "https://zh.wikipedia.org/wiki/孤山_(杭州)"
+          }
+        ]
+      },
+      "_file": "gushan.yaml"
+    },
+    {
+      "id": "huagang",
+      "name": "花港观鱼",
+      "aliases": [
+        "花港",
+        "红鱼池"
+      ],
+      "type": "园林",
+      "region": "湖西",
+      "x": 495,
+      "y": 730,
+      "order": 6,
+      "summary": "花家山下、苏堤南端的临水公园，红鱼池中锦鲤成群。",
+      "story": "花港观鱼位于苏堤南端西侧、花家山下。相传花家山麓有一条小溪流经此处注入西湖，因名“花港”。南宋时内侍卢允升在此建私家园林，引水养鱼，遂成“花港观鱼”一景。\n\n今日的花港观鱼是西湖边的大型公园，以红鱼池、牡丹园、花港、大草坪等景区组成。池中红鲤成群，游人倚栏投饵，鱼群翻涌争食，是几代杭州人的共同记忆。\n",
+      "tip": "在红鱼池边选一段有树荫的栏杆，等鱼群从暗处游进亮处，最容易看清鳞片的颜色。请勿投喂。",
+      "people": [
+        "卢允升"
+      ],
+      "tags": [
+        "西湖十景",
+        "观鱼",
+        "公园",
+        "牡丹"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 花港观鱼",
+          "url": "https://zh.wikipedia.org/wiki/花港观鱼"
+        }
+      ],
+      "en": {
+        "name": "Viewing Fish at Flower Harbor",
+        "label": "Flower Harbor",
+        "aliases": [
+          "Flower Harbor",
+          "Red Fish Pond"
+        ],
+        "summary": "A lakeside park at the southern end of Su Causeway, below Huajia Hill, where red carp gather in the Red Fish Pond.",
+        "story": "Viewing Fish at Flower Harbor lies west of the southern end of Su Causeway, at the foot of Huajia Hill. A stream once ran from the hill into West Lake here, giving the place its name. In the Southern Song, the court eunuch Lu Yunsheng built a private garden here and brought in water to raise fish, creating the scene.\n\nToday it is a large park made up of the Red Fish Pond, Peony Garden, Flower Harbor and lawns. Generations of Hangzhou families remember leaning over the railings to watch red carp jostle for food.\n",
+        "tip": "Pick a shaded stretch of railing by the Red Fish Pond and wait for the fish to swim from shadow into light, where their scales show best. Please do not feed the fish.",
+        "people": [
+          "Lu Yunsheng"
+        ],
+        "tags": [
+          "Ten Scenes",
+          "Fish Watching",
+          "Park",
+          "Peony"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Viewing Fish at Flower Harbor",
+            "url": "https://zh.wikipedia.org/wiki/花港观鱼"
+          }
+        ]
+      },
+      "_file": "huagang.yaml"
+    },
+    {
+      "id": "hupao",
+      "name": "虎跑梦泉",
+      "aliases": [
+        "虎跑泉",
+        "虎跑寺",
+        "虎跑公园"
+      ],
+      "type": "山水",
+      "region": "南山",
+      "x": 520,
+      "y": 835,
+      "order": 27,
+      "summary": "南山脚下的清泉，相传性空禅师梦得虎移泉，泉水清冽，与龙井茶并称“西湖双绝”。",
+      "story": "虎跑泉位于西湖南侧的大慈山麓。相传唐代高僧性空居于此地，苦于无水，一日梦见神人遣二虎移来南岳衡山童子泉，醒来果见泉水涌出，故名“虎跑泉”。\n\n虎跑泉水清冽甘醇，用虎跑水冲泡龙井茶被视为最佳搭配，故有“西湖双绝”之说。泉边还有济公道院与弘一法师纪念馆，济公传说与李叔同出家故事都为这处山泉增添了人文色彩。“虎跑梦泉”名列新西湖十景。\n",
+      "tip": "带一只空杯到泉边接水，或到园内茶室点一杯龙井。石阶湿滑，雨后慢走。",
+      "people": [
+        "性空",
+        "济公",
+        "弘一法师"
+      ],
+      "tags": [
+        "新西湖十景",
+        "名泉",
+        "济公",
+        "龙井茶"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 虎跑泉",
+          "url": "https://zh.wikipedia.org/wiki/虎跑泉"
+        }
+      ],
+      "en": {
+        "name": "Hupao Dream Spring",
+        "label": "Hupao Spring",
+        "aliases": [
+          "Hupao Spring",
+          "Hupao Temple",
+          "Hupao Park"
+        ],
+        "summary": "A clear spring at the foot of the southern hills, said to have been moved by tigers in a monk's dream; with Longjing tea it forms the 'Two Treasures of West Lake'.",
+        "story": "Hupao Spring lies at the foot of Daci Hill south of West Lake. Legend has it that Xingkong, a Tang dynasty monk, struggled to find water here. One day he dreamed that a deity sent two tigers to bring Tongzi Spring from Mount Heng; when he woke, the spring was flowing—hence the name Hupao (Tiger Running) Spring.\n\nThe water is cool and sweet, and brewing Longjing tea with it is considered the finest pairing, hence the saying \"Two Treasures of West Lake\". Nearby are the Ji Gong Shrine and the Memorial Hall of Master Hongyi (Li Shutong), who left secular life to become a Buddhist monk. Hupao Dream Spring is one of the New Ten Scenes.\n",
+        "tip": "Bring an empty cup to collect spring water, or order a cup of Longjing in the tea house. Stone steps are slippery after rain—take your time.",
+        "people": [
+          "Xingkong",
+          "Ji Gong",
+          "Master Hongyi"
+        ],
+        "tags": [
+          "New Ten Scenes",
+          "Famous Spring",
+          "Ji Gong",
+          "Longjing Tea"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Hupao Spring",
+            "url": "https://zh.wikipedia.org/wiki/虎跑泉"
+          }
+        ]
+      },
+      "_file": "hupao.yaml"
+    },
+    {
+      "id": "huxin",
+      "name": "湖心亭",
+      "aliases": [
+        "湖心亭看雪"
+      ],
+      "type": "古迹",
+      "region": "湖中",
+      "x": 605,
+      "y": 430,
+      "order": 15,
+      "summary": "小瀛洲以北的一座小岛，在张岱笔下，漫天大雪把它缩成了墨点。",
+      "story": "湖心亭既是亭名，也常用来指亭子所在的小岛。明代在此建亭，此后几度兴废。与小瀛洲曲折的内湖不同，湖心亭的妙处在于四面无遮挡，岸上的塔、山和长堤都成了远景。\n\n张岱在《陶庵梦忆》里写了一次夜游。大雪下了三日，他以为湖上只有自己一个赏雪人，到亭上却碰见两位铺好毡子、温着酒的金陵客。那句“湖中焉得更有此人”，说的是对方，也像在说他自己。\n",
+      "tip": "乘船经过时试着找出张岱写的“一痕”与“一点”：先认横卧的长堤，再找水中孤亭。船线是否停靠以码头公示为准。",
+      "people": [
+        "张岱"
+      ],
+      "tags": [
+        "湖中三岛",
+        "明代",
+        "雪景",
+        "游船",
+        "陶庵梦忆"
+      ],
+      "sources": [
+        {
+          "title": "维基文库 · 湖心亭看雪",
+          "url": "https://zh.wikisource.org/wiki/湖心亭看雪"
+        }
+      ],
+      "en": {
+        "name": "Mid-Lake Pavilion",
+        "label": "Mid-Lake Pavilion",
+        "aliases": [
+          "Watching Snow at Mid-Lake Pavilion"
+        ],
+        "summary": "A small island north of Xiaoyingzhou; in Zhang Dai's essay a vast snowfall shrinks it to a dot of ink.",
+        "story": "Mid-Lake Pavilion is both the name of a pavilion and of the small island it stands on. The pavilion was built in the Ming dynasty and rebuilt several times. Unlike the winding inner lakes of Xiaoyingzhou, its charm is its open view in every direction: pagodas, hills and causeways on shore all become distant scenery.\n\nZhang Dai described a night visit in his Reminiscences of Tao'an: after three days of heavy snow he thought he was the only person on the lake enjoying it, only to find two visitors from Jinling with felt mats and warm wine at the pavilion. \"Who else would be out on the lake on a night like this?\"—the question is about them, and perhaps about himself too.\n",
+        "tip": "When your boat passes, try to spot Zhang Dai's 'one trace' and 'one dot': first find the long causeway lying across the water, then the lone pavilion. Check at the pier whether boats stop here.",
+        "people": [
+          "Zhang Dai"
+        ],
+        "tags": [
+          "Three Lake Islands",
+          "Ming Dynasty",
+          "Snow",
+          "Boat",
+          "Reminiscences of Tao'an"
+        ],
+        "sources": [
+          {
+            "title": "Wikisource · Watching Snow at Mid-Lake Pavilion",
+            "url": "https://zh.wikisource.org/wiki/湖心亭看雪"
+          }
+        ]
+      },
+      "_file": "huxin.yaml"
+    },
+    {
+      "id": "jiu-xi",
+      "name": "九溪烟树",
+      "aliases": [
+        "九溪十八涧",
+        "九溪"
+      ],
+      "type": "山水",
+      "region": "湖西",
+      "x": 145,
+      "y": 690,
+      "order": 28,
+      "summary": "龙井以南的山谷溪流，九溪十八涧穿林而过，晨雾未散时水声与树影如画。",
+      "story": "九溪烟树在西湖西南的群山之间，北起龙井村，南至九溪村，又称“九溪十八涧”。溪水沿途汇合九坞之水，蜿蜒穿行于山林与茶园之间，全长约七公里，最终注入钱塘江。\n\n旧时人说“九溪十八涧”，形容溪流众多、曲折回环。沿溪步道两侧是茶树与古树，雨后溪水丰沛，山间云雾升腾，“九溪烟树”由此得名，列为新西湖十景之一。\n",
+      "tip": "从龙井村沿溪步道往南走，雨后水量大、石面滑，建议穿防滑鞋；经过茶园时请勿踩踏茶树。",
+      "tags": [
+        "新西湖十景",
+        "溪流",
+        "茶园",
+        "徒步"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 九溪十八涧",
+          "url": "https://zh.wikipedia.org/wiki/九溪十八涧"
+        }
+      ],
+      "en": {
+        "name": "Misty Trees at Nine Creeks",
+        "label": "Nine Creeks",
+        "aliases": [
+          "Nine Creeks and Eighteen Gullies",
+          "Nine Creeks"
+        ],
+        "summary": "A valley stream south of Longjing where the Nine Creeks wind through woods and tea terraces, at their best in morning mist.",
+        "story": "Misty Trees at Nine Creeks lies in the hills southwest of West Lake, running from Longjing Village in the north to Jiuxi Village in the south, and is also called Nine Creeks and Eighteen Gullies. The stream gathers water from nine valleys, winding about seven kilometres through woods and tea gardens before reaching the Qiantang River.\n\nThe old name evokes many streams and countless bends. Footpaths follow the water between tea bushes and old trees; after rain the stream runs full and mist rises in the hills—hence the scene's name, one of the New Ten Scenes.\n",
+        "tip": "Walk south from Longjing Village along the creek path. After rain the water is high and stones are slippery, so wear shoes with good traction and stay on the paths through the tea gardens.",
+        "tags": [
+          "New Ten Scenes",
+          "Stream",
+          "Tea Garden",
+          "Walking"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Nine Creeks and Eighteen Gullies",
+            "url": "https://zh.wikipedia.org/wiki/九溪十八涧"
+          }
+        ]
+      },
+      "_file": "jiu-xi.yaml"
+    },
+    {
+      "id": "leifeng",
+      "name": "雷峰夕照",
+      "aliases": [
+        "雷峰塔",
+        "黄妃塔"
+      ],
+      "type": "寺观",
+      "region": "南山",
+      "x": 795,
+      "y": 712,
+      "order": 8,
+      "summary": "西湖南岸夕照山上的古塔，白娘子被镇雷峰塔的传说让它家喻户晓。",
+      "story": "雷峰塔位于西湖南岸夕照山上，始建于五代吴越国时期（977年），为吴越王钱俶为庆贺黄妃得子而建，初名“黄妃塔”。夕阳西下时，塔影横斜，湖光染金，故有“雷峰夕照”之称。\n\n民间传说《白蛇传》中，白娘子被法海镇于雷峰塔下，使此塔名闻天下。1924年，年久失修的雷峰塔轰然倒塌；2002年新塔在原址落成，塔内保留并展示着旧塔遗址与地宫文物。\n",
+      "tip": "想看塔影，傍晚在长桥一带隔水望塔；想看老塔留下了什么，则到新塔底层看旧塔遗址。",
+      "people": [
+        "钱俶",
+        "白娘子",
+        "法海"
+      ],
+      "tags": [
+        "西湖十景",
+        "传说",
+        "古塔",
+        "夕照"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 雷峰塔",
+          "url": "https://zh.wikipedia.org/wiki/雷峰塔"
+        }
+      ],
+      "en": {
+        "name": "Leifeng Pagoda in Evening Glow",
+        "label": "Leifeng Pagoda",
+        "aliases": [
+          "Leifeng Pagoda",
+          "Huangfei Pagoda"
+        ],
+        "summary": "On the south shore, Leifeng Pagoda rises above Sunset Hill. Legend has it that Lady White Snake was imprisoned beneath the tower.",
+        "story": "Leifeng Pagoda stands on Sunset Hill on the south shore of West Lake. In 977, King Qian Chu of Wuyue had the original tower built to celebrate the birth of Consort Huang's son. It was first known as Huangfei Pagoda. At sunset the tower's shadow slants across the water and the lake turns gold, giving the scene its name.\n\nIn the Legend of the White Snake, Lady White Snake is imprisoned beneath Leifeng Pagoda by the monk Fahai, making the tower famous throughout China. The neglected pagoda collapsed in 1924; a new pagoda was completed on the site in 2002, preserving and displaying the old foundations and relics from the underground chamber.\n",
+        "tip": "For the pagoda's reflection, look across the water from Changqiao in the late afternoon; to see what remains of the old tower, visit the ruins and relics in the new pagoda's base.",
+        "people": [
+          "Qian Chu",
+          "Lady White Snake",
+          "Fahai"
+        ],
+        "tags": [
+          "Ten Scenes",
+          "Legend",
+          "Pagoda",
+          "Sunset Glow"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Leifeng Pagoda",
+            "url": "https://zh.wikipedia.org/wiki/雷峰塔"
+          }
+        ]
+      },
+      "_file": "leifeng.yaml"
+    },
+    {
+      "id": "lingyin",
+      "name": "灵隐寺",
+      "aliases": [
+        "云林寺",
+        "飞来峰"
+      ],
+      "type": "寺观",
+      "region": "北山",
+      "x": 165,
+      "y": 240,
+      "order": 12,
+      "summary": "始建于东晋的杭州古刹，面向飞来峰，济公曾在此出家。",
+      "story": "灵隐寺位于西湖西侧的灵隐山麓，始建于东晋咸和元年（326年），由印度僧人慧理开山创建，至今已近一千七百年，是杭州历史最悠久的佛教寺院之一。\n\n寺前的飞来峰遍布五代至元代石窟造像，是中国南方石窟艺术的重要遗存。民间传说中，济公曾在灵隐寺出家，留下了许多风趣仗义的故事。寺内殿宇依山而建，古木参天，清幽深远。\n",
+      "poem": {
+        "title": "灵隐寺",
+        "author": "宋之问（唐）",
+        "lines": [
+          "鹫岭郁岧峣，龙宫锁寂寥。",
+          "楼观沧海日，门对浙江潮。"
+        ]
+      },
+      "tip": "进寺前沿冷泉溪慢走，在对岸石壁上找笑口常开的布袋弥勒。进殿后请留意现场的摄影提示。",
+      "people": [
+        "慧理",
+        "济公",
+        "宋之问"
+      ],
+      "tags": [
+        "古寺",
+        "石窟",
+        "济公",
+        "名刹"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 灵隐寺",
+          "url": "https://zh.wikipedia.org/wiki/灵隐寺"
+        }
+      ],
+      "en": {
+        "name": "Lingyin Temple",
+        "label": "Lingyin Temple",
+        "aliases": [
+          "Yunlin Temple",
+          "Feilai Peak"
+        ],
+        "summary": "A Hangzhou monastery founded in the Eastern Jin, facing Feilai Peak; legend has it that Ji Gong became a monk here.",
+        "story": "Lingyin Temple stands at the foot of Lingyin Hill west of West Lake. It was founded in 326, the first year of the Xianhe reign of the Eastern Jin, by the Indian monk Huili, and is one of Hangzhou's oldest Buddhist monasteries with a history spanning some 1,700 years.\n\nFeilai Peak in front of the temple is covered with Buddhist carvings from the Five Dynasties to the Yuan, an important legacy of rock-cut art in southern China. In folk legend, Ji Gong became a monk here and left many witty, righteous tales. The halls climb the slope among towering old trees, deep and quiet.\n",
+        "tip": "Before entering, walk slowly along the Lengquan Stream and find the laughing Budai Maitreya carved on the cliff opposite. Inside the halls, follow the photography notices.",
+        "poem": {
+          "title": "Lingyin Temple",
+          "author": "Song Zhiwen (Tang)",
+          "lines": [
+            "The vulture peak is dense and towering; the dragon palace is locked in stillness.",
+            "From the tower, the sun rises over the sea; at the gate, the tide rolls in on the Qiantang River."
+          ]
+        },
+        "people": [
+          "Huili",
+          "Ji Gong",
+          "Song Zhiwen"
+        ],
+        "tags": [
+          "Ancient Temple",
+          "Grottoes",
+          "Ji Gong",
+          "Famous Monastery"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Lingyin Temple",
+            "url": "https://zh.wikipedia.org/wiki/灵隐寺"
+          }
+        ]
+      },
+      "_file": "lingyin.yaml"
+    },
+    {
+      "id": "liulang",
+      "name": "柳浪闻莺",
+      "aliases": [
+        "聚景园"
+      ],
+      "type": "园林",
+      "region": "湖东",
+      "x": 905,
+      "y": 525,
+      "order": 9,
+      "summary": "西湖南岸东侧的滨湖公园，南宋御花园聚景园旧址，柳丝如浪，莺啼婉转。",
+      "story": "柳浪闻莺位于西湖东南岸，南宋时为皇家御花园“聚景园”。园中广植柳树，沿湖成行，春风拂过，万千柳丝翻涌如浪；林间黄莺婉转啼鸣，故名“柳浪闻莺”。\n\n聚景园随南宋覆灭而荒废，清代在此重建亭台。今日的柳浪闻莺是免费开放的滨湖公园，三月的柳色与莺声依旧是西湖春天最生动的注脚。\n",
+      "tip": "春日清晨从湖边转进柳林，停下脚步听一会儿。风起时看树梢，风停时看水里的柳丝。",
+      "people": [
+        "南宋皇室"
+      ],
+      "tags": [
+        "西湖十景",
+        "公园",
+        "柳树",
+        "春景"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 柳浪闻莺",
+          "url": "https://zh.wikipedia.org/wiki/柳浪闻莺"
+        }
+      ],
+      "en": {
+        "name": "Orioles Singing in the Willows",
+        "label": "Willow Waves",
+        "aliases": [
+          "Jujing Garden"
+        ],
+        "summary": "A lakeside park on the southeast shore, once the Southern Song imperial garden Jujing Yuan, where willows roll like waves and orioles sing.",
+        "story": "Orioles Singing in the Willows lies on the southeast shore of West Lake. In the Southern Song it was the imperial garden Jujing Yuan. Willows were planted in long rows by the water; when a spring breeze sweeps through, countless branches surge like waves, and orioles sing in the grove—hence the name.\n\nJujing Yuan fell into ruin with the Southern Song, and pavilions were rebuilt here in the Qing. Today it is a free lakeside park; the willow green and oriole song of March remain the liveliest notes of Hangzhou's spring.\n",
+        "tip": "On a spring morning, step from the lakeshore into the willow grove and pause to listen. When the wind rises, watch the treetops; when it falls, watch the willows in the water.",
+        "people": [
+          "Southern Song Court"
+        ],
+        "tags": [
+          "Ten Scenes",
+          "Park",
+          "Willows",
+          "Spring"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Orioles Singing in the Willows",
+            "url": "https://zh.wikipedia.org/wiki/柳浪闻莺"
+          }
+        ]
+      },
+      "_file": "liulang.yaml"
+    },
+    {
+      "id": "longjing",
+      "name": "龙井问茶",
+      "aliases": [
+        "龙井村",
+        "龙井泉",
+        "狮峰"
+      ],
+      "type": "山水",
+      "region": "湖西",
+      "x": 155,
+      "y": 515,
+      "order": 17,
+      "summary": "湖西山坳里，龙井原是一眼泉的名字，后来也成了村名和茶名。",
+      "story": "龙井一带山坡层叠，茶垄顺着等高线转弯。北宋时，辩才法师退居龙井，苏轼等人曾到山中与他交游。今天人们熟悉的是茶，在宋人的诗文里，这里也是访友、听泉的去处。\n\n西湖龙井的扁平形状并非生来如此。鲜叶摊放后，制茶人要在热锅中抖、搭、压、磨，随叶片含水量改变手势。端起一杯茶，看叶片在水中慢慢展开，正好能倒着读一遍这段工序。\n",
+      "tip": "春天看新芽，其他季节看茶垄的曲线。沿村道走就能看见茶园，别踩进茶垄；坐下喝茶前先问清茶种和计价方式。",
+      "people": [
+        "辩才",
+        "苏轼"
+      ],
+      "tags": [
+        "新西湖十景",
+        "西湖龙井",
+        "茶园",
+        "春茶"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 西湖龙井",
+          "url": "https://zh.wikipedia.org/wiki/西湖龙井"
+        }
+      ],
+      "en": {
+        "name": "Seeking Tea at Dragon Well",
+        "label": "Dragon Well",
+        "aliases": [
+          "Dragon Well Village",
+          "Dragon Well Spring",
+          "Shifeng"
+        ],
+        "summary": "In the hills west of the lake, Longjing (Dragon Well) gave its name first to a spring, then to a village and its famous green tea.",
+        "story": "Rows of tea bushes trace the curves of the terraced hillsides around Longjing. In the Northern Song the monk Biancai retired here, and Su Shi and others came to visit. Today people know the tea, but in Song poetry this was also a place to visit friends and listen to a spring.\n\nThe flat shape of West Lake Longjing tea is not natural to the leaf. After withering, the maker tosses, presses and rubs the leaves in a hot wok, changing the hand movements as moisture drops. Lift a cup and watch the leaves slowly open in the water—it is a way to read that process backwards.\n",
+        "tip": "Come in spring for the new shoots, or any season for the curves of the tea terraces. You can see the gardens from the village lanes—please stay out of the tea rows, and ask about variety and pricing before sitting down for tea.",
+        "people": [
+          "Biancai",
+          "Su Shi"
+        ],
+        "tags": [
+          "New Ten Scenes",
+          "West Lake Longjing",
+          "Tea Garden",
+          "Spring Tea"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · West Lake Longjing",
+            "url": "https://zh.wikipedia.org/wiki/西湖龙井"
+          }
+        ]
+      },
+      "_file": "longjing.yaml"
+    },
+    {
+      "id": "manjue",
+      "name": "满陇桂雨",
+      "aliases": [
+        "满觉陇",
+        "满家弄"
+      ],
+      "type": "山水",
+      "region": "南山",
+      "x": 365,
+      "y": 797,
+      "order": 18,
+      "summary": "秋天沿满觉陇的山路走，往往先闻到花香，才看见叶下细小的金桂。",
+      "story": "“陇”在这里指山间的谷地。满觉陇的名字与旧时的满觉院有关。沿谷地分布的村落有上满觉陇、下满觉陇之分，屋前屋后、路边坡上都能见到桂树。\n\n桂花的花朵很小，凑近看才分得出四瓣。花开得密时，一阵风吹过去，细碎的花落在瓦上、桌上、茶杯里，像一场带香气的雨。杭州人还把香气留在糖桂花里，配藕粉或糯米藕。\n",
+      "tip": "花期随气温变化，出发前先看当年的花情。雨后留意石阶上落花的轮廓，不必摇树等一场“桂雨”。",
+      "tags": [
+        "新西湖十景",
+        "桂花",
+        "秋日",
+        "村落"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 满觉陇",
+          "url": "https://zh.wikipedia.org/wiki/满觉陇"
+        }
+      ],
+      "en": {
+        "name": "Osmanthus Rain at Manjue Long",
+        "label": "Manjue Long",
+        "aliases": [
+          "Manjuelong",
+          "Manjia Nong"
+        ],
+        "summary": "Walk the mountain lane in autumn and you smell the blossom before you see the tiny golden osmanthus under the leaves.",
+        "story": "\"Long\" here means a valley between hills. Manjue Long takes its name from the old Manjue Temple. Villages along the valley, Upper and Lower Manjue Long, are surrounded by osmanthus trees by the houses, by the road and on the slopes.\n\nOsmanthus flowers are small—only up close can you see their four petals. When they bloom thickly, a gust of wind sends tiny blossoms onto tiles, tables and teacups like a fragrant rain. Hangzhou people also preserve the scent in osmanthus sugar to serve with lotus-root starch or sticky rice and lotus root.\n",
+        "tip": "Blooming time shifts with the weather—check the season's reports before setting out. After rain, notice the outlines of fallen blossoms on the steps; please let the flowers fall naturally rather than shaking the trees.",
+        "tags": [
+          "New Ten Scenes",
+          "Osmanthus",
+          "Autumn",
+          "Village"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Manjue Long",
+            "url": "https://zh.wikipedia.org/wiki/满觉陇"
+          }
+        ]
+      },
+      "_file": "manjue.yaml"
+    },
+    {
+      "id": "maojiabu",
+      "name": "茅家埠",
+      "aliases": [
+        "茅家埠村",
+        "上茅家埠"
+      ],
+      "type": "山水",
+      "region": "湖西",
+      "x": 228,
+      "y": 452,
+      "order": 24,
+      "summary": "杨公堤西侧的湖湾村落，旧时香客由此泊舟登岸去灵隐，芦苇与水鸟之间藏着安静的水道。",
+      "story": "茅家埠在西湖西岸、杨公堤以西，由茅家埠、上茅家埠等村落组成。旧时从松木场乘船去灵隐进香的香客，多在这里泊舟登岸，再沿山路上山，码头一带曾十分热闹。\n\n西湖西进工程之后，这里恢复了大片芦苇湿地与曲折湖湾，木栈道穿过水边，野鸭和水鸟在芦苇丛中出没。相比湖东的人流，茅家埠至今仍是西湖边少有的清静去处，也是观察西湖西岸湿地景致的好地方。\n",
+      "tip": "沿杨公堤找通往水边的木栈道，傍晚斜光下芦苇与倒影最好看；水边蚊虫多，记得防蚊。",
+      "tags": [
+        "湖西",
+        "湿地",
+        "芦苇",
+        "香道",
+        "村落"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 茅家埠",
+          "url": "https://zh.wikipedia.org/wiki/茅家埠"
+        },
+        {
+          "title": "维基百科 · 杨公堤",
+          "url": "https://zh.wikipedia.org/wiki/杨公堤"
+        }
+      ],
+      "en": {
+        "name": "Maojiabu Wetlands",
+        "label": "Maojiabu",
+        "aliases": [
+          "Maojiabu Village",
+          "Upper Maojiabu"
+        ],
+        "summary": "Once a busy landing for pilgrims bound for Lingyin Temple, this village west of Yanggong Causeway is now a quiet haven for waterbirds.",
+        "story": "Maojiabu lies on the west shore of West Lake, west of Yanggong Causeway, and includes Maojiabu and Upper Maojiabu. In the past pilgrims taking boats from Songmuchang to Lingyin often landed here before climbing the hill paths; the landing was once lively.\n\nAfter the West Lake Westward Expansion project, broad reed wetlands and winding bays were restored. Boardwalks run by the water, and wild ducks and waterbirds appear among the reeds. Compared with the crowds on the east shore, Maojiabu remains one of the lake's quiet corners and a fine place to see the western wetlands.\n",
+        "tip": "Follow Yanggong Causeway to a boardwalk leading to the water; reeds and reflections look best in slanting evening light. Mosquitoes are numerous by the water—bring repellent.",
+        "tags": [
+          "West Shore",
+          "Wetland",
+          "Reeds",
+          "Pilgrim Route",
+          "Village"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Maojiabu",
+            "url": "https://zh.wikipedia.org/wiki/茅家埠"
+          },
+          {
+            "title": "Wikipedia · Yanggong Causeway",
+            "url": "https://zh.wikipedia.org/wiki/杨公堤"
+          }
+        ]
+      },
+      "_file": "maojiabu.yaml"
+    },
+    {
+      "id": "nanping",
+      "name": "南屏晚钟",
+      "aliases": [
+        "净慈寺"
+      ],
+      "type": "寺观",
+      "region": "南山",
+      "x": 645,
+      "y": 750,
+      "order": 10,
+      "summary": "南屏山麓净慈寺的钟声，暮色中回荡于西湖山水之间。",
+      "story": "南屏晚钟指的是西湖南岸南屏山麓净慈寺的钟声。净慈寺始建于五代后周时期，是西湖四大古刹之一，与灵隐寺齐名。\n\n寺内钟楼悬有古钟，每逢傍晚击钟，钟声浑厚悠长，穿过南屏山的林壑，在湖面上久久回荡，故称“南屏晚钟”。净慈寺还与济公传说密切相关——相传济公曾在此运木修寺，留下了“运木古井”的故事。\n",
+      "tip": "从净慈寺前看对面的雷峰塔，再回身看南屏山的岩壁。钟声并非整点报时，想听钟请先确认寺院当日安排。",
+      "people": [
+        "济公",
+        "永明延寿"
+      ],
+      "tags": [
+        "西湖十景",
+        "古寺",
+        "钟声",
+        "济公"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 南屏晚钟",
+          "url": "https://zh.wikipedia.org/wiki/南屏晚钟"
+        }
+      ],
+      "en": {
+        "name": "Evening Bell at Nanping Hill",
+        "label": "Nanping Bell",
+        "aliases": [
+          "Jingci Temple"
+        ],
+        "summary": "At dusk, the sound of the bell at Jingci Temple rolls across the lake from the foot of Nanping Hill.",
+        "story": "Evening Bell at Nanping Hill refers to the bell of Jingci Temple at the foot of Nanping Hill on the south shore. Jingci Temple was founded in the Later Zhou of the Five Dynasties and is one of West Lake's four great monasteries, equal in fame to Lingyin Temple.\n\nAn ancient bell hangs in the temple's bell tower. Struck at dusk, its deep, long tone passes through the woods of Nanping Hill and lingers over the lake—hence the name. Jingci Temple is also closely tied to the legends of Ji Gong, who is said to have brought timber here by magic to repair the temple, leaving the story of the \"Well of Transported Timber\".\n",
+        "tip": "Look from Jingci Temple toward Leifeng Pagoda opposite, then turn back to the cliffs of Nanping Hill. The bell does not strike on the hour; check the temple's schedule if you want to hear it.",
+        "people": [
+          "Ji Gong",
+          "Yongming Yanshou"
+        ],
+        "tags": [
+          "Ten Scenes",
+          "Ancient Temple",
+          "Bell",
+          "Ji Gong"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Evening Bell at Nanping Hill",
+            "url": "https://zh.wikipedia.org/wiki/南屏晚钟"
+          }
+        ]
+      },
+      "_file": "nanping.yaml"
+    },
+    {
+      "id": "pinghu",
+      "name": "平湖秋月",
+      "aliases": [
+        "平湖秋月亭"
+      ],
+      "type": "园林",
+      "region": "北山",
+      "x": 680,
+      "y": 335,
+      "order": 2,
+      "summary": "孤山东南、白堤西端的中秋赏月胜地，湖面开阔，月色如练。",
+      "story": "平湖秋月位于孤山东南麓、白堤西端，是西湖观赏中秋月色的绝佳处。这里视野开阔，秋夜月临湖上，水天一碧，“万顷湖平长似镜，四时月好最宜秋”。\n\n唐代此地已有望湖亭，清代康熙、乾隆年间扩建为御书楼、御碑亭等建筑。如今园林临水而筑，曲桥、亭台与湖光相接，颇得“湖平如镜、秋月当空”的意境。\n",
+      "poem": {
+        "title": "饮湖上初晴后雨（其二）",
+        "author": "苏轼（宋）",
+        "lines": [
+          "水光潋滟晴方好，山色空蒙雨亦奇。",
+          "欲把西湖比西子，淡妆浓抹总相宜。"
+        ]
+      },
+      "tip": "从白堤西端走到临水平台，选一处没有树枝遮挡的视角。月亮刚升起时，水面的光带会随游船的尾波断开。",
+      "people": [
+        "苏轼",
+        "康熙",
+        "乾隆"
+      ],
+      "tags": [
+        "西湖十景",
+        "赏月",
+        "园林",
+        "白堤"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 平湖秋月",
+          "url": "https://zh.wikipedia.org/wiki/平湖秋月"
+        }
+      ],
+      "en": {
+        "name": "Autumn Moon over the Calm Lake",
+        "label": "Autumn Moon",
+        "aliases": [
+          "Pinghu Qiuyue Pavilion"
+        ],
+        "summary": "A Mid-Autumn moon-viewing spot southeast of Solitary Hill at the west end of Bai Causeway, with wide water and moonlight like white silk.",
+        "story": "Autumn Moon over the Calm Lake sits at the southeast foot of Solitary Hill, at the west end of Bai Causeway—a superb place to watch the Mid-Autumn moon. The view is wide; on an autumn night the moon rests over the lake and water and sky turn one blue, as the old couplet says: \"The vast lake lies still as a mirror; the moon shines in every season, but loveliest in autumn.\"\n\nWanghu Pavilion stood here as early as the Tang dynasty. During the Qing dynasty, the Kangxi and Qianlong emperors oversaw additions including an imperial library and a pavilion housing an inscribed stone tablet. Today's garden is built at the water's edge, with zigzag bridges and pavilions meeting the lake light—capturing the mood of a mirror-calm lake and a bright autumn moon.\n",
+        "tip": "Walk to the water terrace at the west end of Bai Causeway and pick a view not blocked by branches. As the moon rises, its path on the water breaks and rejoins with each boat's wake.",
+        "poem": {
+          "title": "Drinking on the Lake, Clear Then Rainy (II)",
+          "author": "Su Shi (Song)",
+          "lines": [
+            "Shimmering water is lovely in clear weather; misty hills are wondrous in rain.",
+            "If West Lake were the beauty Xi Shi, light or heavy makeup would both suit her."
+          ]
+        },
+        "people": [
+          "Su Shi",
+          "Kangxi Emperor",
+          "Qianlong Emperor"
+        ],
+        "tags": [
+          "Ten Scenes",
+          "Moon Viewing",
+          "Garden",
+          "Bai Causeway"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Autumn Moon over the Calm Lake",
+            "url": "https://zh.wikipedia.org/wiki/平湖秋月"
+          }
+        ]
+      },
+      "_file": "pinghu.yaml"
+    },
+    {
+      "id": "qianwangci",
+      "name": "钱王祠",
+      "aliases": [
+        "表忠观"
+      ],
+      "type": "古迹",
+      "region": "湖东",
+      "x": 946,
+      "y": 480,
+      "order": 26,
+      "summary": "柳浪闻莺北侧的祠庙，纪念吴越国三世五王，苏轼任杭州知州时曾作《表忠观碑》。",
+      "story": "钱王祠位于西湖南岸东侧、柳浪闻莺公园北端，始建于北宋熙宁十年（1077年），初名“表忠观”，供奉吴越国三世五代国王。吴越钱氏据有两浙八十余年，兴修水利、筑捍海塘、保境安民，杭州由此成为东南都会。\n\n苏轼任杭州知州时曾撰书《表忠观碑》，记述钱氏功业。祠庙屡经兴废，2003年在柳浪闻莺北侧重建，祠内陈列吴越国历史与钱王事迹。清代康熙、乾隆南巡时也在此留下御题。\n",
+      "tip": "祠内碑廊可找苏轼《表忠观碑》的复刻；出来往南走几步就是柳浪闻莺的柳岸。",
+      "people": [
+        "钱镠",
+        "苏轼"
+      ],
+      "tags": [
+        "古迹",
+        "吴越国",
+        "祠庙",
+        "苏轼"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 钱王祠",
+          "url": "https://zh.wikipedia.org/wiki/钱王祠"
+        }
+      ],
+      "en": {
+        "name": "Qian Wang Shrine",
+        "label": "Qian Wang Shrine",
+        "aliases": [
+          "Biaozhong Temple"
+        ],
+        "summary": "A shrine north of Orioles Singing in the Willows honoring the five rulers of Wuyue; Su Shi composed the shrine's commemorative inscription while governor of Hangzhou.",
+        "story": "Qian Wang Shrine stands at the north end of the Orioles Singing in the Willows park on the southeast shore of West Lake. Founded in 1077, the tenth year of the Xining reign of the Northern Song, it was first called Biaozhong Temple and honored the kings of Wuyue across three generations and five reigns. The Qian family ruled the Liangzhe region for over eighty years, building waterworks and sea walls and keeping the region peaceful, which helped Hangzhou become a great southeastern city.\n\nAs governor of Hangzhou, Su Shi composed the inscription for the Biaozhong Temple stele and wrote it out in his own hand. It recounts the achievements of the Qian family. The shrine rose and fell several times and was rebuilt north of the park in 2003, displaying Wuyue history and the Qian kings' deeds. The Kangxi and Qianlong emperors also left inscriptions on their southern tours.\n",
+        "tip": "In the stele corridor, look for a replica of Su Shi's Stele of Biaozhong Temple; a few steps south is the willow shore of Orioles Singing in the Willows.",
+        "people": [
+          "Qian Liu",
+          "Su Shi"
+        ],
+        "tags": [
+          "Historic Site",
+          "Wuyue Kingdom",
+          "Shrine",
+          "Su Shi"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Qian Wang Shrine",
+            "url": "https://zh.wikipedia.org/wiki/钱王祠"
+          }
+        ]
+      },
+      "_file": "qianwangci.yaml"
+    },
+    {
+      "id": "quyuan",
+      "name": "曲院风荷",
+      "aliases": [
+        "麯院风荷",
+        "曲院"
+      ],
+      "type": "园林",
+      "region": "北山",
+      "x": 410,
+      "y": 318,
+      "order": 4,
+      "summary": "南宋官家酿酒的“麯院”旧址，夏日荷风送香，是西湖赏荷的首选地。",
+      "story": "曲院风荷位于西湖西北角，南宋时为官家酿酒之地，取金沙涧之水制曲酿酒，院中遍植荷花。夏日风来，荷香与酒香相融，“麯院风荷”由此得名，后演作“曲院风荷”。\n\n今日曲院风荷是西湖边规模最大的荷花专类园，分为岳湖、竹素园、风荷、曲院、滨湖密林等景区。六月荷花盛开，接天莲叶，是西湖夏日最鲜明的一抹颜色。\n",
+      "poem": {
+        "title": "晓出净慈寺送林子方",
+        "author": "杨万里（宋）",
+        "lines": [
+          "毕竟西湖六月中，风光不与四时同。",
+          "接天莲叶无穷碧，映日荷花别样红。"
+        ]
+      },
+      "tip": "盛夏趁早到，沿荷池的小桥走一圈。迎光看叶脉，背光找花苞；雨停后还可以看水珠怎样滚过荷叶。",
+      "people": [
+        "杨万里"
+      ],
+      "tags": [
+        "西湖十景",
+        "荷花",
+        "园林",
+        "夏日"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 曲院风荷",
+          "url": "https://zh.wikipedia.org/wiki/曲院风荷"
+        }
+      ],
+      "en": {
+        "name": "Lotus in the Breeze at Quyuan",
+        "label": "Quyuan",
+        "aliases": [
+          "Quyuan Fenghe",
+          "Quyuan"
+        ],
+        "summary": "Site of the Southern Song imperial winery 'Quyuan'; in summer lotus fragrance rides the breeze at West Lake's favorite lotus garden.",
+        "story": "Quyuan lies at the northwest corner of West Lake. In the Southern Song it was an imperial winery, drawing water from the Jinsha Stream to make yeast and wine, with lotus planted throughout the grounds. In summer the scent of lotus blended with wine—hence the name, later written with the character for \"curved\" instead of \"yeast\".\n\nToday Quyuan is the largest lotus garden by West Lake, with areas including Yuehu, Zhusuyuan, Fenghe, Quyuan and the lakeside woods. In June the lotus blooms, leaves reach the sky, and the garden becomes summer's clearest color on the lake.\n",
+        "tip": "Come early in high summer and walk the little bridges around the lotus ponds. Let sunlight shine through the leaves to reveal their veins, then look for buds in silhouette; after rain, watch how water beads roll across the leaves.",
+        "poem": {
+          "title": "Leaving Jingci Temple at Dawn to See Off Lin Zifang",
+          "author": "Yang Wanli (Song)",
+          "lines": [
+            "After all, it is midsummer on West Lake; the scenery differs from the other seasons.",
+            "Lotus leaves reach the sky in endless green; lotus flowers in the sun are a startling red."
+          ]
+        },
+        "people": [
+          "Yang Wanli"
+        ],
+        "tags": [
+          "Ten Scenes",
+          "Lotus",
+          "Garden",
+          "Summer"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Quyuan Fenghe",
+            "url": "https://zh.wikipedia.org/wiki/曲院风荷"
+          }
+        ]
+      },
+      "_file": "quyuan.yaml"
+    },
+    {
+      "id": "ruan",
+      "name": "阮墩环碧",
+      "aliases": [
+        "阮公墩",
+        "阮墩"
+      ],
+      "type": "园林",
+      "region": "湖中",
+      "x": 545,
+      "y": 365,
+      "order": 16,
+      "summary": "清代一次疏湖留下的小岛，树梢几乎把岛上的屋顶全部藏了起来。",
+      "story": "清嘉庆年间，浙江巡抚阮元主持疏浚西湖。挖出来的葑泥堆积成墩，后人为纪念他，称之为阮公墩。它与湖心亭、小瀛洲合称湖中三岛，面积最小。\n\n新堆的泥土松软，不宜造高楼。后来人们在岛上布置竹篱、茅舍和小径，保留了水边村居的模样。从远处看，岛上的绿荫与水中的倒影几乎一样厚，这就是“环碧”。\n",
+      "tip": "从苏堤北段向东望，找一团紧贴水面的浓绿。把视线往南移，还能比较湖心亭露出水面的屋檐。",
+      "people": [
+        "阮元"
+      ],
+      "tags": [
+        "新西湖十景",
+        "湖中三岛",
+        "清代",
+        "疏浚"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 阮公墩",
+          "url": "https://zh.wikipedia.org/wiki/阮公墩"
+        }
+      ],
+      "en": {
+        "name": "Ruandun Island",
+        "label": "Ruandun",
+        "aliases": [
+          "Ruangong Dun",
+          "Ruandun"
+        ],
+        "summary": "This islet grew from silt dredged during the Qing dynasty. Its dense canopy hides almost every rooftop.",
+        "story": "In the Jiaqing reign of the Qing, the Zhejiang governor Ruan Yuan oversaw the dredging of West Lake. The excavated silt was piled into a mound; later generations named it Ruangong Dun in his memory. With Mid-Lake Pavilion and Xiaoyingzhou it forms the Three Lake Islands, and it is the smallest.\n\nNewly piled soil was too soft for tall buildings. Later bamboo fences, thatched huts and paths were laid out, keeping the look of a waterside hamlet. From afar, the green canopy and its reflection in the water are almost equally deep—hence \"ringed with jade\".\n",
+        "tip": "Look east from the northern part of Su Causeway for a dense green mound close to the water. Look south to spot the eaves of Mid-Lake Pavilion.",
+        "people": [
+          "Ruan Yuan"
+        ],
+        "tags": [
+          "New Ten Scenes",
+          "Three Lake Islands",
+          "Qing Dynasty",
+          "Dredging"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Ruandun Island",
+            "url": "https://zh.wikipedia.org/wiki/阮公墩"
+          }
+        ]
+      },
+      "_file": "ruan.yaml"
+    },
+    {
+      "id": "santan",
+      "name": "三潭印月",
+      "aliases": [
+        "小瀛洲",
+        "三潭"
+      ],
+      "type": "山水",
+      "region": "湖中",
+      "x": 640,
+      "y": 540,
+      "order": 7,
+      "summary": "西湖湖心的小瀛洲岛，三座石塔立在水中，月夜塔中点烛，湖面映出多轮“月亮”。",
+      "story": "三潭印月位于西湖湖心，是西湖中最大的岛——小瀛洲。北宋元祐年间，苏轼疏浚西湖后，在湖中立三座石塔作为禁种菱芡的界标，后来逐渐演化为今日的三潭景观。\n\n岛南湖中有三座葫芦形石塔，塔身各开五孔。中秋之夜，塔中点燃烛火，孔口蒙纸，烛光透出，与天上明月、湖中倒影交相辉映，虚实相生，构成“天上月一轮，湖中影成三”的奇景。\n",
+      "tip": "登岛后找“我心相印亭”附近的开阔水面，从不同角度数一数三座石塔。先确认末班船时间，不要为等月亮错过返程。",
+      "people": [
+        "苏轼"
+      ],
+      "tags": [
+        "西湖十景",
+        "赏月",
+        "岛屿",
+        "石塔"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 三潭印月",
+          "url": "https://zh.wikipedia.org/wiki/三潭印月"
+        }
+      ],
+      "en": {
+        "name": "Three Pools Mirroring the Moon",
+        "label": "Three Pools",
+        "aliases": [
+          "Xiaoyingzhou",
+          "Three Pools"
+        ],
+        "summary": "On Mid-Autumn night, candles inside three stone pagodas off Xiaoyingzhou cast a scattering of moons across the lake.",
+        "story": "Three Pools Mirroring the Moon is at the heart of West Lake, on Xiaoyingzhou, the largest of the three mid-lake islands. In the Yuanyou reign of the Northern Song, after Su Shi dredged the lake, three stone pagodas were set in the water as boundary markers forbidding water-chestnut planting; they gradually became today's Three Pools.\n\nSouth of the island stand three gourd-shaped stone pagodas, each with five openings. On Mid-Autumn night candles are lit inside with paper over the holes; the light shines out and joins the moon in the sky and its reflection in the lake—\"one moon in heaven, three shadows on the water\".\n",
+        "tip": "Once on the island, find the open water near Wo Xin Xiang Yin Pavilion and count the three pagodas from different angles. Check when the last boat leaves so you don't miss it while waiting for moonrise.",
+        "people": [
+          "Su Shi"
+        ],
+        "tags": [
+          "Ten Scenes",
+          "Moon Viewing",
+          "Island",
+          "Stone Pagoda"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Three Pools Mirroring the Moon",
+            "url": "https://zh.wikipedia.org/wiki/三潭印月"
+          }
+        ]
+      },
+      "_file": "santan.yaml"
+    },
+    {
+      "id": "shuangfeng",
+      "name": "双峰插云",
+      "aliases": [
+        "双峰插云亭",
+        "南北高峰"
+      ],
+      "type": "山水",
+      "region": "北山",
+      "x": 255,
+      "y": 140,
+      "order": 11,
+      "summary": "南高峰与北高峰遥相对峙，云雾缭绕时峰尖直插云端。",
+      "story": "双峰插云指的是西湖西侧群山中的南高峰与北高峰。两峰遥相对峙，峰顶常有云雾缭绕；尤其是春夏之交，山间云气出没，双峰时隐时现，宛如插入云霄。\n\n观赏此景的最佳位置在洪春桥畔的“双峰插云”碑亭一带。从这里望去，南北两峰并立天际，是西湖群山最具气势的一景。\n",
+      "tip": "选雨后云层刚散的时刻到洪春桥一带，先找山脊的缺口，再看峰顶如何从云里露出来。这个景名说的是远望，不必连爬两座山。",
+      "tags": [
+        "西湖十景",
+        "山峰",
+        "云雾",
+        "远眺"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 双峰插云",
+          "url": "https://zh.wikipedia.org/wiki/双峰插云"
+        }
+      ],
+      "en": {
+        "name": "Twin Peaks Piercing the Clouds",
+        "label": "Twin Peaks",
+        "aliases": [
+          "Shuangfeng Chayun Pavilion",
+          "South and North High Peaks"
+        ],
+        "summary": "The South and North High Peaks face each other across the western hills; when mist gathers, their summits seem to pierce the clouds.",
+        "story": "Twin Peaks Piercing the Clouds refers to the South High Peak and North High Peak in the hills west of West Lake. The two peaks face each other, their summits often wrapped in mist; especially when spring turns to summer, cloud drifts in and out and the peaks appear and vanish as if rising into the sky.\n\nThe best viewpoint is by the stele pavilion at Hongchun Bridge. From here the two peaks stand side by side on the horizon—the most imposing view in the western hills.\n",
+        "tip": "Go to Hongchun Bridge just after rain when the clouds are breaking up: find the gap in the ridge, then watch the summits emerge. The name is about a distant view—there is no need to climb both hills.",
+        "tags": [
+          "Ten Scenes",
+          "Peaks",
+          "Clouds and Mist",
+          "Distant View"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Twin Peaks Piercing the Clouds",
+            "url": "https://zh.wikipedia.org/wiki/双峰插云"
+          }
+        ]
+      },
+      "_file": "shuangfeng.yaml"
+    },
+    {
+      "id": "su-di",
+      "name": "苏堤春晓",
+      "aliases": [
+        "苏堤",
+        "苏公堤"
+      ],
+      "type": "桥堤",
+      "region": "湖西",
+      "x": 445,
+      "y": 470,
+      "order": 5,
+      "summary": "苏轼疏浚西湖时以葑泥筑成的大堤，六桥烟柳，春晓最佳。",
+      "story": "北宋元祐四年（1089年），苏轼任杭州知州，见西湖葑草淤塞、湖水日浅，遂上奏疏浚西湖，并用挖出的葑泥筑成一条纵贯南北的长堤，后人称之为“苏堤”。\n\n苏堤全长近三公里，自南而北建有映波、锁澜、望山、压堤、东浦、跨虹六座石桥。堤上遍植桃柳，春日晨雾未散，六桥烟柳如画，“苏堤春晓”遂列西湖十景之首。\n",
+      "poem": {
+        "title": "轼在颍州与赵德麟同治西湖未成改扬州三月十六日湖成德麟有诗见怀次韵（节选）",
+        "author": "苏轼（宋）",
+        "lines": [
+          "六桥横绝天汉上，北山始与南屏通。",
+          "忽惊二十五万丈，老葑席卷苍云空。"
+        ]
+      },
+      "tip": "从南端往北走，依次经过映波、锁澜、望山、压堤、东浦、跨虹六桥。到桥顶时左右各看一眼，比较外西湖与西里湖的水色。",
+      "people": [
+        "苏轼"
+      ],
+      "tags": [
+        "西湖十景",
+        "春景",
+        "柳树",
+        "桥堤"
+      ],
+      "sources": [
+        {
+          "title": "维基文库 · 东坡全集原诗",
+          "url": "https://zh.wikisource.org/wiki/軾在潁州與趙德麟同治西湖未成改揚州三月十六日湖成德麟有詩見懷次韻"
+        },
+        {
+          "title": "维基百科 · 苏堤",
+          "url": "https://zh.wikipedia.org/wiki/苏堤"
+        }
+      ],
+      "en": {
+        "name": "Spring Dawn on Su Causeway",
+        "label": "Su Causeway",
+        "aliases": [
+          "Su Causeway",
+          "Su Gong Causeway"
+        ],
+        "summary": "The long causeway Su Shi built from dredged silt, with six bridges and misty willows—best at dawn in spring.",
+        "story": "In 1089, the fourth year of the Yuanyou reign of the Northern Song, Su Shi became governor of Hangzhou. Seeing West Lake choked with weeds and growing shallow, he petitioned to dredge it and used the excavated silt to build a long north–south causeway, which later generations called Su Causeway.\n\nNearly three kilometres long, the causeway carries six stone bridges—Yingbo, Suolan, Wangshan, Yadi, Dongpu and Kuahong—from south to north. Peach and willow trees line the whole length. On spring mornings before the mist lifts, the six bridges and willows look like a painting, and \"Spring Dawn on Su Causeway\" ranks first among the Ten Scenes.\n",
+        "tip": "Walk north from the south end across the six bridges in order: Yingbo, Suolan, Wangshan, Yadi, Dongpu, Kuahong. At each crest, glance both ways to compare the water of the Outer Lake and the West Inner Lake.",
+        "poem": {
+          "title": "Matching a Poem by Zhao Delin on the Dredging of West Lake (excerpt)",
+          "author": "Su Shi (Song)",
+          "lines": [
+            "The six bridges span the Milky Way; at last the North Hills meet Nanping.",
+            "Suddenly I marvel at the vast expanse of two hundred and fifty thousand zhang—old weeds swept up like clouds into the void."
+          ]
+        },
+        "people": [
+          "Su Shi"
+        ],
+        "tags": [
+          "Ten Scenes",
+          "Spring",
+          "Willows",
+          "Causeway"
+        ],
+        "sources": [
+          {
+            "title": "Wikisource · Complete Works of Dongpo (original poem)",
+            "url": "https://zh.wikisource.org/wiki/軾在潁州與趙德麟同治西湖未成改揚州三月十六日湖成德麟有詩見懷次韻"
+          },
+          {
+            "title": "Wikipedia · Su Causeway",
+            "url": "https://zh.wikipedia.org/wiki/苏堤"
+          }
+        ]
+      },
+      "_file": "su-di.yaml"
+    },
+    {
+      "id": "xiling-qiao",
+      "name": "西泠桥",
+      "aliases": [
+        "西陵桥",
+        "苏小小墓",
+        "慕才亭"
+      ],
+      "type": "桥堤",
+      "region": "北山",
+      "x": 482,
+      "y": 266,
+      "order": 22,
+      "summary": "孤山西麓的单孔石拱桥，桥畔慕才亭下长眠着南齐才女苏小小，南侧还有秋瑾墓。",
+      "story": "西泠桥位于孤山西侧，连接北山街与孤山，是一座单孔石拱桥。它与断桥、长桥并称西湖三大情人桥，桥畔的慕才亭下，是南齐钱塘名伎苏小小的墓。\n\n相传苏小小常乘油壁车游湖，与少年阮郁相恋，留下“妾乘油壁车，郎骑青骢马。何处结同心，西陵松柏下”的歌谣。历代文人多有题咏，袁枚甚至刻了一方“钱塘苏小是乡亲”的印章随身携带。桥南侧的草坪上，还立着清末革命烈士秋瑾的汉白玉雕像。\n",
+      "poem": {
+        "title": "钱塘苏小小歌",
+        "author": "苏小小（南齐）",
+        "lines": [
+          "妾乘油壁车，郎骑青骢马。",
+          "何处结同心，西陵松柏下。"
+        ]
+      },
+      "tip": "站在桥西看桥拱与孤山树影；过桥后到慕才亭读一读亭柱上的楹联，再往南去看秋瑾像。",
+      "people": [
+        "苏小小",
+        "阮郁",
+        "秋瑾"
+      ],
+      "tags": [
+        "桥堤",
+        "传说",
+        "古迹",
+        "苏小小",
+        "秋瑾"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 西泠桥",
+          "url": "https://zh.wikipedia.org/wiki/西泠桥"
+        },
+        {
+          "title": "维基百科 · 苏小小",
+          "url": "https://zh.wikipedia.org/wiki/苏小小"
+        }
+      ],
+      "en": {
+        "name": "Xiling Bridge",
+        "label": "Xiling Bridge",
+        "aliases": [
+          "Xiling Bridge",
+          "Su Xiaoxiao's Tomb",
+          "Mucai Pavilion"
+        ],
+        "summary": "A single-arch stone bridge at the foot of Solitary Hill, where Su Xiaoxiao of the Southern Qi rests beneath Mucai Pavilion; Qiu Jin's statue stands nearby.",
+        "story": "Xiling Bridge stands west of Solitary Hill, linking Beishan Street with the island. Along with Broken Bridge and Changqiao, it is one of West Lake's three \"lovers' bridges\"; beneath Mucai Pavilion beside it lies the tomb of Su Xiaoxiao, a famous singer and courtesan of Qiantang in the Southern Qi.\n\nLegend has it that Su Xiaoxiao rode a lacquered carriage around the lake and fell in love with the young man Ruan Yu, leaving the song \"I ride my lacquered carriage, you on your dapple-grey horse; where shall we join our hearts? Beneath the pines and cypresses of Xiling.\" Writers through the ages wrote of her—Yuan Mei even carried a seal reading \"Su Xiaoxiao of Qiantang and I share a hometown\". On the lawn south of the bridge stands a white marble statue of the revolutionary martyr Qiu Jin.\n",
+        "tip": "View the arch and the trees of Solitary Hill from the west side; after crossing, read the couplets on Mucai Pavilion, then walk south to Qiu Jin's statue.",
+        "poem": {
+          "title": "Song of Su Xiaoxiao of Qiantang",
+          "author": "Su Xiaoxiao (Southern Qi)",
+          "lines": [
+            "I ride my lacquered carriage; you ride your dapple-grey horse.",
+            "Where shall we join our hearts? Beneath the pines and cypresses of Xiling."
+          ]
+        },
+        "people": [
+          "Su Xiaoxiao",
+          "Ruan Yu",
+          "Qiu Jin"
+        ],
+        "tags": [
+          "Bridge",
+          "Legend",
+          "Historic Site",
+          "Su Xiaoxiao",
+          "Qiu Jin"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Xiling Bridge",
+            "url": "https://zh.wikipedia.org/wiki/西泠桥"
+          },
+          {
+            "title": "Wikipedia · Su Xiaoxiao",
+            "url": "https://zh.wikipedia.org/wiki/苏小小"
+          }
+        ]
+      },
+      "_file": "xiling-qiao.yaml"
+    },
+    {
+      "id": "yanggong",
+      "name": "杨公堤",
+      "aliases": [
+        "西山路",
+        "里六桥"
+      ],
+      "type": "桥堤",
+      "region": "湖西",
+      "x": 302,
+      "y": 405,
+      "order": 19,
+      "summary": "苏堤以西的另一条六桥长堤，把茅家埠、乌龟潭和浴鹄湾串在一起。",
+      "story": "明弘治年间，杭州知府杨孟瑛主持疏浚西湖，清理被侵占的湖面，用挖出的淤泥在湖西筑堤。后人把这条堤叫作杨公堤。与苏堤的六桥相对，这里的六座桥被称为“里六桥”。\n\n从北向南，六桥依次为环碧、流金、卧龙、隐秀、景行、浚源。沿堤走，东边不时露出开阔的西里湖，西边却是芦苇和树丛分隔的小片水湾。桥孔把两种水景接到了一起。\n",
+      "tip": "从曲院风荷往南，挑一处临水支路走到桥侧，比站在桥面更容易看清拱桥和倒影。过车道请走人行横道。",
+      "people": [
+        "杨孟瑛"
+      ],
+      "tags": [
+        "明代",
+        "疏浚",
+        "茅家埠",
+        "浴鹄湾",
+        "乌龟潭"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 杨公堤",
+          "url": "https://zh.wikipedia.org/wiki/杨公堤"
+        }
+      ],
+      "en": {
+        "name": "Yanggong Causeway",
+        "label": "Yanggong Causeway",
+        "aliases": [
+          "Xishan Road",
+          "Inner Six Bridges"
+        ],
+        "summary": "Another six-bridge causeway west of Su Causeway, linking Maojiabu, Wuguitan and Yuhuwan.",
+        "story": "In the Hongzhi reign of the Ming, the Hangzhou prefect Yang Mengying oversaw the dredging of West Lake, clearing encroached lakebed and using the silt to build a causeway on the west side. Later generations called it Yanggong Causeway. Opposite Su Causeway's six bridges, these are called the \"Inner Six Bridges\".\n\nFrom north to south they are Huanbi, Liujin, Wolong, Yinxiu, Jingxing and Junyuan. As you walk along the causeway, look east across the open waters of the West Inner Lake and west towards small bays separated by reeds and thickets. The bridge arches join the two waterscapes.\n",
+        "tip": "Heading south from Quyuan, take a side path to the water and look at a bridge from the side—arches and reflections show better than from the deck. Use the crossings when you meet the road.",
+        "people": [
+          "Yang Mengying"
+        ],
+        "tags": [
+          "Ming Dynasty",
+          "Dredging",
+          "Maojiabu",
+          "Yuhuwan",
+          "Wuguitan"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Yanggong Causeway",
+            "url": "https://zh.wikipedia.org/wiki/杨公堤"
+          }
+        ]
+      },
+      "_file": "yanggong.yaml"
+    },
+    {
+      "id": "yuewang",
+      "name": "岳王庙",
+      "aliases": [
+        "岳飞墓",
+        "岳庙"
+      ],
+      "type": "古迹",
+      "region": "北山",
+      "x": 385,
+      "y": 230,
+      "order": 13,
+      "summary": "纪念南宋抗金名将岳飞的祠庙与墓园，“青山有幸埋忠骨”。",
+      "story": "岳王庙位于西湖西北岸、栖霞岭下，是纪念南宋抗金名将岳飞的祠庙，始建于南宋嘉定十四年（1221年），由岳飞墓与忠烈祠组成。\n\n岳飞以“精忠报国”著称，绍兴十一年（1141年）被以“莫须有”的罪名冤杀于临安风波亭，后平反昭雪，遗骸改葬于此。墓阙前跪着秦桧等人的铁像，墓道上有一副名联：“青山有幸埋忠骨，白铁无辜铸佞臣。”\n",
+      "poem": {
+        "title": "满江红·写怀（节选）",
+        "author": "岳飞（宋）",
+        "lines": [
+          "三十功名尘与土，八千里路云和月。",
+          "莫等闲、白了少年头，空悲切。"
+        ]
+      },
+      "tip": "从忠烈祠走向墓园时，给两侧碑廊留些时间。比较不同年代的题字，再到墓前读“青山有幸埋忠骨”一联。",
+      "people": [
+        "岳飞",
+        "秦桧"
+      ],
+      "tags": [
+        "古迹",
+        "祠庙",
+        "历史人物",
+        "忠烈"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 岳王庙",
+          "url": "https://zh.wikipedia.org/wiki/岳王庙"
+        }
+      ],
+      "en": {
+        "name": "Yue Fei Temple",
+        "label": "Yue Fei Temple",
+        "aliases": [
+          "Yue Fei's Tomb",
+          "Yue Temple"
+        ],
+        "summary": "Temple and tomb honoring Yue Fei, the Southern Song general who fought the Jin—'the green hills are fortunate to hold his loyal bones'.",
+        "story": "Yue Fei Temple stands on the northwest shore of West Lake below Qixia Ridge. Founded in 1221, the fourteenth year of the Jiading reign of the Southern Song, it honors the general Yue Fei, who fought the Jin invaders, and consists of his tomb and the Shrine of Loyal Martyrs.\n\nYue Fei is famed for \"serving the country with utter loyalty\". In 1141 he was executed on unfounded charges at Fengbo Pavilion in Lin'an; after his name was cleared, his remains were reburied here. Iron statues of Qin Hui and the other accusers kneel before the tomb gate, and a famous couplet runs along the path: \"The green hills are fortunate to hold his loyal bones; white iron is innocent, yet was cast into traitors.\"\n",
+        "tip": "Walking from the Shrine of Loyal Martyrs to the tomb, allow time for the stele corridors on both sides. Compare inscriptions from different eras, then read the 'green hills' couplet before the tomb.",
+        "poem": {
+          "title": "Man Jiang Hong (excerpt)",
+          "author": "Yue Fei (Song)",
+          "lines": [
+            "Thirty years of fame and rank are dust and earth; eight thousand li of road are cloud and moon.",
+            "Do not squander your youth and wait until your hair turns white to grieve in vain."
+          ]
+        },
+        "people": [
+          "Yue Fei",
+          "Qin Hui"
+        ],
+        "tags": [
+          "Historic Site",
+          "Shrine",
+          "Historical Figures",
+          "Loyalty"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · Yue Fei Temple",
+            "url": "https://zh.wikipedia.org/wiki/岳王庙"
+          }
+        ]
+      },
+      "_file": "yuewang.yaml"
+    },
+    {
+      "id": "yuhuwan",
+      "name": "浴鹄湾",
+      "aliases": [
+        "浴鹄湾景区"
+      ],
+      "type": "山水",
+      "region": "湖西",
+      "x": 338,
+      "y": 618,
+      "order": 25,
+      "summary": "杨公堤西南侧的静谧水湾，岸线曲折、人少水静，相传元代画家黄公望曾隐居于此。",
+      "story": "浴鹄湾位于西湖西南、杨公堤以西，三台山麓。这里水面曲折，岸线自然，旧时是文人雅士隐居的好地方。相传元代画家黄公望曾在附近结庐，他的山水笔墨与这一带的湖山意趣一脉相承。\n\n湖畔有羡鹄亭、武状元坊等小景，往东不远是花港观鱼，往西可到乌龟潭与于谦祠。与苏堤、白堤相比，浴鹄湾游人较少，适合沿湖步道慢慢走一圈。\n",
+      "tip": "从杨公堤拐进浴鹄湾，沿水边步道绕到乌龟潭，全程平缓；傍晚光线斜时水面最静。",
+      "tags": [
+        "湖西",
+        "水湾",
+        "黄公望",
+        "徒步"
+      ],
+      "sources": [
+        {
+          "title": "维基百科 · 西湖",
+          "url": "https://zh.wikipedia.org/wiki/西湖"
+        },
+        {
+          "title": "维基百科 · 杨公堤",
+          "url": "https://zh.wikipedia.org/wiki/杨公堤"
+        }
+      ],
+      "en": {
+        "name": "Yuhuwan Bay",
+        "label": "Yuhuwan",
+        "aliases": [
+          "Yuhuwan Scenic Area"
+        ],
+        "summary": "A quiet bay southwest of Yanggong Causeway, with winding shores and few visitors; the Yuan painter Huang Gongwang is said to have lived nearby.",
+        "story": "Yuhuwan lies southwest of West Lake, west of Yanggong Causeway at the foot of Santai Hill. The water winds along natural shores, and in the past scholars and artists liked to retire here. The Yuan painter Huang Gongwang is said to have built a hut nearby; his landscape brushwork shares the spirit of these hills and waters.\n\nLakeside sights include Xianhu Pavilion and the Wuzhuangyuan Archway. Huagang is a short walk east, and Wuguitan and the Yu Qian Shrine lie to the west. Compared with Su Causeway and Bai Causeway, Yuhuwan draws fewer visitors and is pleasant for a slow circuit on the lakeside paths.\n",
+        "tip": "Turn off Yanggong Causeway into Yuhuwan and follow the water path around to Wuguitan; it is flat throughout. The water is calmest in slanting evening light.",
+        "tags": [
+          "West Shore",
+          "Bay",
+          "Huang Gongwang",
+          "Walking"
+        ],
+        "sources": [
+          {
+            "title": "Wikipedia · West Lake",
+            "url": "https://zh.wikipedia.org/wiki/西湖"
+          },
+          {
+            "title": "Wikipedia · Yanggong Causeway",
+            "url": "https://zh.wikipedia.org/wiki/杨公堤"
+          }
+        ]
+      },
+      "_file": "yuhuwan.yaml"
+    }
+  ],
+  "routes": [
+    {
+      "id": "shijin",
+      "name": "西湖十景环湖",
+      "description": "从白堤走到苏堤，再转向南岸。三潭印月需乘船，双峰插云宜在湖西远眺；可分两天游览，图中连线仅示意顺序。",
+      "en": {
+        "name": "West Lake’s Ten Scenes",
+        "description": "From Bai Causeway to Su Causeway, then on to the south shore. Three Pools Mirroring the Moon is reached by boat, while Twin Peaks is best seen from afar on the west side. Allow two days if you want to take it slowly; the line only shows the order."
+      },
+      "spots": [
+        "duanqiao",
+        "pinghu",
+        "quyuan",
+        "su-di",
+        "huagang",
+        "santan",
+        "leifeng",
+        "liulang",
+        "nanping",
+        "shuangfeng"
+      ]
+    },
+    {
+      "id": "poetry",
+      "name": "诗词之路",
+      "description": "跟着诗句游湖：白居易的白堤、林逋的梅、苏小小的桥、苏轼的堤、杨万里的荷，再到灵隐的山门。",
+      "en": {
+        "name": "Path of Poetry",
+        "description": "Explore the lake through poetry, from the willows of Bai Causeway and Lin Bu's plum blossoms to Su Xiaoxiao's bridge, Su Causeway and Yang Wanli's lotus flowers. Continue to Three Pools before finishing at Lingyin Temple."
+      },
+      "spots": [
+        "bai-di",
+        "gushan",
+        "xiling-qiao",
+        "su-di",
+        "quyuan",
+        "santan",
+        "lingyin"
+      ]
+    },
+    {
+      "id": "legend",
+      "name": "传说与忠魂",
+      "description": "从断桥的相会、西泠桥苏小小的传说，到雷峰塔的镇压、岳王庙的忠骨与虎跑泉的济公故事，串起西湖最动人的民间记忆。",
+      "en": {
+        "name": "Legends and Loyal Spirits",
+        "description": "Follow the story of Lady White Snake from her meeting with Xu Xian on Broken Bridge to her imprisonment beneath Leifeng Pagoda. Along the way, discover Su Xiaoxiao's love story, pay tribute to Yue Fei and hear tales of the monk Ji Gong."
+      },
+      "spots": [
+        "duanqiao",
+        "xiling-qiao",
+        "leifeng",
+        "yuewang",
+        "nanping",
+        "hupao"
+      ]
+    },
+    {
+      "id": "islands",
+      "name": "湖中三岛",
+      "description": "从苏堤眺望阮公墩，循着张岱的文字找湖心亭，再乘船上小瀛洲看水中石塔。三岛并非都能登岸，乘船前请确认停靠点和返程码头。",
+      "en": {
+        "name": "Three Lake Islands",
+        "description": "Look out to Ruandun from Su Causeway, find Mid-Lake Pavilion through Zhang Dai's prose, then take a boat to Xiaoyingzhou to see the stone pagodas in the water. Not every island allows landing—check the pier and return boat before setting out."
+      },
+      "spots": [
+        "su-di",
+        "ruan",
+        "huxin",
+        "santan"
+      ]
+    },
+    {
+      "id": "tea",
+      "name": "茶山桂雨",
+      "description": "从茅家埠的水湾出发，经杨公堤转入龙井村看茶园，再往九溪十八涧听溪，最后到满觉陇寻桂香。山路有起伏，建议留半天，村落之间可搭车接驳。",
+      "en": {
+        "name": "Tea Hills and Osmanthus Rain",
+        "description": "Start at the bays of Maojiabu, cross Yanggong Causeway to the tea gardens of Longjing Village, listen to the stream at Nine Creeks, and finish with osmanthus in Manjue Long. Expect some ups and downs on the hill paths; allow half a day, and take local transport between villages."
+      },
+      "spots": [
+        "maojiabu",
+        "yanggong",
+        "longjing",
+        "jiu-xi",
+        "manjue"
+      ]
+    },
+    {
+      "id": "skyline",
+      "name": "双塔与老城",
+      "description": "在断桥回望保俶塔，沿东岸南行经钱王祠到柳浪闻莺，隔水望雷峰塔。最后转入清河坊，登吴山看老城亮灯。",
+      "en": {
+        "name": "Two Pagodas and the Old City",
+        "description": "Look back at Baochu Pagoda from Broken Bridge, walk south along the east shore past Qian Wang Shrine to Orioles Singing in the Willows, and gaze across at Leifeng Pagoda. Finish in Qinghefang and climb Wu Hill as the old city lights up."
+      },
+      "spots": [
+        "duanqiao",
+        "baochu",
+        "qianwangci",
+        "liulang",
+        "leifeng",
+        "chenghuang"
+      ]
+    },
+    {
+      "id": "baidi",
+      "name": "白堤孤山",
+      "description": "从断桥沿白堤向西南走，经平湖秋月登孤山，过西泠桥到岳王庙。全程步行约三公里，适合半日慢走。",
+      "en": {
+        "name": "Bai Causeway and Solitary Hill",
+        "description": "Walk southwest from Broken Bridge along Bai Causeway. Pass Autumn Moon, climb Solitary Hill, then cross Xiling Bridge to Yue Fei Temple. Allow half a day for a leisurely three-kilometre walk."
+      },
+      "spots": [
+        "duanqiao",
+        "bai-di",
+        "pinghu",
+        "gushan",
+        "xiling-qiao",
+        "yuewang"
+      ]
+    },
+    {
+      "id": "westbays",
+      "name": "湖西水岸",
+      "description": "从曲院风荷出发，沿杨公堤西侧串起郭庄、茅家埠与浴鹄湾，避开人流看西湖西岸的园林与水湾。",
+      "en": {
+        "name": "Gardens and Bays of the West Shore",
+        "description": "Starting from Quyuan, follow the west side of Yanggong Causeway through Guo Zhuang Garden, Maojiabu and Yuhuwan, away from the crowds to the gardens and bays of the west shore."
+      },
+      "spots": [
+        "quyuan",
+        "guozhuang",
+        "maojiabu",
+        "yuhuwan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+id: manjue
+name: 满陇桂雨
+aliases: [满觉陇, 满家弄]
+type: 山水
+region: 南山
+x: 365
+y: 797
+order: 18
+summary: 秋天沿满觉陇的山路走，往往先闻到花香，才看见叶下细小的金桂。
+story: |
+  “陇”在这里指山间的谷地。满觉陇的名字与旧时的满觉院有关。沿谷地分布的村落有上满觉陇、下满觉陇之分，屋前屋后、路边坡上都能见到桂树。
+
+  桂花的花朵很小，凑近看才分得出四瓣。花开得密时，一阵风吹过去，细碎的花落在瓦上、桌上、茶杯里，像一场带香气的雨。杭州人还把香气留在糖桂花里，配藕粉或糯米藕。
+tip: 花期随气温变化，出发前先看当年的花情。雨后留意石阶上落花的轮廓，不必摇树等一场“桂雨”。
+tags: [新西湖十景, 桂花, 秋日, 村落]
+sources:
+  - title: 维基百科 · 满觉陇
+    url: https://zh.wikipedia.org/wiki/满觉陇
+
+en:
+  name: "Osmanthus Rain at Manjue Long"
+  label: "Manjue Long"
+  aliases: ["Manjuelong", "Manjia Nong"]
+  summary: "Walk the mountain lane in autumn and you smell the blossom before you see the tiny golden osmanthus under the leaves."
+  story: |
+    "Long" here means a valley between hills. Manjue Long takes its name from the old Manjue Temple. Villages along the valley, Upper and Lower Manjue Long, are surrounded by osmanthus trees by the houses, by the road and on the slopes.
+
+    Osmanthus flowers are small—only up close can you see their four petals. When they bloom thickly, a gust of wind sends tiny blossoms onto tiles, tables and teacups like a fragrant rain. Hangzhou people also preserve the scent in osmanthus sugar to serve with lotus-root starch or sticky rice and lotus root.
+  tip: "Blooming time shifts with the weather—check the season's reports before setting out. After rain, notice the outlines of fallen blossoms on the steps; please let the flowers fall naturally rather than shaking the trees."
+  tags: ["New Ten Scenes", "Osmanthus", "Autumn", "Village"]
+  sources:
+    - title: "Wikipedia · Manjue Long"
+      url: "https://zh.wikipedia.org/wiki/满觉陇"

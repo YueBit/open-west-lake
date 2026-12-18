@@ -1,0 +1,35 @@
+id: longjing
+name: 龙井问茶
+aliases: [龙井村, 龙井泉, 狮峰]
+type: 山水
+region: 湖西
+x: 155
+y: 515
+order: 17
+summary: 湖西山坳里，龙井原是一眼泉的名字，后来也成了村名和茶名。
+story: |
+  龙井一带山坡层叠，茶垄顺着等高线转弯。北宋时，辩才法师退居龙井，苏轼等人曾到山中与他交游。今天人们熟悉的是茶，在宋人的诗文里，这里也是访友、听泉的去处。
+
+  西湖龙井的扁平形状并非生来如此。鲜叶摊放后，制茶人要在热锅中抖、搭、压、磨，随叶片含水量改变手势。端起一杯茶，看叶片在水中慢慢展开，正好能倒着读一遍这段工序。
+tip: 春天看新芽，其他季节看茶垄的曲线。沿村道走就能看见茶园，别踩进茶垄；坐下喝茶前先问清茶种和计价方式。
+people: [辩才, 苏轼]
+tags: [新西湖十景, 西湖龙井, 茶园, 春茶]
+sources:
+  - title: 维基百科 · 西湖龙井
+    url: https://zh.wikipedia.org/wiki/西湖龙井
+
+en:
+  name: "Seeking Tea at Dragon Well"
+  label: "Dragon Well"
+  aliases: ["Dragon Well Village", "Dragon Well Spring", "Shifeng"]
+  summary: "In the hills west of the lake, Longjing (Dragon Well) gave its name first to a spring, then to a village and its famous green tea."
+  story: |
+    Rows of tea bushes trace the curves of the terraced hillsides around Longjing. In the Northern Song the monk Biancai retired here, and Su Shi and others came to visit. Today people know the tea, but in Song poetry this was also a place to visit friends and listen to a spring.
+
+    The flat shape of West Lake Longjing tea is not natural to the leaf. After withering, the maker tosses, presses and rubs the leaves in a hot wok, changing the hand movements as moisture drops. Lift a cup and watch the leaves slowly open in the water—it is a way to read that process backwards.
+  tip: "Come in spring for the new shoots, or any season for the curves of the tea terraces. You can see the gardens from the village lanes—please stay out of the tea rows, and ask about variety and pricing before sitting down for tea."
+  people: ["Biancai", "Su Shi"]
+  tags: ["New Ten Scenes", "West Lake Longjing", "Tea Garden", "Spring Tea"]
+  sources:
+    - title: "Wikipedia · West Lake Longjing"
+      url: "https://zh.wikipedia.org/wiki/西湖龙井"
