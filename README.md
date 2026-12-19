@@ -4,9 +4,13 @@
 
 # Open West Lake · 开放西湖
 
-**Live site:** https://yuebit.github.io/open-west-lake/
+<p align="center">
+  <strong>Live site:</strong> <a href="https://yuebit.github.io/open-west-lake/">https://yuebit.github.io/open-west-lake/</a>
+</p>
 
-[English](#english) · [中文](#中文)
+<p align="center">
+  <a href="#english">English</a> · <a href="#中文">中文</a>
+</p>
 
 <p align="center">
   <img src="public/demo.gif" alt="Open West Lake map demo" width="480" />
