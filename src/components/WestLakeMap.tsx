@@ -4,6 +4,19 @@ import type { Locale, Route, Spot } from "../types";
 import { typeColor } from "../constants";
 import { getStrings, typeLabel } from "../i18n";
 import LakeLandscape from "./LakeLandscape";
+import "./seasons.css";
+
+const seasons = ["spring", "summer", "autumn", "winter"] as const;
+
+function hangzhouSeason() {
+  const month = Number(new Intl.DateTimeFormat("en-US", {
+    month: "numeric", timeZone: "Asia/Shanghai",
+  }).format(new Date()));
+  if (month < 3 || month === 12) return "winter";
+  if (month < 6) return "spring";
+  if (month < 9) return "summer";
+  return "autumn";
+}
 
 interface Transform {
   x: number;
@@ -48,6 +61,7 @@ const compactLabels = new Set(["duanqiao", "lingyin", "longjing", "leifeng", "sa
 
 export default function WestLakeMap({ spots, locale, selectedId, activeRoute, onSelect, focus }: Props) {
   const t = getStrings(locale);
+  const [season, setSeason] = useState(hangzhouSeason);
   const [paused, setPaused] = useState(false);
   const motionLabel = paused ? t.resumeMotion : t.pauseMotion;
   const svgRef = useRef<SVGSVGElement | null>(null);
@@ -222,7 +236,7 @@ export default function WestLakeMap({ spots, locale, selectedId, activeRoute, on
   const compact = scale < (locale === "en" ? 0.72 : 0.6);
 
   return (
-    <div className="map-wrap">
+    <div className="map-wrap" data-season={season}>
       <svg
         ref={svgRef}
         className="map-svg"
@@ -325,6 +339,19 @@ export default function WestLakeMap({ spots, locale, selectedId, activeRoute, on
         </g>
       </svg>
 
+      <div className="season-picker" role="group" aria-label={t.seasonLabel}>
+        {seasons.map((key) => (
+          <button key={key} type="button" aria-pressed={season === key} onClick={() => setSeason(key)}>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              {key === "spring" && <path d="M12 8C6 0 18 0 12 8C22 1 24 14 15 11C25 17 15 24 12 15C9 24 -1 17 9 11C0 14 2 1 12 8ZM12 11v1" />}
+              {key === "summer" && <path d="M12 20Q3 15 12 3Q21 15 12 20ZM7 10L2 8Q2 19 12 20Q22 19 22 8L17 10" />}
+              {key === "autumn" && <path d="M4 19Q0 8 11 6Q17 5 20 2Q23 21 7 20M3 22L15 10" />}
+              {key === "winter" && <path d="M12 2V22M3 7L21 17M3 17L21 7M9 4L12 7L15 4M9 20L12 17L15 20M3 11L7 9L6 5M18 19L17 15L21 13M3 13L7 15L6 19M18 5L17 9L21 11" />}
+            </svg>
+            {t.seasons[key]}
+          </button>
+        ))}
+      </div>
       <div className="map-controls" role="group" aria-label={t.mapControlsAria}>
         <button type="button" onClick={() => zoomBy(1.25)} aria-label={t.zoomIn} title={t.zoomIn}>
           +

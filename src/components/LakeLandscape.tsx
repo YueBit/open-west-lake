@@ -5,14 +5,50 @@ function Grove({ x, y, count, scale = 1, blossom = false }: {
   x: number; y: number; count: number; scale?: number; blossom?: boolean;
 }) {
   const colors = blossom
-    ? ["#ed997b", "#ffd1ad", "#d97760", "#ffa897"]
-    : ["#438675", "#85ad77", "#326f65", "#a5bd75"];
+    ? ["var(--bloom)", "var(--bloom-light)", "var(--bloom-deep)", "var(--bloom)"]
+    : ["var(--pine)", "var(--leaf)", "#326f65", "var(--leaf-light)"];
   return (
     <g transform={`translate(${x} ${y}) scale(${scale})`}>
       {Array.from({ length: count }, (_, i) => (
         <use key={i} href="#tree" fill={colors[(i * 3 + Math.abs(x)) % 4]}
           transform={`translate(${i * 14} ${Math.sin(i * 4 + x) * 6}) scale(${0.8 + (i * 7 % 5) / 8})`} />
       ))}
+    </g>
+  );
+}
+
+function LakeWeather() {
+  return (
+    <g>
+      <defs>
+        <pattern id="snowfall" width="300" height="300" patternUnits="userSpaceOnUse">
+          {Array.from({ length: 32 }, (_, i) => (
+            <circle key={i} cx={6 + (i * 137) % 288} cy={5 + (i * i * 19 + i * 83) % 290}
+              r={1.6 + (i % 4) * .6} fill="#fff" opacity={.56 + (i % 3) * .2} />
+          ))}
+        </pattern>
+        <pattern id="drizzle" width="210" height="210" patternUnits="userSpaceOnUse">
+          <path d="M22 23l-3 10M104 4l-4 14M160 63l-2 7M72 104l-4 14M199 155l-3 10M11 173l-2 7M116 182l-3 10" stroke="#edfefa" strokeWidth="1.6" opacity=".55" />
+        </pattern>
+      </defs>
+      <g className="season-art winter-art" fillOpacity=".78">
+        <rect className="snow-fall" x="-900" y="-900" width="3000" height="2400" fill="url(#snowfall)" />
+        <g transform="translate(72 49) scale(.62)" opacity=".5">
+          <rect className="snow-fall distant-snow" x="-1500" y="-1500" width="5100" height="4200" fill="url(#snowfall)" />
+        </g>
+      </g>
+      <g className="season-art summer-art">
+        <rect className="summer-rain" x="-900" y="-900" width="3000" height="2400" fill="url(#drizzle)" />
+      </g>
+      <g className="season-art drifting-leaves">
+        {[[335, 208], [620, 277], [802, 248], [438, 425], [368, 607], [780, 676], [947, 509], [215, 720]].map(([x, y], i) => (
+          <g transform={`translate(${x} ${y})`} key={x}>
+            <g className="petal-drift" style={{ animationDelay: `${-i * 2.3}s` }}>
+              <path d="M0 0Q-9 -7 4 -10Q8 -2 0 0M21 15q-3-10 8-8q0 7-8 8M-19 36q-8-2-8-9q11-1 8 9" />
+            </g>
+          </g>
+        ))}
+      </g>
     </g>
   );
 }
@@ -66,6 +102,7 @@ function LeifengPagoda({ x, y }: { x: number; y: number }) {
       <path d="M-43 2h86l-4-7h-78Z" fill="#d5c6a5" stroke="#85755c" strokeWidth="1.5" />
       <path d="M-35 -5v-10h70v10Z" fill="#b9aa89" stroke="#786f5c" strokeWidth="1" />
       <path d="M-43 -15Q-34 -14 -28 -22H28Q34 -14 43 -15L36 -11H-36Z" fill="#394f49" stroke="#c3a36a" strokeWidth="1.5" />
+      <path d="M-43 -15Q-34 -14 -28 -22H28Q34 -14 43 -15" stroke="white" strokeWidth="3" fill="none" opacity="var(--snow)" />
       {Array.from({ length: 5 }, (_, i) => {
         const width = 29 - i * 3.2;
         return (
@@ -75,6 +112,7 @@ function LeifengPagoda({ x, y }: { x: number; y: number }) {
             <path d={`M${-width + 3} -3h${width * 2 - 6}M${-width + 4} -7h${width * 2 - 8}`} stroke="#574e40" strokeWidth="1.5" />
             <path d={`M${-width - 7} -13Q${-width} -12 ${-width + 6} -19H${width - 6}Q${width} -12 ${width + 7} -13L${width + 3} -9H${-width - 3}Z`} fill="#384e47" stroke="#c6a467" strokeWidth="1.3" />
             <path d={`M${-width + 1} -10H${width - 1}`} stroke="#d7b878" strokeWidth="1" />
+            <path d={`M${-width - 7} -13Q${-width} -12 ${-width + 6} -19H${width - 6}Q${width} -12 ${width + 7} -13`} fill="none" stroke="white" strokeWidth="3" opacity="var(--snow)" />
           </g>
         );
       })}
@@ -127,7 +165,7 @@ function EastShore() {
         </pattern>
         <g id="lakeside-shops">
           <path d="M0 0v-30h64V0Z" fill="currentColor" />
-          <path d="M0 -30l13-8h63l-12 8Z" fill="#fff0cf" />
+          <path d="M0 -30l13-8h63l-12 8Z" fill="var(--path)" />
           <path d="M64 0v-30l12-8v30Z" fill="#98765d" />
           <path d="M5 -20h54M5 -8h54" stroke="#426669" strokeWidth="7" strokeDasharray="9 4" strokeLinecap="butt" />
           <path d="M-2 -14h66l12-8" fill="none" stroke="#ffdfaa" strokeWidth="3" />
@@ -187,28 +225,32 @@ function EastShore() {
 
 export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
   return (
-    <g pointerEvents="none" aria-hidden="true" strokeLinejoin="round" strokeLinecap="round">
+    <g className="landscape" pointerEvents="none" aria-hidden="true" strokeLinejoin="round" strokeLinecap="round">
       <defs>
         <linearGradient id="sky" x2="0" y2="1">
-          <stop stopColor="#c6e3da" />
-          <stop offset=".48" stopColor="#ffedce" />
-          <stop offset="1" stopColor="#ffcfaa" />
+          <stop stopColor="var(--sky)" />
+          <stop offset=".48" stopColor="var(--haze)" />
+          <stop offset="1" stopColor="var(--land-light)" />
         </linearGradient>
         <linearGradient id="land" x2=".2" y2="1">
-          <stop stopColor="#92bda1" />
-          <stop offset=".48" stopColor="#f2eac1" />
-          <stop offset="1" stopColor="#a7c58f" />
+          <stop stopColor="var(--ridge)" />
+          <stop offset=".48" stopColor="var(--land-light)" />
+          <stop offset="1" stopColor="var(--hill-light)" />
         </linearGradient>
         <linearGradient id="jade" x2=".3" y2="1">
-          <stop stopColor="#397e79" />
-          <stop offset="1" stopColor="#c7dbac" />
+          <stop stopColor="var(--hill)" />
+          <stop offset="1" stopColor="var(--hill-light)" />
         </linearGradient>
         <linearGradient id="water" x2=".36" y2="1">
-          <stop stopColor="#b1e2cd" />
-          <stop offset=".38" stopColor="#71c7c1" />
-          <stop offset=".7" stopColor="#58afb4" />
-          <stop offset="1" stopColor="#a0d8c5" />
+          <stop stopColor="var(--shallows)" />
+          <stop offset=".38" stopColor="var(--lake)" />
+          <stop offset=".7" stopColor="var(--deep-water)" />
+          <stop offset="1" stopColor="var(--shallows)" />
         </linearGradient>
+        <radialGradient id="moon-halo">
+          <stop stopColor="#fff4b9" stopOpacity=".85" />
+          <stop offset="1" stopColor="#ffda92" stopOpacity="0" />
+        </radialGradient>
         <radialGradient id="lake-light" cx=".68" cy=".28" r=".55">
           <stop stopColor="#fff4bb" stopOpacity=".42" />
           <stop offset="1" stopColor="#fff4bb" stopOpacity="0" />
@@ -224,12 +266,14 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
           <path d="M-11 -13Q-16 -19 -10 -24Q-10 -34 -2 -35Q7 -37 8 -27Q16 -24 11 -15Q5 -7 -11 -13" />
           <path d="M-11 -20Q-10 -38 2 -34Q-6 -31 -5 -21Z" fill="#fff4ab" opacity=".36" />
           <path d="M0 -7v-16m0 9-6-5m6 2 5-5" stroke="#324f40" opacity=".48" fill="none" />
+          <path d="M-13 -21Q-12 -28 -9 -28Q-5 -40 4 -35Q10 -32 9 -27Q14 -25 12 -19Q5 -19 3 -24Q-6 -20 -13 -21" fill="#f9fdff" opacity="var(--snow)" />
         </g>
         <g id="willow">
           <path d="M2 0Q-5 -18 2 -39M-1 -19Q1 -37 12 -36M-1 -24Q-7 -36 -14 -31" stroke="#855f3b" strokeWidth="4" fill="none" />
-          <path d="M-21 -21Q-19 -45 -8 -39Q2 -56 13 -39Q25 -38 19 -14Q14 -29 7 -30Q6 -22 0 -15Q1 -34 -21 -21" fill="#65995c" />
-          <path d="M-18 -9Q-24 -38 -6 -36Q-14 -25 -10 -16M-2 -25Q-1 -37 5 -39Q16 -35 11 -14M6 -35Q19 -38 17 -4" stroke="#a7c45e" strokeWidth="3.5" fill="none" />
-          <path d="M-15 -26Q-17 -18 -13 -5M7 -31Q9 -24 6 -8M19 -30Q24 -21 22 -16" stroke="#50874c" strokeWidth="2.5" fill="none" />
+          <path d="M-21 -21Q-19 -45 -8 -39Q2 -56 13 -39Q25 -38 19 -14Q14 -29 7 -30Q6 -22 0 -15Q1 -34 -21 -21" fill="var(--leaf)" />
+          <path d="M-18 -9Q-24 -38 -6 -36Q-14 -25 -10 -16M-2 -25Q-1 -37 5 -39Q16 -35 11 -14M6 -35Q19 -38 17 -4" stroke="var(--leaf-light)" strokeWidth="3.5" fill="none" />
+          <path d="M-15 -26Q-17 -18 -13 -5M7 -31Q9 -24 6 -8M19 -30Q24 -21 22 -16" stroke="var(--pine)" strokeWidth="2.5" fill="none" />
+          <path d="M-16 -34Q-1 -52 15 -36" fill="none" stroke="white" strokeWidth="7" opacity="var(--snow)" />
         </g>
         <g id="village">
           <path d="M-33 0v-26h58v26Z" fill="#fff5d9" />
@@ -240,6 +284,7 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
           <path d="M-11 -27L6 -43L20 -29H53" stroke="#254846" strokeWidth="3" fill="none" />
           <path d="M2 3v-16h9V3M20 -10v-8h6v8m6 0v-8h6v8" fill="#805739" />
           <circle cx="6" cy="-26" r="4" fill="#325952" />
+          <path d="M-35 -32H-6M5 -42H37L50 -30" fill="none" stroke="white" strokeWidth="5" opacity="var(--snow)" />
         </g>
         <g id="hall">
           <path d="M-31 0h62l-4-5h-54Z" fill="#ffefcc" />
@@ -248,6 +293,7 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
           <path d="M-37 -28Q-21 -22 -9 -39H9Q21 -22 37 -28L28 -20H-28Z" fill="#234d4b" />
           <path d="M-37 -28Q-21 -22 -9 -39H9Q21 -22 37 -28M-13 -40H13" stroke="#e7a94f" strokeWidth="2.5" fill="none" />
           <path d="M-25 -18H25" stroke="#a9402f" strokeWidth="3" />
+          <path d="M-35 -29Q-23 -24 -10 -40H10Q23 -24 35 -29" fill="none" stroke="white" strokeWidth="5" opacity="var(--snow)" />
         </g>
         <g id="boat">
           <path d="M-41 6h67m-40 5h26" stroke="#fffcdf" strokeWidth="2" />
@@ -262,7 +308,7 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
         <path id="bank" d="M356 239Q417 220 479 231C535 177 742 198 800 216Q868 219 895 270Q953 295 981 364L974 408Q1013 453 965 490L930 516Q918 568 881 588Q902 634 825 670L777 682Q747 711 669 704L619 696Q572 733 519 698L467 682C449 632 370 703 357 641Q303 601 335 556L314 514Q278 539 244 512Q197 458 253 431L277 382Q243 367 286 339Q313 328 307 290Z" />
       </defs>
 
-      <rect x="-1200" y="-900" width="3600" height="1800" fill="#c6e3da" />
+      <rect x="-1200" y="-900" width="3600" height="1800" fill="var(--sky)" />
       <rect x="-1200" width="3600" height="224" fill="url(#sky)" />
       <use className="lake-mist" href="#mist" x="529" y="105" opacity=".8" />
       <use className="lake-mist" href="#mist" x="941" y="81" opacity=".64" style={{ animationDelay: "-22s" }} />
@@ -277,7 +323,7 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
       >
         {locale === "zh" ? "西湖" : "WEST LAKE"}
       </text>
-      <path d="M-1200 187H-40Q4 127 48 93Q70 74 100 78Q125 63 156 78Q185 70 216 90Q250 72 278 82Q302 65 329 86Q365 78 400 108L447 88Q491 63 550 116Q590 97 645 132Q773 75 855 133Q940 50 1010 117Q1108 65 1240 140H2400V272H-1200Z" fill="#9fc6b5" />
+      <path d="M-1200 187H-40Q4 127 48 93Q70 74 100 78Q125 63 156 78Q185 70 216 90Q250 72 278 82Q302 65 329 86Q365 78 400 108L447 88Q491 63 550 116Q590 97 645 132Q773 75 855 133Q940 50 1010 117Q1108 65 1240 140H2400V272H-1200Z" fill="var(--ridge)" />
       <path d="M-1200 216H-50Q90 112 140 144L214 79Q240 46 287 111L348 160Q421 103 476 131L560 178Q634 120 692 145L770 172Q865 95 921 132Q994 85 1077 172Q1166 108 1290 171H2400V289H-1200Z" fill="url(#jade)" />
       <use className="lake-mist" href="#mist" x="283" y="151" opacity=".65" style={{ animationDelay: "-10s" }} />
       <use className="lake-mist" href="#mist" x="682" y="169" opacity=".56" style={{ animationDelay: "-32s" }} />
@@ -298,6 +344,17 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
       <use href="#bank" fill="url(#lake-light)" />
       <use href="#bank" fill="none" stroke="#e2f5ca" strokeWidth="12" opacity=".38" />
       <use href="#bank" fill="url(#silk)" stroke="#fff2c9" strokeWidth="6" />
+      <g className="season-art summer-art" fill="none" stroke="#e7fffa" strokeWidth="1.5">
+        {[[512, 296], [835, 331], [715, 385], [533, 421], [889, 456], [661, 493], [379, 568], [782, 539], [539, 633]].map(([x, y], i) => (
+          <ellipse key={x} className="rain-ring" cx={x} cy={y} rx="12" ry="4" style={{ animationDelay: `${-i * .7}s` }} />
+        ))}
+      </g>
+      <g className="season-art autumn-art" transform="translate(851 354)">
+        <circle r="66" fill="url(#moon-halo)" />
+        <circle r="24" fill="#fff6cb" opacity=".9" />
+        <path d="M-27 -7h30m2 0h23M-24 6h11m6 0h34M-19 17h30" stroke="var(--lake)" strokeWidth="2.5" />
+        <path className="lake-glints" d="M-22 28h13m6 0h24M-16 35h25m-16 8H7" stroke="#fff3be" strokeWidth="3" />
+      </g>
       {[[508, 327], [724, 352], [876, 306], [801, 418], [536, 482], [718, 528], [815, 590], [491, 611]].map(([x, y], i) => (
         <use key={x} href="#glints" x={x} y={y} opacity=".65" className="lake-glints" style={{ animationDelay: `${-i * 1.7}s` }} />
       ))}
@@ -306,22 +363,23 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
       </defs>
       <use href="#causeways" stroke="#236f6e" strokeWidth="21" opacity=".28" transform="translate(2 4)" />
       <use href="#causeways" stroke="#578f71" strokeWidth="17" />
-      <use href="#causeways" stroke="#f6dfa6" strokeWidth="9" />
+      <use href="#causeways" stroke="var(--path)" strokeWidth="9" />
       {Array.from({ length: 6 }, (_, i) => (
         <g key={i} transform={`translate(${439 + i * 2 + Math.max(0, i - 3) * 6} ${282 + i * 71})`}>
           <path d="M-8 0H8" stroke="#fff9df" strokeWidth="13" />
-          <use href="#tree" x="-7" y="34" fill={i % 2 ? "#88ab5b" : "#ed9378"} />
+          <use href="#tree" x="-7" y="34" fill={i % 2 ? "var(--leaf)" : "var(--bloom)"} />
           <use href="#willow" transform="translate(8 61) scale(.75)" />
         </g>
       ))}
       {Array.from({ length: 7 }, (_, i) => (
-        <use key={i} href={i % 3 ? "#willow" : "#tree"} transform={`translate(${690 + i * 18} ${328.5 - i * 11.7}) scale(.6)`} fill="#f6a085" />
+        <use key={i} href={i % 3 ? "#willow" : "#tree"} transform={`translate(${690 + i * 18} ${328.5 - i * 11.7}) scale(.6)`} fill="var(--bloom)" />
       ))}
       <g transform="translate(840 231) rotate(-33)">
         <path d="M-39 6Q0 -31 39 6H19Q0 -14 -19 6Z" fill="#fff6d9" stroke="#a4875a" strokeWidth="2" />
         <path d="M-39 0Q0 -37 39 0" stroke="#fffae9" fill="none" strokeWidth="4" />
+        <path d="M-39 0Q-22 -17 -4 -18M9 -17Q25 -14 39 0" stroke="white" fill="none" strokeWidth="8" opacity="var(--snow)" />
       </g>
-      <g fill="#98bc75" stroke="#f7e9b6" strokeWidth="4">
+      <g fill="var(--island)" stroke="var(--path)" strokeWidth="4">
         <path d="M476 251Q495 213 541 222Q587 184 650 246L683 335Q640 337 598 297Q521 300 476 251Z" />
         <path d="M487 380Q511 351 545 365Q579 351 584 377Q537 398 487 380Z" />
         <path d="M570 437Q600 415 643 434Q634 455 570 437Z" />
@@ -351,8 +409,8 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
       <Grove x={263} y={808} count={9} blossom />
       <Grove x={35} y={740} count={9} scale={1.8} />
       <Grove x={1079} y={856} count={8} scale={1.9} />
-      <path d="M-1200 557H-70Q74 368 227 491Q155 499 107 564L0 663H-1200Z" fill="#74a46a" />
-      <g fill="none" stroke="#c4d77b" strokeWidth="6">
+      <path d="M-1200 557H-70Q74 368 227 491Q155 499 107 564L0 663H-1200Z" fill="var(--leaf)" />
+      <g fill="none" stroke="var(--leaf-light)" strokeWidth="6">
         {[0, 1, 2, 3, 4, 5].map(i => (
           <path key={i} d={`M-25 ${519 + i * 20}Q64 ${422 + i * 15} ${194 - i * 18} ${482 + i * 10}`} />
         ))}
@@ -389,7 +447,7 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
         <path d="M820 354h47m17 0h43m-90 6h14m37 0h25M607 645h50m-38 6h30M560 448h31m13 3h30" />
       </g>
       {[345, 367, 381, 398, 357, 385].map((x, i) => (
-        <g key={x} transform={`translate(${x} ${345 + i * 9})`}>
+        <g className="season-art summer-art" key={x} transform={`translate(${x} ${345 + i * 9})`}>
           <ellipse rx="14" ry="6" fill="#438b60" />
           <path d="M0 0Q-12 -3 -10 -14L-4 -10L0 -18L5 -10L10 -14Q11 -3 0 0" fill="#fc9d97" />
         </g>
@@ -406,6 +464,7 @@ export default memo(function LakeLandscape({ locale }: { locale: Locale }) {
       <Grove x={810} y={906} count={9} scale={1.8} />
       <Grove x={1007} y={880} count={8} scale={2.5} />
       <path d="M-1200 805H-80C162 810 288 976 537 892Q705 826 836 889Q1171 838 1300 794H2400V1810H-1200Z" fill="url(#jade)" />
+      <LakeWeather />
       <g fill="#204f47" fontFamily="var(--display)" fontWeight="700">
         {locale === "zh" ? (
           <>

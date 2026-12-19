@@ -1,0 +1,222 @@
+.map-wrap {
+  --snow: 0;
+  --path: #f6dfa6;
+  --pine: #438675;
+}
+
+[data-season="spring"] {
+  --accent-season: #a0445b;
+  --sky: #c6e3da;
+  --haze: #ffedce;
+  --ridge: #9fc6b5;
+  --hill: #498879;
+  --hill-light: #c7dbac;
+  --land-light: #f2eac1;
+  --island: #a3c982;
+  --shallows: #b1e2cd;
+  --lake: #79cbc3;
+  --deep-water: #58afb4;
+  --leaf: #85ad77;
+  --leaf-light: #c4d77b;
+  --bloom: #f39ca0;
+  --bloom-light: #ffd6cf;
+  --bloom-deep: #da7481;
+  --petal: #ffbaba;
+}
+
+[data-season="summer"] {
+  --accent-season: #226b55;
+  --sky: #add9e6;
+  --haze: #e5f4ec;
+  --ridge: #80b6ae;
+  --hill: #236f66;
+  --hill-light: #add493;
+  --land-light: #e3e9b4;
+  --island: #85b666;
+  --shallows: #95d7c2;
+  --lake: #5abebc;
+  --deep-water: #439ea8;
+  --leaf: #629852;
+  --leaf-light: #abd467;
+  --bloom: #69aa76;
+  --bloom-light: #bad67c;
+  --bloom-deep: #407e61;
+}
+
+[data-season="autumn"] {
+  --accent-season: #a94b25;
+  --sky: #a6bfd2;
+  --haze: #ffdfb5;
+  --ridge: #c3ac93;
+  --hill: #7b7967;
+  --hill-light: #e9b472;
+  --land-light: #ffe1a4;
+  --island: #dcb166;
+  --shallows: #c9d6ba;
+  --lake: #95bdb9;
+  --deep-water: #6ca1af;
+  --leaf: #ce803e;
+  --leaf-light: #f6c459;
+  --bloom: #d35a36;
+  --bloom-light: #ffc56d;
+  --bloom-deep: #aa4330;
+  --petal: #ef913c;
+}
+
+[data-season="winter"] {
+  --accent-season: #396681;
+  --snow: 1;
+  --sky: #b5ccd9;
+  --haze: #f5faff;
+  --ridge: #cfdee6;
+  --hill: #7393a4;
+  --hill-light: #eff7fb;
+  --land-light: #f8fbfd;
+  --island: #ddeae9;
+  --path: #fff;
+  --shallows: #d4e9eb;
+  --lake: #9ec7d3;
+  --deep-water: #75abba;
+  --pine: #416b6c;
+  --leaf: #789999;
+  --leaf-light: #d4e8ed;
+  --bloom: #8faeb2;
+  --bloom-light: #c4dadd;
+  --bloom-deep: #557680;
+}
+
+.season-picker {
+  position: absolute;
+  top: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  padding: 4px;
+  background: #fffef8f2;
+  border: 1px solid #fffefa;
+  border-radius: 24px;
+  box-shadow: 0 3px 14px #17433820;
+}
+
+.season-picker button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 58px;
+  min-height: 34px;
+  padding: 0 10px;
+  font-size: 14px;
+  font-family: var(--display);
+  border: 0;
+  border-radius: 20px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.season-picker button:hover {
+  background: #e6eee7;
+}
+
+.season-picker button[aria-pressed="true"] {
+  color: white;
+  background: var(--accent-season);
+}
+
+.season-art {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.drifting-leaves {
+  fill: var(--petal, #ffdec6);
+}
+
+[data-season="winter"] .winter-art,
+[data-season="summer"] .summer-art,
+[data-season="autumn"] .autumn-art,
+[data-season="spring"] .drifting-leaves,
+[data-season="autumn"] .drifting-leaves {
+  visibility: visible;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .landscape :is(path, use, rect, g, stop) {
+    transition: fill 1.8s, stroke 1.8s, stop-color 1.8s, opacity 1.8s, visibility 1.8s;
+  }
+
+  .season-picker button {
+    transition: background-color .4s, color .4s;
+  }
+
+  .snow-fall {
+    animation: snowfall 13s linear infinite;
+  }
+
+  .distant-snow {
+    animation-duration: 18s;
+    animation-delay: -5s;
+  }
+
+  .summer-rain {
+    animation: drizzle 2.4s linear infinite, passingShower 24s ease-in-out infinite;
+  }
+
+  .rain-ring {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: lakeRipple 3s ease-out infinite;
+  }
+
+  .petal-drift {
+    animation: petalDrift 10s ease-in-out infinite;
+  }
+
+  .map-wrap:not([data-season="winter"]) .snow-fall,
+  .map-wrap:not([data-season="summer"]) :is(.summer-rain, .rain-ring),
+  .map-wrap:is([data-season="winter"], [data-season="summer"]) .petal-drift {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes snowfall {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(16px, 75px); }
+  75% { transform: translate(-12px, 225px); }
+  100% { transform: translate(0, 300px); }
+}
+
+@keyframes drizzle {
+  to { transform: translateY(210px); }
+}
+
+@keyframes passingShower {
+  0%, 100% { opacity: .05; }
+  45%, 60% { opacity: .8; }
+}
+
+@keyframes petalDrift {
+  0% { opacity: 0; transform: translate(0, -18px) rotate(-10deg); }
+  28% { opacity: 1; transform: translate(27px, 12px) rotate(25deg); }
+  65% { opacity: .9; transform: translate(5px, 48px) rotate(-20deg); }
+  100% { opacity: 0; transform: translate(38px, 90px) rotate(45deg); }
+}
+
+@media (max-width: 880px) {
+  .season-picker {
+    top: auto;
+    bottom: 0;
+    width: 100%;
+    border-radius: 0;
+    box-shadow: none;
+  }
+
+  .season-picker button {
+    flex: 1;
+    min-height: 38px;
+    padding: 0 2px;
+    font-size: 13px;
+    gap: 3px;
+  }
+}

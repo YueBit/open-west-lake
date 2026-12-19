@@ -41,6 +41,8 @@ export interface UiStrings {
   zoomIn: string;
   zoomOut: string;
   resetView: string;
+  seasonLabel: string;
+  seasons: Record<"spring" | "summer" | "autumn" | "winter", string>;
   pauseMotion: string;
   resumeMotion: string;
   mapAria: string;
@@ -101,6 +103,8 @@ const zh: UiStrings = {
   zoomIn: "放大",
   zoomOut: "缩小",
   resetView: "重置视图",
+  seasonLabel: "西湖四季",
+  seasons: { spring: "春", summer: "夏", autumn: "秋", winter: "冬" },
   pauseMotion: "暂停地图动画",
   resumeMotion: "播放地图动画",
   mapAria: "西湖导览示意图",
@@ -164,6 +168,8 @@ const en: UiStrings = {
   zoomIn: "Zoom in",
   zoomOut: "Zoom out",
   resetView: "Reset view",
+  seasonLabel: "Seasons at West Lake",
+  seasons: { spring: "Spring", summer: "Summer", autumn: "Autumn", winter: "Winter" },
   pauseMotion: "Pause map animations",
   resumeMotion: "Resume map animations",
   mapAria: "Guide map of West Lake",
