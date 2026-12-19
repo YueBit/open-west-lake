@@ -8,6 +8,10 @@
 
 [English](#english) · [中文](#中文)
 
+<p align="center">
+  <img src="public/demo.gif" alt="Open West Lake map demo" width="480" />
+</p>
+
 ## English
 
 An illustrated map that takes you along the shores and causeways, through the stories behind West Lake.
